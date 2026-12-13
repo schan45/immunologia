@@ -1,0 +1,1706 @@
+[
+  {
+    "id": 1,
+    "title": "A nyirokcsomó melyik részében találhatóak az antigén hatására aktiválódott és gyorsan proliferáló B sejtek?",
+    "options": [
+      "vörös pulpa",
+      "fehér pulpa",
+      "primer tüsző",
+      "centrum germinativum",
+      "kis vénák"
+    ],
+    "answer": "Helyes válasz: D) centrum germinativum",
+    "explanation": "A csíracentrum (germinális centrum) az aktivált B-sejtek proliferációjának és szelekciójának helye.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 12_Összefoglalas_261209.pdf – 27. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 1. PDF-oldal; Kérdések.pdf, 1. oldal (azonos vagy közeli változat) | Jegyzet: 20–21. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 2,
+    "title": "A centrális immunrendszer funkciója:",
+    "options": [
+      "az antigén feldolgozása",
+      "az antigén felismerése",
+      "az antigén eliminációja",
+      "az antigén receptorok kialakítása",
+      "az antigén osztályozása"
+    ],
+    "answer": "Helyes válasz: D) az antigén receptorok kialakítása",
+    "explanation": "A centrális szervekben antigénreceptorok kialakulása és limfocitaérés történik.",
+    "review": "Közvetett / pontosítandó — A centrális szervben keletkezés/érés szerepel, a receptorátrendeződés helyét a 05. diasor és a 12/8. dia egészíti ki.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 9,45. PDF-oldal; 05_Agreceptor.pdf – 44,47. PDF-oldal; 12_Összefoglalas_261209.pdf – 8. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 1. PDF-oldal; Kérdések.pdf, 1. oldal (azonos vagy közeli változat) | Jegyzet: 5, 16–20. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 3,
+    "title": "A szerzett humorális immunitás legjellemzőbb résztvevői:",
+    "options": [
+      "komplement",
+      "lizozim",
+      "aktivált makrofágok",
+      "ellenanyagok",
+      "citokinek"
+    ],
+    "answer": "Helyes válasz: D) ellenanyagok",
+    "explanation": "A B-sejtekből képződő plazmasejtek antitesteket termelnek.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 36. PDF-oldal; 05_Agreceptor.pdf – 4. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 1. PDF-oldal; Kérdések.pdf, 1. oldal (azonos vagy közeli változat) | Jegyzet: 5, 20–22. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 4,
+    "title": "A komplement rendszer fehérjéi közül, mely tartozik az enzimatikusan aktív molekulák közé?",
+    "options": [
+      "C5a",
+      "C5b",
+      "C3b",
+      "C4a",
+      "C1q"
+    ],
+    "answer": "Hibás vagy vitatható kérdés – lásd a magyarázatot",
+    "explanation": "Hibás kérdés: C1q felismerő alegység, nem proteáz; C1r és C1s enzimek. C3b a konvertáz része, de önmagában nem enzim. Egyik opció sem pontos.",
+    "review": "Bizonytalan / hibás kérdés — Nincs helyes opció. A 03/7. dia a C1q mellett külön C1r, C1s (enzimek) megjelölést ad. E csak feltételezett régi elvárás, nem igazolt megoldókulcs.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 7–8. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 1. PDF-oldal; Kérdések.pdf, 1. oldal (azonos vagy közeli változat); regebbi.pdf, 1. oldal | Jegyzet: 11–13. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 5,
+    "title": "Mi a DAMP?",
+    "options": [
+      "baktérium felszíne",
+      "IL-13 hatásara kialakuló sejtfelszín",
+      "kortizol",
+      "az egyik mintázat felismerő receptor",
+      "egyik sem"
+    ],
+    "answer": "Helyes válasz: E) egyik sem",
+    "explanation": "DAMP = károsodáshoz társult molekuláris mintázat, pl. HMGB1; nem receptor.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 9. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 1. PDF-oldal; Kérdések.pdf, 1. oldal (azonos vagy közeli változat) | Jegyzet: 9–10. o.",
+    "status": "ok",
+    "correct": 4
+  },
+  {
+    "id": 6,
+    "title": "Milyen sejtek fejeznek ki a felszínükön MHCII molekulákat?",
+    "options": [
+      "B-sejtek",
+      "M-sejtek",
+      "T-sejtek",
+      "beta-sejtek",
+      "hízósejtek"
+    ],
+    "answer": "Várt válasz: A) B-sejtek; C is védhető",
+    "explanation": "A diasor 13. oldalán a T-sejteknél is + szerepel MHC II alatt. A kérdés pontosabb lenne professzionális APC-re szűkítve.",
+    "review": "Bizonytalan / hibás kérdés — A a hagyományosan elvárt válasz (04/11: mfag, DC, B sejt), de a 04/13. táblázat a T-sejt MHC II oszlopában is + jelet, a B-sejtnél +++ jelet mutat. A és C ezért védhető, ha a kérdés nem szűkül professzionális APC-re.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 11,13,25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 2. PDF-oldal; Kérdések.pdf, 2. oldal (azonos vagy közeli változat); regebbi.pdf, 1. oldal | Jegyzet: 14–15. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 7,
+    "title": "A BCR-rel asszociált jelátvivő molekulák:",
+    "options": [
+      "CD21 és CD81",
+      "Igα és Igβ",
+      "IgD és IgM",
+      "ITAM és ITIM",
+      "RAG-1 és RAG-2"
+    ],
+    "answer": "Helyes válasz: B) Igα és Igβ",
+    "explanation": "Igα/Igβ (CD79a/b) ITAM-motívummal közvetítik a BCR jelét.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 07_Bsejt.pdf – 3. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 2. PDF-oldal; Kérdések.pdf, 2. oldal (azonos vagy közeli változat); regebbi.pdf (eredeti opciók ellenőrzéséhez) | Jegyzet: 16. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 8,
+    "title": "A Th1 limfociták nem felelősek:",
+    "options": [
+      "a humorális immunválasz gátlásáért",
+      "IFNɤ termelésük révén makrofág aktivációért",
+      "IgE-re való izotípus váltásért, a csontvelői génátrendezésért",
+      "citotoxikus T sejtek aktiválásáért",
+      "a 4. típusú túlérzékenységért"
+    ],
+    "answer": "Helyes válasz: C) IgE-re való izotípus váltásért, a csontvelői génátrendezésért",
+    "explanation": "IgE osztályváltás Th2/IL-4 hatás; a V(D)J átrendeződés nem Th1-funkció.",
+    "review": "Közvetett / pontosítandó — A 06/50. dia Th1 → makrofág, Th2 → B-sejt; a 07/25. dia IL-4/IL-13 → IgE. A humorális válasz általános gátlása leegyszerűsítés, C a legjobb válasz.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 47,50. PDF-oldal; 07_Bsejt.pdf – 25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 2. PDF-oldal; Kérdések.pdf, 2. oldal (azonos vagy közeli változat) | Jegyzet: 19–21. o.",
+    "status": "ind",
+    "correct": 2
+  },
+  {
+    "id": 9,
+    "title": "Melyik a hamis állítás?",
+    "options": [
+      "A T-sejtek felismerik a peptid-MHC komplexet a CR1 molekulával együtt",
+      "a TCR felismeri az MHC-peptid komplexet",
+      "a TCR és a BCR más epitópot ismernek fel",
+      "a szuperantigének több TCR-rel reagálhatnak",
+      "bizonyos T-sejtek a B-sejteket aktiválják"
+    ],
+    "answer": "Helyes válasz: A) A T-sejtek felismerik a peptid-MHC komplexet a CR1 molekulával együtt",
+    "explanation": "A TCR peptid–MHC komplexet ismer fel, CD4/CD8 koreceptorral, nem CR1-gyel.",
+    "review": "Közvetett / pontosítandó — A CR1 helyett CD4/CD8 a koreceptor (06/30). A BCR/TCR epitópfelismerését a dia eltérőként tárgyalja, nem állítja, hogy minden egyes esetben különböző.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 21–22. PDF-oldal; 06_Tsejt.pdf – 30. PDF-oldal; 10_tolerancia_immunitas_261125.pdf – 48. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 2. PDF-oldal; Kérdések.pdf, 2. oldal (azonos vagy közeli változat) | Jegyzet: 14–19. o.",
+    "status": "ind",
+    "correct": 0
+  },
+  {
+    "id": 10,
+    "title": "Az antitestek:",
+    "options": [
+      "a vérben keringő lipoproteinek",
+      "az immunkomplex részei",
+      "mindig nyirokcsomóban kapcsolódnak az entigénekkel",
+      "a) b) c) állítások mind igazak",
+      "a) b) c) állítások mind hamisak"
+    ],
+    "answer": "Helyes válasz: B) az immunkomplex részei",
+    "explanation": "Az antitestek glikoproteinek; antigénnel immunkomplexet képeznek.",
+    "review": "Közvetett / pontosítandó — A 03/13. dia Ag–antitest komplexet tüntet fel, de az opciók teljes összehasonlítása részben következtetés.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 13. PDF-oldal; 05_Agreceptor.pdf – 7,16. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 2. PDF-oldal; Kérdések.pdf, 2. oldal (azonos vagy közeli változat) | Jegyzet: 16, 22. o.",
+    "status": "ind",
+    "correct": 1
+  },
+  {
+    "id": 11,
+    "title": "Nem vesz részt a kostimulációban:",
+    "options": [
+      "CTLA-4",
+      "CD80",
+      "CD28",
+      "CD3",
+      "CD40"
+    ],
+    "answer": "Helyes válasz: D) CD3",
+    "explanation": "A CD3 a TCR jelátviteli része; CTLA-4 gátló kostimulációs receptor.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 30–34. PDF-oldal; 12_Összefoglalas_261209.pdf – 32. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 2. PDF-oldal; Kérdések.pdf, 2. oldal (azonos vagy közeli változat) | Jegyzet: 18–20. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 12,
+    "title": "Az alábbiak közül melyik nem citokin?",
+    "options": [
+      "Interleukin 1",
+      "Interferon ɤ",
+      "TNF",
+      "Fibronektin",
+      "TGFß"
+    ],
+    "answer": "Helyes válasz: D) Fibronektin",
+    "explanation": "A fibronektin extracelluláris mátrix/glikoprotein, nem citokin.",
+    "review": "Közvetett / pontosítandó — A 03/40. dia a fibronektint negatív akut fázisfehérjeként, a 06/47. dia az interleukineket/IFN-γ/TNF/TGF-β-t citokinekként tárgyalja; D a helyes.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 40. PDF-oldal; 06_Tsejt.pdf – 47. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 3. PDF-oldal; Kérdések.pdf, 3. oldal (azonos vagy közeli változat) | Jegyzet: 5. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 13,
+    "title": "A pozitív szelekció során:",
+    "options": [
+      "kiválogatódnak és életben maradnak az MHC-t felismerő T-sejtek",
+      "kiválogatódnak és elpusztulnak az MHC-t felismerő T-sejtek",
+      "kiválogatódnak és életben maradnak a saját antigéneket felismerő T-sejtek",
+      "kiválogatódnak és elpusztulnak a saját antigéneket felismerő T-sejtek",
+      "affinitás éréssel kiválogatódnak a leghatékonyabb T-sejtek"
+    ],
+    "answer": "Helyes válasz: A) kiválogatódnak és életben maradnak az MHC-t felismerő T-sejtek",
+    "explanation": "A saját MHC-t megfelelő, gyenge/közepes affinitással felismerő thymocyták túlélnek.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 18–19,23–25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 3. PDF-oldal; Kérdések.pdf, 3. oldal (azonos vagy közeli változat) | Jegyzet: 18–19. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 14,
+    "title": "Az immunglobulin izotípusa (osztálya) megfelel:",
+    "options": [
+      "a könnyű lánc konstans régiójának",
+      "a nehéz lánc CDR régiójának",
+      "mind a könnyű mind a nehéz lánc konstans régiójának",
+      "a nehéz lánc konstans régiójának",
+      "mind a könnyű és mind a nehéz lánc variábilis régiójának"
+    ],
+    "answer": "Helyes válasz: D) a nehéz lánc konstans régiójának",
+    "explanation": "A nehézlánc konstans régiója szabja meg az Ig osztályát.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 7,15–16. PDF-oldal; 07_Bsejt.pdf – 25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 3. PDF-oldal; Kérdések.pdf, 3. oldal (azonos vagy közeli változat) | Jegyzet: 16, 21. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 15,
+    "title": "A fagociták CR1 receptorai kötődnek a:",
+    "options": [
+      "H faktorhoz",
+      "I faktorhoz",
+      "C3d-hez",
+      "csak az inaktív C3b-bez (iC3b)",
+      "C3b-hez"
+    ],
+    "answer": "Helyes válasz: E) C3b-hez",
+    "explanation": "CR1 (CD35) C3b-t és C4b-t köt; opszonizáció.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 21–25,31. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 3. PDF-oldal; Kérdések.pdf, 3. oldal (azonos vagy közeli változat) | Jegyzet: 12–13. o.",
+    "status": "ok",
+    "correct": 4
+  },
+  {
+    "id": 16,
+    "title": "A T-limfociták receptorai csak egyetlen ……………. tatralmaznak.",
+    "options": [
+      "polipeptid láncot",
+      "antigénkötőhelyet",
+      "hipervariábilis régiót",
+      "konstans domént",
+      "variábilis domént"
+    ],
+    "answer": "Helyes válasz: B) antigénkötőhelyet",
+    "explanation": "Egy TCR heterodimer egy antigénkötőhellyel rendelkezik.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 22–23. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 3. PDF-oldal; Kérdések.pdf, 3. oldal (azonos vagy közeli változat) | Jegyzet: 16–18. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 17,
+    "title": "Melyik állítás igaz az IgA immunglobulinra?",
+    "options": [
+      "szérumkoncentrációja az immunglobulinok közt a legmagasabb",
+      "a szekrétumok fő izotípusa",
+      "pentamer szerkezetű",
+      "B sejtek membránjában először megjelenő",
+      "Allergiás reakcióban vesz részt"
+    ],
+    "answer": "Helyes válasz: B) a szekrétumok fő izotípusa",
+    "explanation": "IgA a nyálkahártyák és szekrétumok fő izotípusa; szekretoros formája jellemzően dimer.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 07_Bsejt.pdf – 42–44. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 3. PDF-oldal; Kérdések.pdf, 3. oldal (azonos vagy közeli változat); regebbi.pdf (eredeti opciók ellenőrzéséhez) | Jegyzet: 16, 21. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 18,
+    "title": "A Toll-like receptorokkal (TLR) kapcsolatosan igazak az alábbi allítások:",
+    "options": [
+      "mintázat felismerő receptorok.",
+      "ligandjaik a különböző patogének fehérjeláncai.",
+      "a ligand megkötése után a patogén lízise következik be.",
+      "egy adott sejten egyféle TLR expresszálódik.",
+      "mindegyik állítás igaz."
+    ],
+    "answer": "Helyes válasz: A) mintázat felismerő receptorok.",
+    "explanation": "TLR = PRR, csíravonalban kódolt mintázatfelismerő receptor.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 52–55. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 4. PDF-oldal; Kérdések.pdf, 4. oldal (azonos vagy közeli változat); regebbi.pdf (eredeti opciók ellenőrzéséhez) | Jegyzet: 9–10. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 19,
+    "title": "A szelekciós teória szerint:",
+    "options": [
+      "a T és B sejtek antigénreceptorait szelektíven alakítják ki az antigének.",
+      "a csontvelői őssejtek szintjén érvényesül az antigén szelekció.",
+      "az antigén alakítja ki a neki megfelelő felismerő receptorokat",
+      "a T és B sejt receptorok közül válogat az antigén.",
+      "az antitestek szelekció révén emlékeznek az antigénre."
+    ],
+    "answer": "Helyes válasz: D) a T és B sejt receptorok közül válogat az antigén.",
+    "explanation": "A már létező antigénspecifikus klónokat szelektálja az antigén.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 25–26. PDF-oldal; 05_Agreceptor.pdf – 68. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 4. PDF-oldal; Kérdések.pdf, 4. oldal (azonos vagy közeli változat) | Jegyzet: 4. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 20,
+    "title": "Az opszonizáció:",
+    "options": [
+      "az akutfázis-reakció proteáz inhibitorainak aktiválása.",
+      "sejtek közötti adhéziós kölcsönhatás.",
+      "a basophil granulociták által termelt opszoninok katabolikus hatása a féregfertőzésben.",
+      "Fc receptorok és komplement receptorok segítségével a fagocitózist elősegítő folyamat.",
+      "az antigén elrejtése a Tc és NK sejtek elől egy felszíni immunglobulin köpeny kialakításával."
+    ],
+    "answer": "Helyes válasz: D) Fc receptorok és komplement receptorok segítségével a fagocitózist elősegítő folyamat.",
+    "explanation": "IgG és C3b opszonin; FcγR és CR receptor segíti a fagocitózist.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 42–45. PDF-oldal; 03_Komplement.pdf – 21–23. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 4. PDF-oldal; Kérdések.pdf, 4. oldal (azonos vagy közeli változat) | Jegyzet: 9, 12–13. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 21,
+    "title": "Hamis állítás az immunológiai diverzitással kapcsolatban:",
+    "options": [
+      "egy bizonyos sejt IgM termelés után IgA termelésre válthat.",
+      "a hematopoetikus őssejtek genetikai képessége, hogy több mint 10⁴ féle immunglobulin kódolására képesek.",
+      "az emberi antitest-sokféleség egyik forrása a különböző VH és VL láncok kombinációi",
+      "egy bizonyos B-limfocita egyféle specifitású antitest képzésére képes, és a belőle differenciálódó plazmasejt is monospecifikus.",
+      "Mindegyik igaz."
+    ],
+    "answer": "Helyes válasz: E) Mindegyik igaz.",
+    "explanation": "A–D a hagyományos klónszelekciós modell szerint igaz; E az erre utaló vizsgaválasz. Kivétel lehet a ritka kettős receptorspecificitás.",
+    "review": "Közvetett / pontosítandó — A 05/64,68. dia alátámasztja a kombinációt és az allélikus exklúziót, a 07/25 az osztályváltást. Az őssejt megfogalmazás genetikai lehetőséget jelent, nem érett őssejtben történő antitesttermelést. E a vizsgalogika szerinti válasz.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 64,68. PDF-oldal; 07_Bsejt.pdf – 25,28. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 4. PDF-oldal; Kérdések.pdf, 4. oldal (azonos vagy közeli változat) | Jegyzet: 16–17, 20–21. o.",
+    "status": "ind",
+    "correct": 4
+  },
+  {
+    "id": 22,
+    "title": "A thymusból kilépő lymphocyták száma a belépő progenitor lymphoid sejtek számának a:",
+    "options": [
+      "5 %-a",
+      "50-szerese",
+      "kétszerese",
+      "100 %-a",
+      "Nem lép ki lymphocyta a nyiromcsomóból."
+    ],
+    "answer": "Helyes válasz: A) 5 %-a",
+    "explanation": "A jegyzet szerint a thymocyták kb. 5%-a marad életben. A belépő progenitorokhoz viszonyítás a proliferáció miatt pontatlan.",
+    "review": "Közvetett / pontosítandó — Az oktató 06/24. diáján szó szerint az αβ T-sejtek 5%-a él túl; a belépő progenitorokhoz viszonyított arányt a dia nem adja meg. A az elvárt közelítés.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 22–25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 5. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat) | Jegyzet: 18–19. o.",
+    "status": "ind",
+    "correct": 0
+  },
+  {
+    "id": 23,
+    "title": "Az alternatív komplementaktiváció során nem szerepel a",
+    "options": [
+      "C3b-B faktor erősítő hurok",
+      "C5 és C6",
+      "C5 és C7",
+      "C3",
+      "C4"
+    ],
+    "answer": "Helyes válasz: E) C4",
+    "explanation": "Alternatív út C3b, B és D faktor; C4 nem szükséges.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 11–13. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 5. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat) | Jegyzet: 12. o.",
+    "status": "ok",
+    "correct": 4
+  },
+  {
+    "id": 24,
+    "title": "A secunder immunválaszra jellemző a",
+    "options": [
+      "rövid latencia, alacsony amplitúdó",
+      "hosszabb latencia, alacsony amplitúdó",
+      "rövid latencia, magas amplitúdó (IgG)",
+      "hosszabb latencia, magas amplitúdó"
+    ],
+    "answer": "Helyes válasz: C) rövid latencia, magas amplitúdó (IgG)",
+    "explanation": "Memóriasejtek miatt gyorsabb, erősebb válasz, gyakran IgG-domináns. A régi összefoglaló tévesen alacsony amplitúdót ír.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 53. PDF-oldal; 07_Bsejt.pdf – 16–17. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 5. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 1. kérdés (vizsgaváltozat) | Jegyzet: 4–5. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 25,
+    "title": "Nincs antigénspecifikus receptora",
+    "options": [
+      "T sejt, B sejt, makrofág",
+      "hízósejt, neutrofil granulocita, makrofág",
+      "eosinofil granulocita, T sejt, makrofág",
+      "T sejt, B sejt"
+    ],
+    "answer": "Helyes válasz: B) hízósejt, neutrofil granulocita, makrofág",
+    "explanation": "A felsorolt veleszületett sejteknek nincs átrendeződő BCR/TCR-jük.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 4. PDF-oldal; 05_Agreceptor.pdf – 26. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 5. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 2. kérdés (vizsgaváltozat) | Jegyzet: 7–10, 16–19. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 26,
+    "title": "A centrális immunszervek közé tartozik",
+    "options": [
+      "csontvelő, csecsemőmirigy",
+      "lép, nyirokcsomó, csontvelő",
+      "lép, nyirokcsomó, bőr-immunrendszer",
+      "lép, máj, csecsemőmirigy"
+    ],
+    "answer": "Helyes válasz: A) csontvelő, csecsemőmirigy",
+    "explanation": "Csontvelő: B-sejt; thymus: T-sejt érés.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 39,45. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 5. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 3. kérdés (vizsgaváltozat) | Jegyzet: 5. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 27,
+    "title": "A fő hisztokompatibilitási komplex (MHC) öröklődése",
+    "options": [
+      "génátrendeződéssel alakul ki az egyedi élet alatt.",
+      "az anyai vagy apai MHC öröklődik",
+      "domináns vagy recesszív is lehet",
+      "kodomináns"
+    ],
+    "answer": "Helyes válasz: D) kodomináns",
+    "explanation": "Az anyai és apai MHC-allélok egyaránt kifejeződnek.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 14,18,24. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 5. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 4. kérdés; vizsga 2016-dec.pdf, 2. PDF-oldal, 4. kérdés (vizsgaváltozat) | Jegyzet: 14. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 28,
+    "title": "Az MHC I fehérjék előfordulása:",
+    "options": [
+      "egyes, az immunválaszban szereplő sejteken",
+      "minden sejtmagban",
+      "sejtmaggal rendelkező sejteken találhatók",
+      "a haploid ivarsejtek kivételével minden diploid sejten"
+    ],
+    "answer": "Helyes válasz: C) sejtmaggal rendelkező sejteken találhatók",
+    "explanation": "MHC I a legtöbb magvas sejten expresszálódik.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 11,13,25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 6. PDF-oldal; Kérdések.pdf, 5. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 5. kérdés (vizsgaváltozat) | Jegyzet: 14. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 29,
+    "title": "Az MHC II fehérjék szerkezete:",
+    "options": [
+      "egy variábilis, egy konstans láncból áll",
+      "két variábilis, két konstans láncból áll",
+      "két variábilis láncból áll",
+      "két nehéz és két könnyű láncból áll"
+    ],
+    "answer": "Helyes válasz: C) két variábilis láncból áll",
+    "explanation": "Két polimorf lánc (α, β); mindkettőnek vannak doménjei. A vizsgaszöveg variábilis láncot mond.",
+    "review": "Közvetett / pontosítandó — A 04/12. szerkezeti ábrán α és β lánc, mindkettő két doménnel; nem minden MHC II lánc egyformán polimorf. C a legjobb opció.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 12,30–31. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 6. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 6. kérdés (vizsgaváltozat) | Jegyzet: 14. o.",
+    "status": "ind",
+    "correct": 2
+  },
+  {
+    "id": 30,
+    "title": "Az endogén antigének bemutatásában lényeges szerepet játszik",
+    "options": [
+      "komplementrendszer",
+      "lizoszóma",
+      "MHC II",
+      "proteaszóma"
+    ],
+    "answer": "Helyes válasz: D) proteaszóma",
+    "explanation": "A proteaszóma bontja az endogén fehérjéket, TAP az ER-be szállítja a peptideket.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 34,38. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 6. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 2. PDF-oldal, 7. kérdés (vizsgaváltozat) | Jegyzet: 14. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 31,
+    "title": "Az exogén antigének bemutatása",
+    "options": [
+      "minden magvas sejt által megtörténik",
+      "a dendritikus sejtek és a T sejtek végzik",
+      "a dendritikus sejtek, a makrofágok, és a B sejtek végzik",
+      "a B sejtek és a T sejtek végzik"
+    ],
+    "answer": "Helyes válasz: C) a dendritikus sejtek, a makrofágok, és a B sejtek végzik",
+    "explanation": "A professzionális APC-k MHC II-vel mutatnak be exogén antigéneket.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 11,25,40–41. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 6. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 3. PDF-oldal, 8. kérdés (vizsgaváltozat) | Jegyzet: 14–15. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 32,
+    "title": "Az IgG konstans régióját köti",
+    "options": [
+      "a T sejt receptorok",
+      "komplement receptorok",
+      "danger receptor",
+      "Fc receptor"
+    ],
+    "answer": "Helyes válasz: D) Fc receptor",
+    "explanation": "Az Fcγ-receptor az IgG Fc-részét ismeri fel.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 43–45. PDF-oldal; 07_Bsejt.pdf – 45. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 6. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 3. PDF-oldal, 9. kérdés (vizsgaváltozat) | Jegyzet: 9, 16. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 33,
+    "title": "Az immunglobulinok variábilis szakaszai itt alakulnak ki",
+    "options": [
+      "lép és nyirokcsomó",
+      "csontvelő",
+      "csontvelő és csecsemőmirigy",
+      "embrionális máj"
+    ],
+    "answer": "Helyes válasz: B) csontvelő",
+    "explanation": "BCR V(D)J átrendeződése a csontvelőben indul; később perifériás hipermutáció is történhet.",
+    "review": "Diasor alátámasztja — A 07/12. dia kifejezetten csontvelőben, DNS-szinten zajló génátrendeződést mutat.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 44–47. PDF-oldal; 07_Bsejt.pdf – 12. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 6. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 3. PDF-oldal, 10. kérdés (vizsgaváltozat) | Jegyzet: 16–17, 20. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 34,
+    "title": "A Toll receptorok génátrendeződése ezen a molekuláris szinten jön létre",
+    "options": [
+      "DNS",
+      "mRNS",
+      "fehérje",
+      "nincs génátrendeződésük"
+    ],
+    "answer": "Helyes válasz: D) nincs génátrendeződésük",
+    "explanation": "A TLR-ek nem V(D)J génátrendeződéssel keletkeznek.",
+    "review": "Közvetett / pontosítandó — A TLR konzervált PRR; az előadás a V(D)J átrendeződést Ig/TCR receptorokra tárgyalja. D erős következtetés, a TLR-re vonatkozó negatív állítás nem szó szerinti diaidézet.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 52–55. PDF-oldal; 05_Agreceptor.pdf – 26,44. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 7. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 3. PDF-oldal, 11. kérdés (vizsgaváltozat) | Jegyzet: 9–10, 16–17. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 35,
+    "title": "A makrofágok kostimlációjában ez a molekula döntő szerepet játszik",
+    "options": [
+      "TCR és CD28",
+      "CD8 és CD4",
+      "felszíni antitest",
+      "egyik sem"
+    ],
+    "answer": "Helyes válasz: D) egyik sem",
+    "explanation": "A makrofág aktivációjában pl. IFNγ, mikrobiális PRR-jelek, CD40 szerepelnek. A felsorolt T-sejtes jelzők nem makrofág-kostimulátorok.",
+    "review": "Közvetett / pontosítandó — A diasor T-sejtes kostimulációt és a Th1 makrofágaktivációt tárgyalja; a felsorolt opciók közül egyik sem a makrofág saját kostimulációs molekulája. D, de közvetlen ilyen felsorolás nincs.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 30,50. PDF-oldal; 07_Bsejt.pdf – 19. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 7. PDF-oldal; Kérdések.pdf, 6. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 3. PDF-oldal, 12. kérdés (vizsgaváltozat) | Jegyzet: 8–10, 19. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 36,
+    "title": "Mi a pozitív szelekció?",
+    "options": [
+      "a csecsemőmirigyben elpusztulnak a saját MHC-t felismerő sejtek",
+      "a csecsemőmirigyben életben maradnak a saját MHC-t felismerő sejtek",
+      "a csecsemőmirigyben elpusztulnak a saját antigéneket nagy kötőerővel felismerő sejtek",
+      "a csecsemőmirigyben életben maradnak a saját antigéneket nagy kötőerővel felismerő sejtek"
+    ],
+    "answer": "Helyes válasz: B) a csecsemőmirigyben életben maradnak a saját MHC-t felismerő sejtek",
+    "explanation": "Saját MHC megfelelő felismerése = túlélés.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 18,23–25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 7. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 3. PDF-oldal, 13. kérdés (vizsgaváltozat) | Jegyzet: 18–19. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 37,
+    "title": "A T sejt osztódási faktora",
+    "options": [
+      "IL-6",
+      "IL-5",
+      "IL-3",
+      "IL-2"
+    ],
+    "answer": "Helyes válasz: D) IL-2",
+    "explanation": "IL-2 autokrin növekedési jel az aktivált T-sejteknek.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 38. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 7. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 14. kérdés (vizsgaváltozat) | Jegyzet: 19. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 38,
+    "title": "A toxintermelő baktériumok ellen az egyik legeredményesebb immunológiai védelem",
+    "options": [
+      "antitestek és komplement",
+      "antitestek ls Th sejtek",
+      "antitestek és IL-2",
+      "Tc sejtek"
+    ],
+    "answer": "Helyes válasz: A) antitestek és komplement",
+    "explanation": "Antitestek neutralizálják a toxint, komplement a baktérium ellen hat.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 08_fertözés_immundef.pdf – 27. PDF-oldal; 07_Bsejt.pdf – 41–42. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 7. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 15. kérdés (vizsgaváltozat) | Jegyzet: 22, 25. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 39,
+    "title": "A daganatok így menekülnek meg az immunrsz. támadásától:",
+    "options": [
+      "makrofág aktivációt végeznek",
+      "ledobálják az antigénjeiket",
+      "antitesteket termelnek",
+      "csökkentik az immunszervek vérellátását"
+    ],
+    "answer": "Helyes válasz: B) ledobálják az antigénjeiket",
+    "explanation": "Antigénvesztés/vedlés csökkenti a felismerést.",
+    "review": "Közvetett / pontosítandó — A 09/24. dia a tumorantigén-bemutatás csökkentését említi. A „ledobálás” konkrét mechanizmusát nem igazolja ugyanolyan egyértelműen; a lehetőségek közül B.",
+    "slides": "2026-os diasor: 09_tumorimm.pdf – 23–24. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 7. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 16. kérdés (vizsgaváltozat) | Jegyzet: 27–28. o.",
+    "status": "ind",
+    "correct": 1
+  },
+  {
+    "id": 40,
+    "title": "A B sejt receptorok affinitásérése így történik:",
+    "options": [
+      "szelekcióval",
+      "mutációval és szelekcióval",
+      "delécióval és szelekcióval",
+      "génátrendeződéssel"
+    ],
+    "answer": "Helyes válasz: B) mutációval és szelekcióval",
+    "explanation": "Szomatikus hipermutáció és szelekció a germinális centrumban.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 07_Bsejt.pdf – 31–34. PDF-oldal; 05_Agreceptor.pdf – 66. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 8. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 17. kérdés (vizsgaváltozat) | Jegyzet: 21. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 41,
+    "title": "A T sejtek kostimulációjában ez a molekula döntő szerepet játszik:",
+    "options": [
+      "az egyik koplement receptor",
+      "CD8 és CD4",
+      "IgM felszíni antitest",
+      "CD28"
+    ],
+    "answer": "Helyes válasz: D) CD28",
+    "explanation": "CD28–CD80/CD86 a klasszikus pozitív kostimuláció.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 30–34. PDF-oldal; 12_Összefoglalas_261209.pdf – 32. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 8. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 18. kérdés (vizsgaváltozat) | Jegyzet: 19. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 42,
+    "title": "A daganatok ellen a felsoroltak közül a leghatékonyabb védelmet nyújtják",
+    "options": [
+      "antitestek és komplement",
+      "B sejtek és hízósejtek",
+      "NK sejtek",
+      "gyulladási citokinek, főleg az IL-6"
+    ],
+    "answer": "Helyes válasz: C) NK sejtek",
+    "explanation": "NK-sejt; a felsoroltak közül. CTL-ek is kulcsfontosságúak, de itt nem szerepelnek.",
+    "review": "Közvetett / pontosítandó — A 06/87. dia NK-t és tumorölést kapcsol össze, a 09/19. dia CD8 CTL-t is kiemel. C csak a felsorolt opciók között értendő, nem általános rangsor.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 69–71,86–87. PDF-oldal; 09_tumorimm.pdf – 19. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 8. PDF-oldal; Kérdések.pdf, 7. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 19. kérdés (vizsgaváltozat) | Jegyzet: 19, 27. o.",
+    "status": "ind",
+    "correct": 2
+  },
+  {
+    "id": 43,
+    "title": "Az érett B sejtek membránjában kimutatható",
+    "options": [
+      "MHC III",
+      "α és β lánc vagy γ és δ lánc",
+      "α és β lánc és γ és δ lánc",
+      "IgB"
+    ],
+    "answer": "Hibás vagy vitatható kérdés – lásd a magyarázatot",
+    "explanation": "Hibás eredeti kérdés: a naiv érett B-sejt felszínén IgM és IgD, valamint Igα/Igβ van; a B opció TCR-láncokat sorol. A vizsgalap kulcsa B, valószínűleg T-sejtet akartak kérdezni.",
+    "review": "Bizonytalan / hibás kérdés — A 05/4. dia IgM és IgD-t mutat a B-sejten, a 06/3. dia αβ és γδ T-sejteket. Nincs pontos helyes opció; B csak akkor, ha a kérdés T-sejtről szólna.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 4,22–23. PDF-oldal; 06_Tsejt.pdf – 3. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 8. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 4. PDF-oldal, 20. kérdés (vizsgaváltozat) | Jegyzet: 16, 20. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 44,
+    "title": "A természetes ölősejteket (NK) aktiváló szignál",
+    "options": [
+      "alacsony ellenanyag szint",
+      "magas ellenanyag szint",
+      "alacsony MHC expresszió",
+      "magas MHC expresszió"
+    ],
+    "answer": "Helyes válasz: C) alacsony MHC expresszió",
+    "explanation": "Alacsony MHC I csökkenti az NK gátló jelét (missing self).",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 86–87. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 8. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 21. kérdés (vizsgaváltozat) | Jegyzet: 8, 19. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 45,
+    "title": "A CD3 ezen sejt markere",
+    "options": [
+      "B sejt",
+      "T sejt",
+      "makrofág",
+      "neutrofil granulocita"
+    ],
+    "answer": "Helyes válasz: B) T sejt",
+    "explanation": "CD3 a TCR-komplex része, T-sejtmarker.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 19. PDF-oldal; 06_Tsejt.pdf – 3. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 8. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 22. kérdés (vizsgaváltozat) | Jegyzet: 18. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 46,
+    "title": "A kóros autoimmunitásra nem jellemző",
+    "options": [
+      "magas autoantitest szint",
+      "keresztreakció",
+      "erős immuntolerancia",
+      "krónikus, elhúzódó jelleg"
+    ],
+    "answer": "Helyes válasz: C) erős immuntolerancia",
+    "explanation": "Autoimmunitásban az öntolerancia sérül.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 10_tolerancia_immunitas_261125.pdf – 2–6,37–40. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 9. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 23. kérdés (vizsgaváltozat) | Jegyzet: 18–19, 29. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 47,
+    "title": "Az akut fázis reakció biológiai hatása",
+    "options": [
+      "gyulladásgátlás",
+      "gyulladásfokozás",
+      "antitesttermelés gátlása",
+      "antitesttermelés fokozása"
+    ],
+    "answer": "Helyes válasz: A) gyulladásgátlás",
+    "explanation": "A tananyag a gyulladás lezárását/gátlását hangsúlyozza; az akut fázisválasz egyes elemei proinflammatorikusak is.",
+    "review": "Diasor alátámasztja — Az oktató 03/44. diája szó szerint: „Az AFR eredménye: a szisztémás, akut gyulladás gátlása”. A válasz tehát közvetlenül igazolt.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 43–44. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 9. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 24. kérdés (vizsgaváltozat) | Jegyzet: 23–24. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 48,
+    "title": "Milyen struktúrák kötik a human immunhiány vírust (HIV) a T sejteken",
+    "options": [
+      "CD8 és CD4",
+      "CD4 és kemokin receptor",
+      "CD4",
+      "CD8 és kemokin receptor"
+    ],
+    "answer": "Helyes válasz: B) CD4 és kemokin receptor",
+    "explanation": "CD4 és CCR5 vagy CXCR4 kemokin-koreceptor.",
+    "review": "Közvetett / pontosítandó — A friss HIV-részben nem találtam egyértelmű CD4 + CCR5/CXCR4 mechanizmusábrát (08/37–38). B a korábbi jegyzet/általános immunológia szerint helyes; a diasor nem igazolja közvetlenül.",
+    "slides": "2026-os diasor: 08_fertözés_immundef.pdf – 37–38. PDF-oldal; 06_Tsejt.pdf – 9. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 9. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 25. kérdés (vizsgaváltozat) | Jegyzet: 18, 25. o.",
+    "status": "ind",
+    "correct": 1
+  },
+  {
+    "id": 49,
+    "title": "Milyen hatása van a komplementaktiváció közben termelődő kispeptideknek",
+    "options": [
+      "Gátolják a gyulladást, mert többek között anafilaktikus hatásuk van.",
+      "Fokozzák a gyulladást, mert gátolják az opszonizációt.",
+      "Gátolják a gyulladást, mert többek között kemotaktikus hatásuk van.",
+      "Fokozzák a gyulladást, mert többek között kemotaktikus hatásuk van."
+    ],
+    "answer": "Helyes válasz: D) Fokozzák a gyulladást, mert többek között kemotaktikus hatásuk van.",
+    "explanation": "C3a/C5a anafilatoxin, különösen C5a kemotaktikus; fokozzák a gyulladást.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 27–29. PDF-oldal; 12_Összefoglalas_261209.pdf – 16. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 9. PDF-oldal; Kérdések.pdf, 8. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 26. kérdés (vizsgaváltozat) | Jegyzet: 13. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 50,
+    "title": "Az allergiás immunreakcióban szereplő immunglobulin",
+    "options": [
+      "IgA",
+      "IgG",
+      "IgE",
+      "IgM"
+    ],
+    "answer": "Helyes válasz: C) IgE",
+    "explanation": "I. típusú túlérzékenység: IgE–FcεRI, hízósejtek.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 11_Allergia, transzplantáció, várandóság 261202.pdf – 2,5,14–19. PDF-oldal; 07_Bsejt.pdf – 49. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 9. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 5. PDF-oldal, 27. kérdés (vizsgaváltozat) | Jegyzet: 16, 29. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 51,
+    "title": "Ez a faktor hízósejt degranulációt okoz",
+    "options": [
+      "hisztamin",
+      "C3b",
+      "C3a",
+      "C9"
+    ],
+    "answer": "Helyes válasz: C) C3a",
+    "explanation": "C3a anafilatoxin, degranulációt válthat ki.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 27–30. PDF-oldal; 11_Allergia, transzplantáció, várandóság 261202.pdf – 19–20. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 9. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 6. PDF-oldal, 28. kérdés (vizsgaváltozat) | Jegyzet: 13, 29. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 52,
+    "title": "Az akut fázis fehérjék nagy része itt termelődik",
+    "options": [
+      "májsejtek",
+      "makrofágok",
+      "hipofízis",
+      "B limfociták"
+    ],
+    "answer": "Helyes válasz: A) májsejtek",
+    "explanation": "IL-6, IL-1, TNF hatására főként hepatocyták termelik.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 39–40. PDF-oldal; 12_Összefoglalas_261209.pdf – 19. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 10. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 6. PDF-oldal, 29. kérdés (vizsgaváltozat) | Jegyzet: 23–24. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 53,
+    "title": "Alacsony affinitású antitesteket termelnek",
+    "options": [
+      "A B1 sejtek",
+      "A B2 sejte",
+      "Th sejtek",
+      "Tc sejtek"
+    ],
+    "answer": "Helyes válasz: A) A B1 sejtek",
+    "explanation": "B1-sejtek természetes, jellemzően alacsony affinitású IgM-et termelnek.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 07_Bsejt.pdf – 37–38. PDF-oldal; 10_tolerancia_immunitas_261125.pdf – 17–23. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 10. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2017-jan.pdf, 6. PDF-oldal, 30. kérdés (vizsgaváltozat) | Jegyzet: 21. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 54,
+    "title": "A primer immunválaszra jellemző a:",
+    "options": [
+      "rövid latencia, alacsony amplitúdó",
+      "hosszabb latencia, alacsony amplitúdó (IgM)",
+      "rövid latencia, magas amplitúdó",
+      "hosszabb latencia, magas aplitúdó"
+    ],
+    "answer": "Helyes válasz: B) hosszabb latencia, alacsony amplitúdó (IgM)",
+    "explanation": "Első találkozáskor hosszabb latencia, kisebb amplitúdó, korán IgM.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 53. PDF-oldal; 07_Bsejt.pdf – 16–17. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 10. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 2. PDF-oldal, 1. kérdés (vizsgaváltozat) | Jegyzet: 4–5. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 55,
+    "title": "Antigénspecifikus receptoruk van",
+    "options": [
+      "T sejt, B sejt, makrofág",
+      "hízósejt, nutrofil granulocita, makrofág",
+      "eosinofil granulocita, T sejt, makrofág",
+      "T sejt, B sejt"
+    ],
+    "answer": "Helyes válasz: D) T sejt, B sejt",
+    "explanation": "BCR és TCR a B-, illetve T-sejtek antigénspecifikus receptora.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 3,26. PDF-oldal; 02_Veleszületett_immunitás.pdf – 4. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 10. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 2. PDF-oldal, 2. kérdés (vizsgaváltozat) | Jegyzet: 16–19. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 56,
+    "title": "A perifériás immunszervek közé tartozik",
+    "options": [
+      "csontvelő, csecsemőmirigy",
+      "lép, nyirokcsomó, csontvelő",
+      "lép, nyirokcsomó, bőr-immunrendszer",
+      "lép, máj, csecsemőmirigy"
+    ],
+    "answer": "Helyes válasz: C) lép, nyirokcsomó, bőr-immunrendszer",
+    "explanation": "Lép, nyirokcsomók és bőr/nyálkahártya immunrendszere perifériás.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 39,42–45,47. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 10. PDF-oldal; Kérdések.pdf, 9. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 2. PDF-oldal, 3. kérdés (vizsgaváltozat) | Jegyzet: 5. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 57,
+    "title": "Az MHC II fehérjék előfordulása:",
+    "options": [
+      "egyes, az immunválaszban szereplő sejteken",
+      "minden sejtmagban megtalálhatók",
+      "sejtmaggal rendelkező sejteken található",
+      "haploid ivarsejtek kivételével minden diploid sejten"
+    ],
+    "answer": "Helyes válasz: A) egyes, az immunválaszban szereplő sejteken",
+    "explanation": "MHC II jellemzően professzionális antigénbemutató sejteken.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 11,13,25. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 10. PDF-oldal; Kérdések.pdf, 10. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 2. PDF-oldal, 5. kérdés (vizsgaváltozat) | Jegyzet: 14. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 58,
+    "title": "Az MHC I fehérjék szerkezete",
+    "options": [
+      "egy variábilis, egy konstans láncból áll",
+      "két variábilis, két konstans láncból áll",
+      "két variábilis láncból áll",
+      "két nehéz és két könnyű láncból áll"
+    ],
+    "answer": "Helyes válasz: A) egy variábilis, egy konstans láncból áll",
+    "explanation": "MHC I: polimorf α nehézlánc és nem polimorf β2-mikroglobulin.",
+    "review": "Közvetett / pontosítandó — A 04/12. szerkezeti ábra egy α láncot és β2-mikroglobulint mutat. A a vizsgán használt egyszerűsített leírás.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 12,30–31. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 11. PDF-oldal; Kérdések.pdf, 10. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 2. PDF-oldal, 6. kérdés (vizsgaváltozat) | Jegyzet: 14. o.",
+    "status": "ind",
+    "correct": 0
+  },
+  {
+    "id": 59,
+    "title": "Az exogén antigének bemutatásában fontos szerepet játszik",
+    "options": [
+      "komplementrendszer",
+      "lizoszóma",
+      "MHC I",
+      "proteaszóma"
+    ],
+    "answer": "Helyes válasz: B) lizoszóma",
+    "explanation": "Endoszomális/lizoszomális proteázok bontják a felvett fehérjét.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 40,51. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 11. PDF-oldal; Kérdések.pdf, 10. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 2. PDF-oldal, 7. kérdés (vizsgaváltozat) | Jegyzet: 15. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 60,
+    "title": "Az endogén antigének bemutatása",
+    "options": [
+      "minden magvas sejt által",
+      "dendritikus sejtek és T-sejtek végzik",
+      "dendritikus sejtek, makrofágok, és B sejtek végzik",
+      "B és T sejtek végzik"
+    ],
+    "answer": "Helyes válasz: A) minden magvas sejt által",
+    "explanation": "A legtöbb magvas sejt MHC I-en prezentál endogén peptideket.",
+    "review": "Diasor alátámasztja — A 04/11. dia szó szerint minden magvas sejtet jelöl, a 04/13. táblázat részletezi a szöveteket.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 11,32–34. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 11. PDF-oldal; Kérdések.pdf, 10. oldal (azonos vagy közeli változat); vizsga 2016-dec.pdf, 3. PDF-oldal, 8. kérdés (vizsgaváltozat) | Jegyzet: 14–15. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 61,
+    "title": "Mit ismer fel a TCR?",
+    "options": [
+      "idegen antigéneket",
+      "egy natív antigén epitópját",
+      "az antigénprezentáló sejtek által bemutatott antigéneket",
+      "az antigénprezentáló sejteken MHC molekula által bemutatott antigéneket",
+      "idegen MHC-t"
+    ],
+    "answer": "Helyes válasz: D) az antigénprezentáló sejteken MHC molekula által bemutatott antigéneket",
+    "explanation": "A hagyományos αβ TCR peptid–MHC komplexet ismer fel.",
+    "review": "Diasor alátámasztja — A 06/3. és 30. dia az αβ TCR-re igazolja a peptid–MHC felismerést; a γδ T-sejtekre nem általánosítható.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 27,29,32. PDF-oldal; 06_Tsejt.pdf – 3,30. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 11. PDF-oldal | Jegyzet: 14–18. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 62,
+    "title": "A proteaszóma feladata:",
+    "options": [
+      "4-5 aminosavból álló peptidekre hasítja az exogén fehérjék kis mintáját",
+      "12-21 aminosavból álló peptidekre hasítja az endogén fehérjék kis mintáját",
+      "12-21 aminosavból álló peptidekre hasítja az exogén fehérjék kis mintáját",
+      "8-9 aminosavból álló peptidekre hasítja az endogén fehérjék kis mintáját",
+      "8-9 aminosavból álló peptidekre hasítja az exogén fehérjék kis mintáját"
+    ],
+    "answer": "Helyes válasz: D) 8-9 aminosavból álló peptidekre hasítja az endogén fehérjék kis mintáját",
+    "explanation": "A vizsgában 8–9 aminosav; a proteaszóma változó hosszúságú peptideket állít elő, melyek tovább is hasadhatnak.",
+    "review": "Közvetett / pontosítandó — A 04/34. dia a proteaszóma után 8–9 aminosavas peptid + MHC I komplexet mutat. D a várt válasz; a dia nem állítja, hogy a proteaszóma minden terméke ilyen hosszú.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 31–34. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 11. PDF-oldal | Jegyzet: 14. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 63,
+    "title": "A máj akutfázis fehérjéi közé tartozik",
+    "options": [
+      "minden komplement fehérje",
+      "IL-6",
+      "kemokinek",
+      "fibrinogén",
+      "szolubilis citokin receptorok"
+    ],
+    "answer": "Helyes válasz: D) fibrinogén",
+    "explanation": "A fibrinogén májeredetű akut fázisfehérje.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 40–41. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 11. PDF-oldal | Jegyzet: 23–24. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 64,
+    "title": "A klasszikus komplement aktiváció résztvevői:",
+    "options": [
+      "C1b, C2b, C3b",
+      "C2b, C3b, Bb",
+      "C3b, C4b, D",
+      "C2b, C3b, C4b",
+      "C3b, Bb, D"
+    ],
+    "answer": "Helyes válasz: D) C2b, C3b, C4b",
+    "explanation": "A régi nevezéktan C2b-nek nevezi a nagy aktív fragmentumot; a szokásos mai jelölés C4b2a. A klasszikus úton C4, C2 és C3 hasad.",
+    "review": "Diasor alátámasztja — D közvetlenül igazolt. Az oktató 03/8. és 12/12. diáján C2b + C4b a klasszikus C3-konvertáz. A vizsgán ezt a nevezéktant használjuk; más forrásokban C4b2a.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 8,12–13. PDF-oldal; 12_Összefoglalas_261209.pdf – 12. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 12. PDF-oldal | Jegyzet: 11–13. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 65,
+    "title": "Mely sejtek rendelkeznek antigén specifikus receptorral?",
+    "options": [
+      "granulociták",
+      "NK-sejtek",
+      "CD8-effektor T-limfociták",
+      "Professzionális antigén-bemutató sejtek",
+      "egyik sem"
+    ],
+    "answer": "Helyes válasz: C) CD8-effektor T-limfociták",
+    "explanation": "CD8 effektor T-sejten TCR van. A professzionális APC-k nem mind rendelkeznek BCR-rel.",
+    "review": "Közvetett / pontosítandó — C minden ilyen sejtre igaz; D csak egyes professzionális APC-kre (B-sejt). Az APC kategória egészére nem igaz.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 3,69. PDF-oldal; 05_Agreceptor.pdf – 3. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 12. PDF-oldal | Jegyzet: 18–19. o.",
+    "status": "ind",
+    "correct": 2
+  },
+  {
+    "id": 66,
+    "title": "Az alábbi receptorok közül, melyik nem PAMP receptor?",
+    "options": [
+      "TLR-9",
+      "Lektin-receptor",
+      "Scavenger-receptor",
+      "Pentraxin",
+      "LPS-receptor"
+    ],
+    "answer": "Nincs egyértelmű helyes válasz a 2026-os diasor szerint",
+    "explanation": "A korábbi D (pentraxin) nem tartható egyértelműen: az oktató a pentraxinokat a szecernált PRR-ek közé sorolja. Csak membránreceptorokra szűkítve lenne D.",
+    "review": "Bizonytalan / hibás kérdés — Korábban D-t jelöltem. A 02/60. dia kifejezetten a szecernált PRR-ek közé sorolja a pentraxinokat (SAP, CRP); a 02/54. dia a lektin-, scavenger- és Toll-receptorokat a membrán-PRR-ek közé. Az LPS is PAMP. A diasor tág terminológiájával nincs egyértelmű helyes opció. D csak akkor, ha sejtfelszíni receptorra szűkítjük, amit a kérdés nem tesz meg.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 54–55,60. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 12. PDF-oldal | Jegyzet: 9–10, 23–24. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 67,
+    "title": "A lektinfüggő komplementaktiváció során nem szerepel a",
+    "options": [
+      "C3b-B faktor erősítő hurok",
+      "C5 és C6",
+      "C5 és C7",
+      "C3",
+      "C8"
+    ],
+    "answer": "Feltételesen A) C3b–B faktor erősítő hurok",
+    "explanation": "Az izolált lektinút C4bC2b konvertázához nem kell B faktor, de az oktató 03/12. ábrája mutatja a lektinút rákapcsolódását az alternatív amplifikációra.",
+    "review": "Bizonytalan / hibás kérdés — A 03/12. dia a lektinút C3b-jét is összekapcsolja az alternatív amplifikációs hurokkal; 03/13. szerint az önálló MBL-út korai elemei MBL/MASP, C4, C2. A csak az izolált út kötelező elemeire szűkítve védhető; szó szerint nincs biztos válasz.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 9,12–14. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 12. PDF-oldal | Jegyzet: 12. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 68,
+    "title": "Az idiotípus:",
+    "options": [
+      "az antitest nehézláncok konstans epitópja",
+      "az antitest nehézláncok variábilis epitópja",
+      "az antitest könnyűláncok konstans epitópja",
+      "az antigénkötő felület variábilis epitópja",
+      "az antigénkötő felület konstans epitópja"
+    ],
+    "answer": "Helyes válasz: D) az antigénkötő felület variábilis epitópja",
+    "explanation": "Idiotípus: az Ig variábilis régiójának egyedi antigéndeterminánsai (idiotópok), nem kizárólag egyetlen CDR.",
+    "review": "Diasor alátámasztja — A 07/39 és 10/30. dia a CDR-ekhez köti az idiotípus fogalmát; D a legjobb opció.",
+    "slides": "2026-os diasor: 07_Bsejt.pdf – 39. PDF-oldal; 10_tolerancia_immunitas_261125.pdf – 30–32. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 12. PDF-oldal | Jegyzet: 20–21. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 69,
+    "title": "A tumorok túlélésében lényeges elem",
+    "options": [
+      "a komplement rendszer aktivációja",
+      "az MHC kifejeződés csökkenése a tumorsejteken",
+      "az MHC kifejeződés emelkedése a tumorsejteken",
+      "az akut fázis reakció fokozódása",
+      "a lymphociták génátrendeződésének gátlása"
+    ],
+    "answer": "Helyes válasz: B) az MHC kifejeződés csökkenése a tumorsejteken",
+    "explanation": "Kevesebb MHC I miatt a CTL rosszabbul ismeri fel a tumort; NK-érzékenység nőhet.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 09_tumorimm.pdf – 23–26. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 13. PDF-oldal | Jegyzet: 19, 27. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 70,
+    "title": "A PD ligand",
+    "options": [
+      "serkentő hatású citokin",
+      "gátló hatású citokin",
+      "serkentő hatású kostimulátor",
+      "gátló hatású kostimulátor",
+      "egyik sem"
+    ],
+    "answer": "Helyes válasz: D) gátló hatású kostimulátor",
+    "explanation": "PD-L1 a PD-1 gátló receptor liganduma, negatív kostimuláció/checkpoint.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 09_tumorimm.pdf – 21,26–28. PDF-oldal; 06_Tsejt.pdf – 30. PDF-oldal",
+    "source": "Kérdés forrása: immunológia_Kérdések_bővített.pdf, 13. PDF-oldal | Jegyzet: 27–28. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 71,
+    "title": "Az alábbi állítások közül melyik helyes?",
+    "options": [
+      "A gyulladás a normális immunválasz része, amely a szervezetet fertőzéstől és az idegen anyagoktól védi.",
+      "A gyulladás a szervezet irritációra, sérülésre vagy traumára adott immunválasza.",
+      "A gyulladás a szervezet védelmét szolgáló sejtes és biokémiai események sorozata.",
+      "Mindegyik.",
+      "Egyik sem."
+    ],
+    "answer": "Helyes válasz: D) Mindegyik.",
+    "explanation": "Mindhárom igaz: a gyulladás fertőzésre és sérülésre is adott védekező reakció.",
+    "review": "Közvetett / pontosítandó — A 03/37. dia fertőzést és egyéb kémiai/fizikai károsító hatásokat említ. Mindhárom állítás a gyulladás leírásával összeegyeztethető; D.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 35–38,41. PDF-oldal",
+    "source": "Kérdés forrása: Kérdések.pdf, 4. oldal; regebbi.pdf, 3. oldal | Jegyzet: 23–24. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 72,
+    "title": "Az elsődleges immunválaszra nem jellemző:",
+    "options": [
+      "rövid latencia, magas amplitúdó",
+      "hosszabb latencia, alacsony amplitúdó",
+      "IgM termelés",
+      "még nincs memória"
+    ],
+    "answer": "Helyes válasz: A) rövid latencia, magas amplitúdó",
+    "explanation": "Ez a szekunder válasz jellemzője.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 53. PDF-oldal; 07_Bsejt.pdf – 16–17. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 1. PDF-oldal | Jegyzet: 4–5. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 73,
+    "title": "Az MHC III fehérjék szerkezete:",
+    "options": [
+      "egy variábilis, egy konstans láncból áll",
+      "két variábilis, két konstans láncból áll",
+      "két variábilis láncból áll",
+      "egyik sem"
+    ],
+    "answer": "Helyes válasz: D) egyik sem",
+    "explanation": "Az MHC III régió több eltérő fehérjét kódol, pl. komplementkomponenseket, nem egységes antigénprezentáló molekula.",
+    "review": "Közvetett / pontosítandó — A 03/16 és 04/19. dia MHC III génrégióhoz sorol komplementfehérjéket; D következtetés, nem egységes molekulaszerkezet.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 16. PDF-oldal; 04_MHC_antigenprezentacio.pdf – 19. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 1. PDF-oldal | Jegyzet: 13–14. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 74,
+    "title": "Az endogén antigének bemutatásában nem játszik szerepet:",
+    "options": [
+      "komplementrendszer",
+      "TAP",
+      "MHC I",
+      "proteaszóma"
+    ],
+    "answer": "Helyes válasz: A) komplementrendszer",
+    "explanation": "A másik három a klasszikus endogén út része.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 34. PDF-oldal; 03_Komplement.pdf – 3. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 1. PDF-oldal | Jegyzet: 14. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 75,
+    "title": "Az antigénreceptorok közé tartozik:",
+    "options": [
+      "T-sejt-receptorok és Fc receptor",
+      "komplement receptorok és Fc receptor",
+      "Toll receptorok és az antitestek",
+      "az antitestek és a T-sejt-receptorok"
+    ],
+    "answer": "Helyes válasz: D) az antitestek és a T-sejt-receptorok",
+    "explanation": "Az antigénspecifikus adaptív receptorok a BCR/Ig és TCR.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 3,26. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 2. PDF-oldal; vizsga 2013-01-09.pdf (korábbi gyűjteményben jelzett párhuzamos változat) | Jegyzet: 16–18. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 76,
+    "title": "Az antigénreceptorok sokféleségének forrása:",
+    "options": [
+      "csontvelő és csecsemőmirigy mirigyes szerkezete",
+      "RNS alternatív splicing",
+      "génátrendeződés",
+      "embrionális máj érése"
+    ],
+    "answer": "Helyes válasz: C) génátrendeződés",
+    "explanation": "V(D)J rekombináció a sokféleség alapja.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 44–47,64–68. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 2. PDF-oldal | Jegyzet: 16–17. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 77,
+    "title": "Az antigénreceptorok sokfélesége ezen a molekuláris szinten jön létre:",
+    "options": [
+      "DNS",
+      "mRNS",
+      "fehérje",
+      "mindhárom"
+    ],
+    "answer": "Helyes válasz: A) DNS",
+    "explanation": "A szomatikus génátrendeződés DNS-szinten zajlik.",
+    "review": "Közvetett / pontosítandó — A 05/44. dia explicit DNS-átrendeződést mond, a 05/64. dia viszont a H×L lánckombinációt is diverzitási forrásként nevezi meg. A a génátrendeződésre biztos; a teljes receptor-diverzitásra a kérdés tágabb, D-t nem igazolja egyértelműen az mRNS-szint miatt.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 44,50,64. PDF-oldal; 12_Összefoglalas_261209.pdf – 9–10. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 2. PDF-oldal | Jegyzet: 16–17. o.",
+    "status": "ind",
+    "correct": 0
+  },
+  {
+    "id": 78,
+    "title": "Mi a negatív szelekció?",
+    "options": [
+      "a thymusban elpusztulnak a saját MHC-t felismerő sejtek",
+      "a thymusban életben maradnak a saját MHC-t felismerő sejtek",
+      "a thymusban elpusztulnak a saját antigéneket erősen felismerő sejtek",
+      "a thymusban életben maradnak a saját antigéneket erősen felismerő sejtek"
+    ],
+    "answer": "Helyes válasz: C) a thymusban elpusztulnak a saját antigéneket erősen felismerő sejtek",
+    "explanation": "Erős saját peptid–MHC felismerés → klonális deléció; egy részük Treg irányba differenciálódik.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 20,23–25. PDF-oldal; 10_tolerancia_immunitas_261125.pdf – 4. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 2. PDF-oldal; vizsga 2016-dec.pdf (párhuzamos változat) | Jegyzet: 18–19. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 79,
+    "title": "A T-sejt növekedési faktora:",
+    "options": [
+      "IL-1",
+      "IL-2",
+      "IL-4",
+      "IL-6"
+    ],
+    "answer": "Helyes válasz: B) IL-2",
+    "explanation": "Az aktivált T-sejt IL-2-je proliferációt indukál.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 38. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2013-01-09.pdf, 5. PDF-oldal, 14. kérdés; vizsga 2016-dec.pdf, 4. PDF-oldal, 14. kérdés | Jegyzet: 19. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 80,
+    "title": "A vírusok elleni egyik legeredményesebb immunológiai védelem:",
+    "options": [
+      "antitestek",
+      "antitestek és Th sejtek",
+      "antitestek és IL-2",
+      "Tc sejtek"
+    ],
+    "answer": "Helyes válasz: D) Tc sejtek",
+    "explanation": "CTL elpusztítja a vírusfertőzött sejteket. Antitestek a szabad vírusokat neutralizálják.",
+    "review": "Diasor alátámasztja — A 08/30. dia szó szerint a sejtközvetített immunválaszt nevezi a legjelentősebbnek kialakult vírusfertőzés esetén. D (Tc) a legjobb.",
+    "slides": "2026-os diasor: 08_fertözés_immundef.pdf – 29–30,33. PDF-oldal; 12_Összefoglalas_261209.pdf – 26. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2013-01-09.pdf, 5. PDF-oldal, 15. kérdés; vizsga 2016-dec.pdf, 4. PDF-oldal, 15. kérdés | Jegyzet: 19, 25. o.",
+    "status": "ok",
+    "correct": 3
+  },
+  {
+    "id": 81,
+    "title": "A B-sejtek kostimulációjában ez a molekula döntő szerepet játszik:",
+    "options": [
+      "az egyik komplementreceptor",
+      "CD8 és CD4",
+      "IgM felszíni antitest",
+      "CD28"
+    ],
+    "answer": "Várt válasz: A) az egyik komplementreceptor",
+    "explanation": "A 2026-os B-sejt diasor a CR1/CR2-t a negatív kostimulációhoz sorolja (20. dia); pozitív B-sejt-kostimuláció: CD40–CD40L + Th2 citokinek (19. dia). A korábbi magyarázatot a vizsgaanyaghoz igazítottam.",
+    "review": "Közvetett / pontosítandó — A a megadott lehetőségek között. Fontos eltérés: 07/19. és 12/34. dia szerint a pozitív B-sejt-kostimuláció CD40–CD40L + Th2-citokin; a 07/20. dia a CR1–CR2-t negatív kostimulációhoz sorolja. A régi CR2-pozitív magyarázat nem a dia megfogalmazása.",
+    "slides": "2026-os diasor: 07_Bsejt.pdf – 19–20. PDF-oldal; 12_Összefoglalas_261209.pdf – 34–35. PDF-oldal; 03_Komplement.pdf – 22. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 3. PDF-oldal; vizsga 2016-dec.pdf (párhuzamos változat) | Jegyzet: 13, 20. o.",
+    "status": "ind",
+    "correct": 0
+  },
+  {
+    "id": 82,
+    "title": "Az érett T-sejtek membránjában kimutatható:",
+    "options": [
+      "IgG",
+      "α és β lánc VAGY γ és δ lánc",
+      "α és β lánc ÉS γ és δ lánc",
+      "IgE"
+    ],
+    "answer": "Helyes válasz: B) α és β lánc VAGY γ és δ lánc",
+    "explanation": "A TCR αβ vagy γδ heterodimer.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 3. PDF-oldal; 05_Agreceptor.pdf – 22–23. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 3. PDF-oldal | Jegyzet: 18–19. o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 83,
+    "title": "Az érett B-sejtek membránjában kimutatható:",
+    "options": [
+      "IgM",
+      "α és β lánc vagy γ és δ lánc",
+      "α és β lánc és γ és δ lánc",
+      "IgB"
+    ],
+    "answer": "Helyes válasz: A) IgM",
+    "explanation": "Az érett naiv B-sejt IgM és IgD felszíni immunglobulint expresszál.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 05_Agreceptor.pdf – 4. PDF-oldal; 07_Bsejt.pdf – 3. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2013-01-09.pdf, 6. PDF-oldal, 22. kérdés; vizsga 2016-dec.pdf, 4. PDF-oldal, 20. kérdés | Jegyzet: 16, 20. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 84,
+    "title": "Mi az immunológiai homunculus?",
+    "options": [
+      "az immunválasz idegi reprezentációja az agykérgen",
+      "a legveszélyesebb antigéneket semlegesítő immunválasz",
+      "a legkonzervatívabb antigéneket „eltakaró” immunválasz",
+      "a CD5-negatív B-sejtek által termelt autoantitestek"
+    ],
+    "answer": "Helyes válasz: C) a legkonzervatívabb antigéneket „eltakaró” immunválasz",
+    "explanation": "A természetes autoantitest-repertoár konzervált saját struktúrákat ismer fel; a régi tananyag megfogalmazása. A könyv 11. fejezete (PDF 84. oldal, nyomtatott 173. oldal) a konzervatív saját struktúrák védelmét és a természetes B1-autoantitesteket írja le.",
+    "review": "Diasor alátámasztja — A 10/25. dia a szervezet konzervált, alapvető antigénjeit felismerő antitesthálózatként definiálja. A 10/29. dia a specifikus autoantitestek védelmét hangsúlyozza.",
+    "slides": "2026-os diasor: 10_tolerancia_immunitas_261125.pdf – 23–29. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 4. PDF-oldal; vizsga 2013-01-09.pdf (korábbi gyűjteményben jelzett párhuzamos változat) | Jegyzet: 21 (kapcsolódó B1 téma). o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 85,
+    "title": "Melyik szubpopulációt érinti leginkább a thymusban a szelekció?",
+    "options": [
+      "kettős negatív (CD4−CD3−) thymocyták",
+      "kettős pozitív (CD4+CD3+) thymocyták",
+      "kettős pozitív (CD4+CD8+) B-sejtek",
+      "a fentiek közül egyiket sem"
+    ],
+    "answer": "Hibás vagy vitatható kérdés – lásd a magyarázatot",
+    "explanation": "A tényleges válasz CD4+CD8+ thymocyták. A B opció CD3-at ír CD8 helyett, C pedig B-sejtet. Szó szerint D; valószínűleg B-nek szánták.",
+    "review": "Bizonytalan / hibás kérdés — A 06/23–25. dia CD4+/CD8+ kettős pozitív T-thymocytát mutat. Az eredeti opciók között ilyen nincs. D szó szerint; B csak feltételezett elírás javításával.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 23–25. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 4. PDF-oldal; vizsga 2013-01-09.pdf (korábbi gyűjteményben jelzett párhuzamos változat) | Jegyzet: 18–19. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 86,
+    "title": "A granulocyta–endothel kölcsönhatás nyomán:",
+    "options": [
+      "csökken az integrinek termelődése a lymphocytákban",
+      "a HEV-ek visszaalakulnak arteriolákká",
+      "immunmemória jön létre",
+      "emelkedik az adhéziós fehérjék termelődése"
+    ],
+    "answer": "Helyes válasz: D) emelkedik az adhéziós fehérjék termelődése",
+    "explanation": "A gyulladás során adhéziós molekulák segítik a leukocyták kitapadását és extravazációját.",
+    "review": "Közvetett / pontosítandó — A 12/15–16. dia endotheliumot, szelektineket/integrineket és adhéziót mutat; a granulocyta–endothel kölcsönhatás utáni konkrét termelődésnövekedést nem fogalmazza meg egyértelműen. D a legjobb opció.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 27. PDF-oldal; 12_Összefoglalas_261209.pdf – 15–16. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 4. PDF-oldal; vizsga 2013-01-09.pdf (korábbi gyűjteményben jelzett párhuzamos változat) | Jegyzet: 6, 9, 23. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 87,
+    "title": "Az antigénreceptorok kialakulásának helye:",
+    "options": [
+      "csontvelő és csecsemőmirigy",
+      "lép és nyirokcsomó",
+      "idegrendszer",
+      "embrionális máj"
+    ],
+    "answer": "Helyes válasz: A) csontvelő és csecsemőmirigy",
+    "explanation": "BCR: csontvelő; TCR: thymus (felnőttben).",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 45. PDF-oldal; 05_Agreceptor.pdf – 44,47,59. PDF-oldal; 12_Összefoglalas_261209.pdf – 8. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 2. PDF-oldal; vizsga 2013-01-09.pdf (korábbi gyűjteményben jelzett párhuzamos változat); vizsga 2016-dec.pdf (párhuzamos változat) | Jegyzet: 5, 16–20. o.",
+    "status": "ok",
+    "correct": 0
+  },
+  {
+    "id": 88,
+    "title": "Az NK-sejtek kostimulációjában ez a molekula döntő szerepet játszik:",
+    "options": [
+      "TCR és CD28",
+      "CD8 és CD4",
+      "felszíni antitest",
+      "egyik sem"
+    ],
+    "answer": "Helyes válasz: D) egyik sem",
+    "explanation": "NK aktiváló és gátló receptorok egyensúlya; nincs TCR. Az FcγRIII antitesthez kötődve ADCC-t indíthat, de az NK nem felszíni Ig-t expresszáló sejt.",
+    "review": "Közvetett / pontosítandó — A 06/86–87. dia NK-aktiválást MHC I és aktiváló/gátló receptorok függvényében mutatja; D, a felsorolt opciók nem NK saját kostimulátorai.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 86–87. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2013-01-09.pdf, 3–4. PDF-oldal, 12. kérdés; vizsga 2016-dec.pdf, 3. PDF-oldal, 12. kérdés | Jegyzet: 8, 19. o.",
+    "status": "ind",
+    "correct": 3
+  },
+  {
+    "id": 89,
+    "title": "A kóros autoimmunitásra jellemző:",
+    "options": [
+      "magas autoantitest szint",
+      "kortikoszteroid rezisztencia",
+      "túl erős immuntolerancia",
+      "akut jelleg"
+    ],
+    "answer": "Helyes válasz: A) magas autoantitest szint",
+    "explanation": "Sok autoimmun kórképben emelkedett autoantitest-szint van, de nem mindegyikben.",
+    "review": "Közvetett / pontosítandó — A 10/40.,50.,53–55. dia az autoantitestek szerepét példázza, de nem minden autoimmun betegségben emelkedett a szintjük. A a legjobb opció.",
+    "slides": "2026-os diasor: 10_tolerancia_immunitas_261125.pdf – 2,37–40,50,53–55. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2013-01-09.pdf, 6. PDF-oldal, 24. kérdés; vizsga 2016-dec.pdf, 23. kérdés | Jegyzet: 18–19, 29. o.",
+    "status": "ind",
+    "correct": 0
+  },
+  {
+    "id": 90,
+    "title": "Milyen hatása van a komplementaktiváció közben termelődő kispeptideknek?",
+    "options": [
+      "fokozzák a gyulladást, mert gátolják az opszonizációt",
+      "gátolják a gyulladást, mert többek között anafilaktikus hatásuk van",
+      "fokozzák a gyulladást, mert többek között anafilaktikus hatásuk van",
+      "gátolják a gyulladást, mert serkentik a fagocitózist"
+    ],
+    "answer": "Helyes válasz: C) fokozzák a gyulladást, mert többek között anafilaktikus hatásuk van",
+    "explanation": "C3a, C5a anafilatoxinok, gyulladásfokozó hatás.",
+    "review": "Diasor alátámasztja — A megadott dia vagy ábra alátámasztja a korábbi megoldást.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 27–29. PDF-oldal; 12_Összefoglalas_261209.pdf – 12. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2013-01-09.pdf, 29. kérdés; vizsga 2016-dec.pdf, 26. kérdés | Jegyzet: 13. o.",
+    "status": "ok",
+    "correct": 2
+  },
+  {
+    "id": 91,
+    "title": "Ez a faktor nem okoz hízósejt-degranulációt:",
+    "options": [
+      "hisztamin",
+      "C3a",
+      "C2a",
+      "C5a"
+    ],
+    "answer": "Hibás vagy vitatható kérdés – lásd a magyarázatot",
+    "explanation": "A régi kulcs szerint A (hisztamin, a degranuláció terméke). C2a sem klasszikus anafilatoxin, ezért szó szerint legalább A és C; hibás egyválaszos feladat.",
+    "review": "Bizonytalan / hibás kérdés — A (hisztamin) a várható régi válasz, mert a hisztamin felszabaduló mediátor (11/6, 19–20). A 03/26. dia C2a-t is feltüntet a kis fragmentumok ábráján, de 03/27., 11/5. és 12/12. csak C3a/C4a/C5a-t sorol anafilatoxinként. Ezért C (C2a) is védhető; az anyag nem teljesen következetes.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 26–28. PDF-oldal; 11_Allergia, transzplantáció, várandóság 261202.pdf – 5–6,19–20. PDF-oldal; 12_Összefoglalas_261209.pdf – 12. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2016-dec.pdf, 28. kérdés; Immunológia-Tesztek.pdf, 1. oldal | Jegyzet: 13, 29. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 92,
+    "title": "Az „immun homunculus” kapcsán említettük:",
+    "options": [
+      "a B2-sejteket",
+      "a B1-sejteket",
+      "virtuális, nincs lokalizációja",
+      "limbikus kéreg"
+    ],
+    "answer": "Helyes válasz: B) a B1-sejteket",
+    "explanation": "B1-sejtek természetes autoreaktív IgM-et is termelnek. A könyv 11. fejezete (PDF 84. oldal) ezt közvetlenül alátámasztja.",
+    "review": "Diasor alátámasztja — A 10/23–29. diák egymás után tárgyalják a B1 természetes autoantitesteket és az immunhomunculust.",
+    "slides": "2026-os diasor: 10_tolerancia_immunitas_261125.pdf – 23–29. PDF-oldal; 07_Bsejt.pdf – 37–38. PDF-oldal",
+    "source": "Kérdés forrása: vizsga 2016-dec.pdf, 30. kérdés; Immunológia-Tesztek.pdf, 1. oldal | Jegyzet: 21 (kapcsolódó B1 téma). o.",
+    "status": "ok",
+    "correct": 1
+  },
+  {
+    "id": 93,
+    "title": "Mi a CD4 és CD8 molekulák biológiai funkciója?",
+    "options": [],
+    "answer": "Megoldás (opciók nem ismertek)",
+    "explanation": "MHC-koreceptorok: CD4 MHC II-höz, CD8 MHC I-hez kötődik.",
+    "review": "Hiányos kérdés – opciók nélkül — Az eredeti válaszlehetőségek nem maradtak fenn, így a helyes betűjel és az egyválaszos jelleg nem ellenőrizhető. A megadott fogalomhoz kapcsolódó diákat feltüntettem.",
+    "slides": "2026-os diasor: 06_Tsejt.pdf – 9,30. PDF-oldal; 04_MHC_antigenprezentacio.pdf – 32. PDF-oldal",
+    "source": "Kérdés forrása: Immunológia-Tesztek.pdf, 2017. dec. 21., 2. oldal (összefoglaló, opciók nélkül) | Jegyzet: 18. o.",
+    "status": "missing",
+    "correct": null
+  },
+  {
+    "id": 94,
+    "title": "Melyik nem akut fázisfehérje?",
+    "options": [],
+    "answer": "Megoldás (opciók nem ismertek)",
+    "explanation": "C3a: a C3 hasítási terméke, nem önállóan szintetizált akut fázisfehérje.",
+    "review": "Hiányos kérdés – opciók nélkül — Az eredeti válaszlehetőségek nem maradtak fenn, így a helyes betűjel és az egyválaszos jelleg nem ellenőrizhető. A megadott fogalomhoz kapcsolódó diákat feltüntettem.",
+    "slides": "2026-os diasor: 03_Komplement.pdf – 26–27,40. PDF-oldal; 12_Összefoglalas_261209.pdf – 19. PDF-oldal",
+    "source": "Kérdés forrása: Immunológia-Tesztek.pdf, 2017. dec. 21., 2. oldal (összefoglaló, opciók nélkül) | Jegyzet: 13, 23–24. o.",
+    "status": "missing",
+    "correct": null
+  },
+  {
+    "id": 95,
+    "title": "Az antitestek…",
+    "options": [],
+    "answer": "Megoldás (opciók nem ismertek)",
+    "explanation": "Az adaptív humorális válasz döntő komponensei.",
+    "review": "Hiányos kérdés – opciók nélkül — Az eredeti válaszlehetőségek nem maradtak fenn, így a helyes betűjel és az egyválaszos jelleg nem ellenőrizhető. A megadott fogalomhoz kapcsolódó diákat feltüntettem.",
+    "slides": "2026-os diasor: 01_Bevezető.pdf – 36. PDF-oldal; 05_Agreceptor.pdf – 4. PDF-oldal; 07_Bsejt.pdf – 41. PDF-oldal",
+    "source": "Kérdés forrása: Immunológia-Tesztek.pdf, 2017. dec. 21., 3. oldal (összefoglaló, opciók nélkül) | Jegyzet: 5, 22. o.",
+    "status": "missing",
+    "correct": null
+  },
+  {
+    "id": 96,
+    "title": "A hivatásos antigénprezentáló sejtekkel kapcsolatban igaz…",
+    "options": [],
+    "answer": "Megoldás (opciók nem ismertek)",
+    "explanation": "Aktivációjuk során fokozódik a kostimuláló molekulák és MHC II expressziója (különösen dendritikus sejtek).",
+    "review": "Hiányos kérdés – opciók nélkül — Az eredeti válaszlehetőségek nem maradtak fenn, így a helyes betűjel és az egyválaszos jelleg nem ellenőrizhető. A megadott fogalomhoz kapcsolódó diákat feltüntettem.",
+    "slides": "2026-os diasor: 02_Veleszületett_immunitás.pdf – 35. PDF-oldal; 04_MHC_antigenprezentacio.pdf – 45. PDF-oldal; 12_Összefoglalas_261209.pdf – 22. PDF-oldal",
+    "source": "Kérdés forrása: Immunológia-Tesztek.pdf, 2017. dec. 21., 3. oldal (összefoglaló, opciók nélkül) | Jegyzet: 8, 14–15, 19. o.",
+    "status": "missing",
+    "correct": null
+  },
+  {
+    "id": 97,
+    "title": "Az azonnali allergiás válaszban döntő szerepet játszik…",
+    "options": [],
+    "answer": "Megoldás (opciók nem ismertek)",
+    "explanation": "Hisztamin: gyors értágulat, permeabilitásfokozás és egyéb tünetek.",
+    "review": "Hiányos kérdés – opciók nélkül — Az eredeti válaszlehetőségek nem maradtak fenn, így a helyes betűjel és az egyválaszos jelleg nem ellenőrizhető. A megadott fogalomhoz kapcsolódó diákat feltüntettem.",
+    "slides": "2026-os diasor: 11_Allergia, transzplantáció, várandóság 261202.pdf – 5–6,19–23. PDF-oldal",
+    "source": "Kérdés forrása: Immunológia-Tesztek.pdf, 2017. dec. 21., 3. oldal (összefoglaló, opciók nélkül) | Jegyzet: 13, 29. o.",
+    "status": "missing",
+    "correct": null
+  },
+  {
+    "id": 98,
+    "title": "A tumorterápiák egyik új lehetősége…",
+    "options": [],
+    "answer": "Megoldás (opciók nem ismertek)",
+    "explanation": "A tumort infiltráló limfociták negatív kostimulációjának gátlása (checkpoint-blokád).",
+    "review": "Hiányos kérdés – opciók nélkül — Az eredeti válaszlehetőségek nem maradtak fenn, így a helyes betűjel és az egyválaszos jelleg nem ellenőrizhető. A megadott fogalomhoz kapcsolódó diákat feltüntettem.",
+    "slides": "2026-os diasor: 09_tumorimm.pdf – 26–28. PDF-oldal",
+    "source": "Kérdés forrása: Immunológia-Tesztek.pdf, 2017. dec. 21., 3. oldal (összefoglaló, opciók nélkül) | Jegyzet: 27–28. o.",
+    "status": "missing",
+    "correct": null
+  },
+  {
+    "id": 99,
+    "title": "A virális fertőzések elleni legeredményesebb immunológiai védelem (eltérő opciókkal):",
+    "options": [
+      "antitestek",
+      "antitestek és citotoxikus T-sejtek",
+      "citotoxikus T-sejtek (Tc)",
+      "antitestek és komplement"
+    ],
+    "answer": "Valószínű vizsgaválasz: C) citotoxikus T-sejtek",
+    "explanation": "A 08/30. dia a kialakult vírusfertőzés során a sejtközvetített immunválaszt nevezi a legjelentősebbnek. B az általános, teljesebb védelemre helyesebb lehet.",
+    "review": "Bizonytalan / hibás kérdés — A 08/30. dia külön hangsúlyozza, hogy kialakult fertőzés során a sejtközvetített immunválasz a legjelentősebb, így C (Tc) a tananyag alapján valószínűbb vizsgaválasz. B ugyanakkor tágabb, a vírus terjedését és fertőzött sejtek eliminálását egyaránt lefedi.",
+    "slides": "2026-os diasor: 08_fertözés_immundef.pdf – 29–30,33. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 2. PDF-oldal | Jegyzet: 19, 25. o.",
+    "status": "amb",
+    "correct": null
+  },
+  {
+    "id": 100,
+    "title": "Az exogén antigének bemutatása (eltérő opciókkal):",
+    "options": [
+      "minden magvas sejtben megtörténik",
+      "a dendritikus sejtek és T-sejtek végzik",
+      "a dendritikus sejtek és B-sejtek végzik",
+      "a B-sejtek és T-sejtek végzik"
+    ],
+    "answer": "Helyes válasz: C) a dendritikus sejtek és B-sejtek végzik",
+    "explanation": "A C a legjobb opció, de a makrofágok is professzionális APC-k.",
+    "review": "Közvetett / pontosítandó — C a legjobb opció, de a 04/11.,25.,41. diák a makrofágot is professzionális APC-ként jelölik. A válasz nem teljes felsorolás.",
+    "slides": "2026-os diasor: 04_MHC_antigenprezentacio.pdf – 11,25,40–41. PDF-oldal",
+    "source": "Kérdés forrása: gépelt kérdések.pdf, 1. PDF-oldal | Jegyzet: 14–15. o.",
+    "status": "ind",
+    "correct": 2
+  }
+]

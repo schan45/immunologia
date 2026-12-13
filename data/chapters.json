@@ -1,0 +1,1047 @@
+[
+  {
+    "id": 1,
+    "title": "Az immunológia alapjai",
+    "intro": "A szervezet védelme olyan, mint egy város biztonsági rendszere: határőrök, járőrök, hírvivők és speciális egységek dolgoznak együtt. Nem minden idegent kell elpusztítani, és saját sejtünk is válhat veszélyessé.",
+    "sections": [
+      [
+        "Mit ismer fel?",
+        "Antigén (Ag): olyan molekula vagy sejt, amelyre az immunrendszer reagálhat. Az epitóp az antigénnek az a kis része, amelyet egy receptor felismer. Veszélyes vagy ártalmatlan? A mikrobiota például idegen, de sokszor hasznos.",
+        "11–14, 20–22"
+      ],
+      [
+        "Az öt alapelv",
+        "Specificitás: pontos felismerés. Szenzitivitás: kis antigénmennyiség is elég. Memória: a következő találkozás gyorsabb. Klónszelekció: a már létező megfelelő limfocita szaporodik. Homeosztázis: a védekezés után visszaáll az egyensúly.",
+        "20–29"
+      ],
+      [
+        "Hol zajlik?",
+        "Centrális szervek: csontvelő (B-sejt-érés), thymus (T-sejt-érés). Perifériás szervek: lép, nyirokcsomók, nyálkahártyákhoz és bőrhöz kapcsolt nyirokszövetek. A nyirok elvezeti a szöveti folyadékot; a nyirokcsomókban találkoznak antigénnel a recirkuláló limfociták. HEV: belépési út a vérből.",
+        "9, 15–17, 39–50"
+      ],
+      [
+        "Két védelmi rendszer",
+        "A veleszületett gyors, korlátozott mintázatfelismeréssel működik. A szerzett lassabban indul, specifikus és memóriát képez. A B-sejtek ellenanyagokat termelő plazmasejtekké, a T-sejtek effektor és memóriasejtekké fejlődnek. A CD-jelölések sejtfelszíni molekulákat azonosítanak.",
+        "19, 30–38, 51–53"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Tulajdonság",
+        "Veleszületett",
+        "Szerzett"
+      ],
+      "rows": [
+        [
+          "Sebesség",
+          "Azonnali",
+          "Napok"
+        ],
+        [
+          "Felismerés",
+          "PAMP/DAMP mintázat",
+          "Antigénspecifikus"
+        ],
+        [
+          "Memória",
+          "Klasszikusan nincs",
+          "Van"
+        ],
+        [
+          "Fő elemek",
+          "Fagociták, NK, komplement",
+          "T, B, antitestek"
+        ]
+      ]
+    },
+    "flow": [
+      "Antigén",
+      "Megfelelő klón",
+      "Szaporodás",
+      "Effektor + memória"
+    ],
+    "figures": [
+      [
+        39,
+        "Centrális és perifériás immunszervek"
+      ],
+      [
+        25,
+        "Klónszelekció"
+      ],
+      [
+        53,
+        "Primer és szekunder immunválasz"
+      ]
+    ],
+    "key": "A specifikus receptorok már az antigénnel való találkozás előtt kialakulnak.",
+    "filename": "01_Bevezető.pdf",
+    "page_count": 59
+  },
+  {
+    "id": 2,
+    "title": "Veleszületett immunitás",
+    "intro": "Ez a gyors elsősegély: a szervezet akadályokat épít, felismeri a veszély jellegzetes mintázatait, majd helyben megpróbálja eltakarítani a kórokozót.",
+    "sections": [
+      [
+        "Barrierek és oldott anyagok",
+        "Bőr, nyálkahártya, nyák, savas pH, lizozim, defenzinek, komplement és természetes antitestek. A lizozim a baktériumfalat bontja, a defenzin membránt károsít. A fagociták reaktív oxigéngyökökkel és NO-val is ölnek; NADPH-oxidáz-hiány esetén krónikus granulomatózus betegség alakulhat ki.",
+        "12–20"
+      ],
+      [
+        "Veszélyfelismerés",
+        "PAMP: a kórokozók jellegzetes mintázata (pl. LPS). DAMP: sérült saját sejtekből származó veszélyjel. PRR: az ezeket felismerő receptor, pl. TLR. A PRR lehet membrán-, endoszóma- vagy citoszolbeli, illetve szecernált; az oktató a pentraxinokat (CRP, SAP) is ide sorolja.",
+        "9, 46–60"
+      ],
+      [
+        "Sejtek",
+        "Neutrofil: gyors fagocitózis, ROS és NET-ek. Makrofág: fagocitál, citokint termel, M1 gyulladásos, M2 helyreállító jellegű. Dendritikus sejt: antigént visz a nyirokcsomóba, T-sejtet aktivál. Hízósejt: mediátorokat bocsát ki. NK: veszélyes sejteket öl, nincs átrendezett antigénreceptora.",
+        "21–39"
+      ],
+      [
+        "Opszonizáció és toborzás",
+        "A kórokozó megjelölése C3b-vel vagy IgG-vel segíti a fagocitózist: a falósejt komplement- vagy Fc-receptora kapcsolódik a jelöléshez. A kemokinek a fertőzéshez irányítják a sejteket; gördülés, tapadás, diapedézis után lépnek ki az érből.",
+        "27–32, 40–45"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Sejt",
+        "Feladat"
+      ],
+      "rows": [
+        [
+          "Neutrofil",
+          "Gyors bekebelezés"
+        ],
+        [
+          "Makrofág",
+          "Bekebelezés, jelzés"
+        ],
+        [
+          "Dendritikus",
+          "Antigénbemutatás"
+        ],
+        [
+          "NK",
+          "Fertőzött/tumoros sejtek ölésének segítése"
+        ],
+        [
+          "Hízósejt",
+          "Gyulladásos mediátorok"
+        ]
+      ]
+    },
+    "flow": [
+      "PAMP / DAMP",
+      "PRR felismerés",
+      "Gyulladás",
+      "Fagocitózis + APC aktiváció"
+    ],
+    "figures": [
+      [
+        9,
+        "PAMP, DAMP, receptor"
+      ],
+      [
+        25,
+        "Fagoszóma érése"
+      ],
+      [
+        27,
+        "Neutrofil extravasatio"
+      ],
+      [
+        42,
+        "Opszonizáció"
+      ],
+      [
+        60,
+        "Oldott PRR-ek"
+      ]
+    ],
+    "key": "PAMP és DAMP a jel; PRR a felismerő érzékelő.",
+    "filename": "02_Veleszületett_immunitás.pdf",
+    "page_count": 74
+  },
+  {
+    "id": 3,
+    "title": "Komplementrendszer és akut fázis",
+    "intro": "A komplement olyan, mint egymás után eldőlő dominók sora: egy aktivált fehérje újabbakat kapcsol be, így kis jelből nagy válasz lesz.",
+    "sections": [
+      [
+        "Három indítási mód",
+        "Klasszikus: antigénhez kötött IgM/IgG → C1q felismerés, C1r/C1s enzimek → C4 és C2. Lektin: MBL felismeri a mannózt, MASP hasítja C4/C2-t. Alternatív: C3 aktiválódás, B és D faktor. Az oktató C4bC2b néven jelöli a klasszikus és lektin C3-konvertázt; alternatív: C3bBb.",
+        "3–13"
+      ],
+      [
+        "Közös végszakasz",
+        "C3-konvertáz: C3 → C3a + C3b. A C3b hozzáadódásával C5-konvertáz képződik. C5b + C6–C9 → MAC, membránt károsító pórus. A C3b opszonin; C3a, C5a és C4a az előadásban anafilatoxin, gyulladásos hatású fragmentum (a C2a nem szerepel a 27. dia felsorolásában).",
+        "14–32"
+      ],
+      [
+        "Szabályozás",
+        "A komplementet több gátló fehérje védi a túlaktiválódástól (pl. C1-inhibitor, H/I faktor és membránhoz kötött gátlók). Hiány esetén visszatérő fertőzés vagy szabályozási zavar lehet.",
+        "33–34"
+      ],
+      [
+        "Akut fázisreakció (AFR)",
+        "Sérülés → makrofágok és más sejtek IL-1, TNF, IL-6 jelzése → láz, máj akut fázisfehérje-termelése. CRP, fibrinogén, egyes komplementfehérjék nőnek; albumin csökkenhet. A reakció elszigeteli a károsodást és elősegíti a helyreállítást. A dia szerint az AFR végső eredménye a szisztémás akut gyulladás gátlása.",
+        "35–46"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Út",
+        "Kezdő jel",
+        "C3-konvertáz"
+      ],
+      "rows": [
+        [
+          "Klasszikus",
+          "Ag–IgM/IgG",
+          "C4bC2b"
+        ],
+        [
+          "Lektin",
+          "MBL–mannóz",
+          "C4bC2b"
+        ],
+        [
+          "Alternatív",
+          "C3 + B, D faktor",
+          "C3bBb"
+        ]
+      ]
+    },
+    "flow": [
+      "3 aktivációs út",
+      "C3-konvertáz",
+      "C3b + C3a",
+      "C5-konvertáz",
+      "C5b–9 (MAC)"
+    ],
+    "figures": [
+      [
+        8,
+        "Klasszikus út"
+      ],
+      [
+        12,
+        "Három út és amplifikáció"
+      ],
+      [
+        17,
+        "Teljes kaszkád"
+      ],
+      [
+        27,
+        "Anafilatoxinok"
+      ],
+      [
+        40,
+        "Akut fázisfehérjék"
+      ],
+      [
+        44,
+        "AFR végső hatása"
+      ]
+    ],
+    "key": "C3b = opszonizáció; C3a/C5a = gyulladás; C5b–9 = MAC. Vizsgán C4bC2b.",
+    "filename": "03_Komplement.pdf",
+    "page_count": 47
+  },
+  {
+    "id": 4,
+    "title": "MHC és antigénbemutatás",
+    "intro": "Az MHC olyan, mint egy kirakat: a sejtek kis fehérjedarabokat tesznek ki a felszínükre, hogy a T-sejtek ellenőrizhessék, mi történik bennük vagy mit nyeltek el.",
+    "sections": [
+      [
+        "MHC genetika",
+        "Emberben HLA. Poligénes (több gén), polimorf (sok allél a populációban), kodomináns (mindkét szülő alléljai kifejeződnek). HLA-A/B/C = I; HLA-DP/DQ/DR = II. MHC III génrégió többek közt komplementfehérjéket kódol, nem ilyen peptidbemutató molekulákat. HLA-típusok összefügghetnek betegségekkel és a graft kilökődésével.",
+        "3–26, 52–54"
+      ],
+      [
+        "Endogén út",
+        "Belső fehérjék (saját, vírus, tumor) → proteaszóma → peptid TAP-on át az ER-be → MHC I → Golgi → felszín → CD8+ T-sejt. A zárt peptidkötő zseb általában 8–9 aminosavas peptidet mutat be a dia szerint. MHC I: polimorf α lánc + β2-mikroglobulin.",
+        "11–13, 30–39"
+      ],
+      [
+        "Exogén út",
+        "Külső antigén → endocitózis → savas endoszóma/lizoszóma → peptidek. MHC II az ER-ben invariáns lánccal készül; CLIP cseréje után peptidet köt → felszín → CD4+ T-sejt. Professzionális APC: DC, makrofág, B-sejt. MHC II: α és β lánc, nyitott zseb.",
+        "11–13, 30–32, 40–41, 51"
+      ],
+      [
+        "Kivételek",
+        "Keresztprezentáció: DC külső antigént MHC I-en is bemutathat. CD1 lipideket mutathat be; HLA-G a magzat-anyai toleranciában fontos. A BCR natív antigént ismer fel, az αβ TCR peptid–MHC komplexet. A 13. dia a T-sejteknél is jelez MHC II expressziót.",
+        "27–29, 45–51"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "",
+        "MHC I",
+        "MHC II"
+      ],
+      "rows": [
+        [
+          "Hol?",
+          "A legtöbb magvas sejt",
+          "Főként professzionális APC"
+        ],
+        [
+          "Eredet",
+          "Belső",
+          "Külső"
+        ],
+        [
+          "Bontás",
+          "Proteaszóma",
+          "Lizoszóma"
+        ],
+        [
+          "Peptid (dia)",
+          "8–9 aa",
+          "13–20 aa"
+        ],
+        [
+          "Koreceptor",
+          "CD8",
+          "CD4"
+        ]
+      ]
+    },
+    "flow": [
+      "Fehérje",
+      "Peptid",
+      "MHC kirakat",
+      "TCR felismerés"
+    ],
+    "figures": [
+      [
+        13,
+        "MHC expresszió"
+      ],
+      [
+        34,
+        "Endogén antigénbemutatás"
+      ],
+      [
+        40,
+        "Exogén antigénbemutatás"
+      ],
+      [
+        46,
+        "Keresztprezentáció"
+      ],
+      [
+        51,
+        "A két út összevetése"
+      ]
+    ],
+    "key": "I → CD8, II → CD4. MHC változatosság a populációban; receptorváltozatosság az egyedben.",
+    "filename": "04_MHC_antigenprezentacio.pdf",
+    "page_count": 56
+  },
+  {
+    "id": 5,
+    "title": "Antigénreceptorok és sokféleség",
+    "intro": "Képzelj el rengeteg különböző kulcsot. A B- és T-sejtek már a fertőzés előtt legyártják ezeket, így jó eséllyel lesz olyan kulcs, amely illik az új antigénhez.",
+    "sections": [
+      [
+        "BCR és antitest",
+        "Két nehéz és két könnyű lánc. Variábilis régió, benne CDR-ek: felismerés. Konstans régió/Fc: effektor funkció. A membránhoz kötött IgM/IgD a naiv B-sejt receptora; Igα/Igβ továbbítja a jelet. Fab: antigénkötő rész.",
+        "3–16"
+      ],
+      [
+        "TCR",
+        "αβ vagy γδ heterodimer; egy antigénkötőhely. CD3 továbbítja a jelet. Az αβ TCR jellemzően peptid–MHC-t ismer fel. CD4/CD8 koreceptorok segítik a felismerést. A TCR nem szekretálódik antitestként.",
+        "21–32"
+      ],
+      [
+        "V(D)J génátrendeződés",
+        "DNS-szinten történik. Ig nehéz lánc V+D+J, könnyű V+J. TCR β és δ VDJ, α és γ VJ. RAG1/2 indítja a rekombinációt. A szakaszok választása, csatlakozási pontok változtatása (nukleotid hozzáadás/deléció) és láncpárosítás növeli a repertoárt.",
+        "35–65"
+      ],
+      [
+        "További sokféleség",
+        "Allélikus exklúzió biztosítja a legtöbb limfocita egy receptor-specificitását. Aktivált B-sejtben AID-függő szomatikus hipermutáció javíthatja az affinitást; osztályváltás az Fc-funkciót módosítja. TCR-nél nincs ilyen affinitásérés és izotípusváltás.",
+        "64–69"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "",
+        "BCR",
+        "TCR"
+      ],
+      "rows": [
+        [
+          "Mit köt?",
+          "Natív Ag",
+          "Peptid–MHC (αβ)"
+        ],
+        [
+          "Láncok",
+          "2 nehéz + 2 könnyű",
+          "αβ vagy γδ"
+        ],
+        [
+          "Jelátvivő",
+          "Igα/Igβ",
+          "CD3"
+        ],
+        [
+          "Érés",
+          "Csontvelő",
+          "Thymus"
+        ]
+      ]
+    },
+    "flow": [
+      "V, D, J elemek",
+      "RAG1/2",
+      "DNS-összeillesztés",
+      "Láncpárosítás",
+      "Egyedi receptor"
+    ],
+    "figures": [
+      [
+        7,
+        "Antitest szerkezete"
+      ],
+      [
+        23,
+        "TCR szerkezete"
+      ],
+      [
+        45,
+        "Ig nehézlánc átrendeződés"
+      ],
+      [
+        47,
+        "V(D)J szakaszok"
+      ],
+      [
+        64,
+        "Diverzitás forrásai"
+      ]
+    ],
+    "key": "A receptor változatossága nem az antigén utasítására keletkezik: az antigén szelektál.",
+    "filename": "05_Agreceptor.pdf",
+    "page_count": 70
+  },
+  {
+    "id": 6,
+    "title": "T-sejtek érése és aktivációja",
+    "intro": "A T-sejtek a thymusban vizsgáznak: felismerik-e a saját MHC-t, és nem támadják-e túl erősen a saját szervezetet? Csak a megfelelő sejtek kerülnek ki.",
+    "sections": [
+      [
+        "Érés és szelekció",
+        "Csontvelői előalak → thymus; DN (CD4−CD8−) → DP (CD4+CD8+). Pozitív szelekció: saját MHC-t megfelelően felismerő sejtek túlélnek. Negatív: erősen sajátreaktív sejtek elpusztulnak; egy részük Treg irányba fejlődik. A dia szerint az αβ thymocyták kb. 5%-a él túl. AIRE segíti a saját antigének megjelenítését.",
+        "11–25"
+      ],
+      [
+        "Aktiváció",
+        "A naiv T-sejt nyirokcsomóban találkozik a DC-vel. 1. TCR + peptid–MHC és CD4/CD8. 2. CD28 + CD80/86 (B7). 3. Citokinek irányítják a differenciációt. Kostimuláció hiányában anergia lehet; CTLA-4, PD-1 fékez. IL-2 autokrin növekedési faktor → klonális expanzió.",
+        "26–41"
+      ],
+      [
+        "Helper és regulátor",
+        "Th1: IFN-γ, makrofágaktiváció, intracelluláris fertőzés. Th2: IL-4/5/13, IgE és eozinofil válasz. Th17: IL-17, neutrofil válasz. Tfh: B-sejtsegítés a tüszőben. Treg: FOXP3, IL-10/TGF-β, immunválasz gátlása. A citokinkörnyezet és epigenetika befolyásolja a fenotípust.",
+        "44–66"
+      ],
+      [
+        "Citotoxikus és más sejtek",
+        "CD8+ Tc felismeri a fertőzött/tumoros sejtet MHC I-en, perforin és granzim, illetve Fas–FasL út révén apoptózist indukál. NK: nem TCR-alapú, csökkent MHC I esetén a gátlás megszűnhet. γδ, NKT és ILC sejtek átmeneti/veleszületett jellegű funkciókat látnak el. CAR-T: mesterséges antigénreceptor.",
+        "67–89"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Sejt",
+        "Jellegzetes molekula",
+        "Feladat"
+      ],
+      "rows": [
+        [
+          "Th1",
+          "IFN-γ",
+          "Makrofágok"
+        ],
+        [
+          "Th2",
+          "IL-4/5/13",
+          "IgE, férgek"
+        ],
+        [
+          "Th17",
+          "IL-17",
+          "Neutrofilek"
+        ],
+        [
+          "Tfh",
+          "B-sejtsegítés",
+          "Affinitásérés"
+        ],
+        [
+          "Treg",
+          "FOXP3, IL-10",
+          "Fék"
+        ],
+        [
+          "Tc",
+          "Perforin, granzim",
+          "Célsejtölés"
+        ]
+      ]
+    },
+    "flow": [
+      "DN",
+      "DP",
+      "Pozitív + negatív szelekció",
+      "CD4 vagy CD8",
+      "Perifériás aktiváció"
+    ],
+    "figures": [
+      [
+        23,
+        "Thymusbeli szelekció"
+      ],
+      [
+        24,
+        "Túlélés"
+      ],
+      [
+        31,
+        "Aktivációs szignálok"
+      ],
+      [
+        38,
+        "IL-2"
+      ],
+      [
+        49,
+        "Helper alcsoportok"
+      ],
+      [
+        71,
+        "Tc célsejtölés"
+      ]
+    ],
+    "key": "Pozitív = MHC-felismerés, negatív = túl erős sajátreakció kiszűrése. CD28 a gáz, CTLA-4/PD-1 a fék.",
+    "filename": "06_Tsejt.pdf",
+    "page_count": 90
+  },
+  {
+    "id": 7,
+    "title": "B-sejtek és humorális immunitás",
+    "intro": "A B-sejt egy specifikus felismerő. Aktiválva ellenanyaggyárrá alakulhat: sok azonos specificitású antitest kerül a testnedvekbe.",
+    "sections": [
+      [
+        "B-sejt-érés",
+        "Pro-B: nehézlánc-átrendeződés; pre-B: μ lánc + pót könnyűlánc; éretlen B: IgM; érett naiv B: IgM és IgD. A túl erős sajátreaktivitás receptor-editálást, deléciót vagy anergiát válthat ki.",
+        "7–14, 35"
+      ],
+      [
+        "Aktiváció és kostimuláció",
+        "BCR megköti a natív antigént, a B-sejt MHC II-n bemutatja helper T-sejtnek. CD40–CD40L és citokinek segítik az aktivációt. Az Fcγ-receptor antitest-feedback gátlást közvetíthet; a dia CR1/CR2-t negatív kostimulációként is említi. B-sejtek a csíracentrumban osztódnak.",
+        "14–22"
+      ],
+      [
+        "Izotípusváltás és affinitásérés",
+        "A konstans nehézlánc-rész változik, az antigénkötő VDJ megmarad. IL-4/13 → IgE, TGF-β → IgA irány. Affinitásérés: AID-vezérelt mutáció + nagy affinitású klónok szelekciója; csíracentrumban zajlik. B1: természetes, kis affinitású, polireaktív IgM; nincs klasszikus affinitásérés.",
+        "24–38"
+      ],
+      [
+        "Antitestek effektor funkciói",
+        "Neutralizálás: IgA/IgG megakadályozza a kötődést. Opszonizáció: IgG → FcR-fagocitózis. IgM hatékony klasszikus komplementaktivátor. ADCC: NK FcγR-rel ismeri fel IgG-vel jelölt célsejtet. IgE: hízósejt és eozinofil védelem. IgG placentán, IgA anyatejjel passzív védelmet ad.",
+        "41–51"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Izotípus",
+        "Fő funkció"
+      ],
+      "rows": [
+        [
+          "IgM",
+          "Primer válasz, komplement"
+        ],
+        [
+          "IgD",
+          "Naiv BCR"
+        ],
+        [
+          "IgG",
+          "Neutralizálás, opszonizáció, ADCC"
+        ],
+        [
+          "IgA",
+          "Nyálkahártya-védelem"
+        ],
+        [
+          "IgE",
+          "Allergia, férgek"
+        ]
+      ]
+    },
+    "flow": [
+      "BCR + Ag",
+      "T-sejt segítség",
+      "Osztódás",
+      "Affinitásérés + izotípusváltás",
+      "Plazma + memória"
+    ],
+    "figures": [
+      [
+        7,
+        "B-sejt differenciálódás"
+      ],
+      [
+        19,
+        "Pozitív kostimuláció"
+      ],
+      [
+        25,
+        "Osztályváltás"
+      ],
+      [
+        32,
+        "Affinitásérés"
+      ],
+      [
+        41,
+        "Antitestek effektor funkciói"
+      ],
+      [
+        51,
+        "Izotípusok"
+      ]
+    ],
+    "key": "Affinitásérés = kötés javul. Izotípusváltás = funkció változik, specificitás nem.",
+    "filename": "07_Bsejt.pdf",
+    "page_count": 52
+  },
+  {
+    "id": 8,
+    "title": "Mikrobiota, fertőzés és immunhiány",
+    "intro": "Nem mindegy, hogy a támadó a sejten kívül vagy a sejt belsejében él. Más fegyver kell baktérium, vírus és nagy parazita ellen.",
+    "sections": [
+      [
+        "Mikrobiota és mikrobiom",
+        "A mikrobiota a velünk élő mikrobák közössége; mikrobiom a genetikai anyagukhoz kapcsolódó fogalom. A táplálék feldolgozásában és immunregulációban szerepelnek. Dysbiosis: közösség egyensúlyának eltolódása. A metagenomika tenyésztés nélkül segíti a vizsgálatot. Holobionta: gazda és mikrobái együtt.",
+        "4–20"
+      ],
+      [
+        "Baktérium és parazita",
+        "Extracelluláris baktérium: komplement, fagocitózis, neutralizáló antitestek; intracelluláris: Th1/IFN-γ, aktivált makrofágok. Nagy férgek: Th2, IgE, eozinofilek. A patogén károsíthat közvetlenül vagy toxinok révén. MALT/IgA védi a nyálkahártyát.",
+        "21–28"
+      ],
+      [
+        "Vírusok",
+        "Veleszületett: I. típusú interferonok, NK. Adaptív: neutralizáló antitest megakadályozza bejutást, Tc elpusztítja a fertőzött sejtet. Kialakult vírusfertőzésben a sejtközvetített válasz különösen fontos a dia szerint. Menekülés: mutáció, MHC/antigénprezentáció módosítása, mimikri.",
+        "29–36"
+      ],
+      [
+        "HIV, COVID és járványok",
+        "HIV CD4 és kemokin-koreceptor (CCR5/CXCR4) segítségével fertőz; CD4-sejtvesztés immunhiányhoz vezethet. SARS-CoV-2 tüskefehérjéje receptorhoz kötődik; IFN, antitestek és T-sejtek reagálnak, túlzott gyulladás is károsíthat. A diasor epidemiológiai számai korabeli adatok, nem frissítettem őket.",
+        "37–58"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Kórokozó",
+        "Jellemző védelem"
+      ],
+      "rows": [
+        [
+          "Extracelluláris baktérium",
+          "Antitest, komplement, fagocita"
+        ],
+        [
+          "Intracelluláris baktérium",
+          "Th1, makrofág"
+        ],
+        [
+          "Vírus",
+          "IFN, NK, Tc, neutralizáló antitest"
+        ],
+        [
+          "Féreg",
+          "Th2, IgE, eozinofil"
+        ]
+      ]
+    },
+    "flow": [
+      "Fertőzés",
+      "Veleszületett jelzés",
+      "APC",
+      "Célzott adaptív válasz",
+      "Memória"
+    ],
+    "figures": [
+      [
+        27,
+        "Baktérium elleni védekezés"
+      ],
+      [
+        30,
+        "Vírus elleni adaptív védekezés"
+      ],
+      [
+        33,
+        "CTL"
+      ],
+      [
+        56,
+        "SARS-CoV-2 adaptív immunitás"
+      ]
+    ],
+    "key": "Antitest a szabad vírust, Tc a már fertőzött sejtet célozza.",
+    "filename": "08_fertözés_immundef.pdf",
+    "page_count": 64
+  },
+  {
+    "id": 9,
+    "title": "Tumorimmunológia",
+    "intro": "A daganat saját sejtből indul, de megváltozik. Az immunrendszer felismerheti ezt, a daganat viszont megpróbálja elrejteni magát vagy lekapcsolni a védekezést.",
+    "sections": [
+      [
+        "Tumor keletkezése",
+        "Többlépcsős folyamat: genetikai/epigenetikai eltérések halmozódnak. A tumor korlátlanabb növekedésre, túlélésre, angiogenezisre és áttétképzésre tehet szert. Tumorantigének: megváltozott, túlexpresszált vagy sajátos fehérjék; markerek diagnosztikai támpontok lehetnek.",
+        "6–15"
+      ],
+      [
+        "Felismerés és ölés",
+        "DC tumorantigént vesz fel, nyirokcsomóban aktiválja T-sejteket (keresztprezentáció). CD8 Tc apoptózist indukál, NK a csökkent MHC I és veszélyjel kombinációjára reagál; antitestek ADCC-t is kiválthatnak. Th-sejtek segítik a választ.",
+        "17–23"
+      ],
+      [
+        "Menekülés",
+        "Antigénvesztés, MHC I csökkenése, PD-L1/PD-1 gátló jel, immunelnyomó citokinek, Treg és IDO (triptofán-anyagcsere). Mikrokörnyezet, hypoxia, angiogenezis és kemokinreceptorok befolyásolják a túlélést és szóródást.",
+        "24–27, 31–35"
+      ],
+      [
+        "Terápiák",
+        "Checkpoint-gátlók (anti-PD-1, anti-PD-L1, anti-CTLA-4) feloldhatják a féket. Tumorellenes vakcinák a felismerést erősítik. CAR-T és más célzott sejtes/antitestes eljárások az immunválasz segítségével céloznak daganatot. Ezek nem minden tumorra egyformán hatnak.",
+        "28–30; 06/89"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Tumor trükkje",
+        "Immunológiai következmény"
+      ],
+      "rows": [
+        [
+          "Antigénvesztés",
+          "Kevesebb felismerés"
+        ],
+        [
+          "MHC I ↓",
+          "Tc elől rejtőzés; NK érzékelheti"
+        ],
+        [
+          "PD-L1 ↑",
+          "T-sejt gátlás"
+        ],
+        [
+          "IDO/Treg",
+          "Immunelnyomás"
+        ]
+      ]
+    },
+    "flow": [
+      "Tumor Ag",
+      "DC",
+      "CD8 aktiváció",
+      "Tc a tumorhoz",
+      "Apoptózis"
+    ],
+    "figures": [
+      [
+        19,
+        "Citotoxikus T-sejt"
+      ],
+      [
+        24,
+        "Tumor menekülési mechanizmusai"
+      ],
+      [
+        28,
+        "Checkpoint-terápia"
+      ]
+    ],
+    "key": "Alacsony MHC I menekülés a Tc elől, de növelheti az NK felismerését.",
+    "filename": "09_tumorimm.pdf",
+    "page_count": 37
+  },
+  {
+    "id": 10,
+    "title": "Immuntolerancia és autoimmunitás",
+    "intro": "Az immunrendszernek azt is meg kell tanulnia, mikor NE támadjon. A tolerancia nem puszta passzivitás: szabályozott válaszképtelenség adott antigénre.",
+    "sections": [
+      [
+        "Centrális és perifériás tolerancia",
+        "Thymusban a túl erősen sajátreaktív T-sejtek negatív szelekciója; B-sejtek csontvelői ellenőrzése. Periférián anergia (hiányzó kostimuláció), ignorancia, elkülönített antigének, Treg (IL-10, TGF-β, IL-35), AICD/klonális kimerülés gátolhatja a káros reakciót.",
+        "2–12"
+      ],
+      [
+        "Természetes autoimmunitás",
+        "B1 sejtek (CD5+ a dia szerint) polireaktív, kis affinitású IgM természetes autoantitesteket termelnek, amelyek segíthetik az elhalt sejtek eltávolítását. Immunológiai homunculus: a fontos saját antigének kiemelt immunológiai reprezentációjának koncepciója.",
+        "13–29"
+      ],
+      [
+        "Idiotípus-hálózat",
+        "Az antitest variábilis régiójának epitópjai (idiotópok) más ellenanyagok antigénjei lehetnek. Ab1 → anti-idiotípus Ab2 → Ab3; a Jerne-féle hálózati modell visszacsatolást, csillapodó oszcillációt szemléltet, nem minden immunválasz kötelező mechanizmusa.",
+        "30–36"
+      ],
+      [
+        "Kóros autoimmunitás",
+        "Genetikai (pl. HLA) és környezeti tényezők együtt. Rejtett antigén felszabadulása, molekuláris mimikri (mikroba saját struktúrához hasonlít), szuperantigén és szabályozás hibája. Szervspecifikus: Hashimoto, Graves, myasthenia. Szisztémás: SLE, rheumatoid arthritis. A saját elleni válasz szövetkárosító lehet.",
+        "37–55"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Fogalom",
+        "Példa"
+      ],
+      "rows": [
+        [
+          "Centrális tolerancia",
+          "Negatív szelekció"
+        ],
+        [
+          "Perifériás tolerancia",
+          "Anergia, Treg"
+        ],
+        [
+          "Természetes autoimmunitás",
+          "B1, kis affinitású IgM"
+        ],
+        [
+          "Kóros autoimmunitás",
+          "Autoantitest, szövetkárosodás"
+        ]
+      ]
+    },
+    "flow": [
+      "Saját antigén",
+      "Felismerés",
+      "Tolerancia VAGY autoimmun válasz",
+      "Élettani vagy kóros"
+    ],
+    "figures": [
+      [
+        4,
+        "Negatív szelekció"
+      ],
+      [
+        7,
+        "Anergia"
+      ],
+      [
+        23,
+        "Természetes autoimmunitás"
+      ],
+      [
+        31,
+        "Idiotípus-hálózat"
+      ],
+      [
+        45,
+        "Molekuláris mimikri"
+      ]
+    ],
+    "key": "Saját felismerése nem automatikusan betegség. Tolerancia sérülése esetén alakulhat ki kóros autoimmunitás.",
+    "filename": "10_tolerancia_immunitas_261125.pdf",
+    "page_count": 56
+  },
+  {
+    "id": 11,
+    "title": "Allergia, transzplantáció, várandósság",
+    "intro": "Az immunrendszer túl erős vagy rossz helyre irányuló válasza is betegséget okozhat. Átültetett szerv és magzat esetén a saját–idegen megkülönböztetés különösen összetett.",
+    "sections": [
+      [
+        "Négy túlérzékenységi típus",
+        "I: azonnali, IgE, hízósejt, hisztamin (és komplement kisfragmentumok a dián). II: sejtfelszíni vagy mátrix antigén elleni antitest; sejtkárosodás, receptorserkentés vagy -gátlás. III: immunkomplex lerakódás, komplement, gyulladás. IV: késői, T-sejt/makrofág. A 2. dián a IV. sorszám elírásként III.",
+        "2–6"
+      ],
+      [
+        "Allergia két találkozással",
+        "Első: allergén → Th2 (IL-4/13) → IgE → FcεRI a hízósejt/bazofil felszínén (szenzitizáció). Második: allergén összeköti az IgE-t → degranuláció. Hisztamin: értágulat, permeabilitás, ödéma, simaizomhatás; később egyéb mediátorok is.",
+        "8–23"
+      ],
+      [
+        "Transzplantáció",
+        "Donor és recipiens HLA-egyezése fontos. HVG: recipiens immunsejtjei a graftot támadják. GVH/GVHD: donor immunsejtjei támadják a recipienst, főként őssejtátültetésnél. Hiperakut: előre meglévő antitestek; akut: T-sejt/antitest; krónikus: hosszan kialakuló szöveti/érkárosodás. Immunszuppresszió csökkenti a kilökődést.",
+        "25–45"
+      ],
+      [
+        "Várandósság",
+        "Magzat hemiallograft (apai antigéneket is hordoz). A trophoblast az anyai-magzati határ: nincs klasszikus MHC II, HLA-G és más nem klasszikus MHC I fontosak. Lokális Treg, γδ T, módosult NK-funkció, hormonális szabályozás (progeszteron/PIBF) járul hozzá a toleranciához.",
+        "47–58"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Típus",
+        "Fő közvetítő",
+        "Példa"
+      ],
+      "rows": [
+        [
+          "I",
+          "IgE, hízósejt",
+          "Pollenallergia"
+        ],
+        [
+          "II",
+          "IgG/IgM",
+          "Graves, myasthenia"
+        ],
+        [
+          "III",
+          "Immunkomplex",
+          "SLE"
+        ],
+        [
+          "IV",
+          "T-sejt",
+          "Kontakt dermatitis"
+        ]
+      ]
+    },
+    "flow": [
+      "Első allergén",
+      "Th2 + IgE",
+      "Szenzitizált hízósejt",
+      "Új allergén",
+      "Hisztamin"
+    ],
+    "figures": [
+      [
+        2,
+        "Négy túlérzékenységi típus"
+      ],
+      [
+        19,
+        "IgE keresztkötés"
+      ],
+      [
+        23,
+        "Degranuláció hatása"
+      ],
+      [
+        35,
+        "Graft rejekció"
+      ],
+      [
+        54,
+        "Trophoblast MHC"
+      ]
+    ],
+    "key": "Allergiában az IgE kötődik a hízósejthez; újabb antigén keresztkötése indítja a degranulációt.",
+    "filename": "11_Allergia, transzplantáció, várandóság 261202.pdf",
+    "page_count": 59
+  },
+  {
+    "id": 12,
+    "title": "Egy teljes immunválasz lefutása",
+    "intro": "Ez az összefoglaló összeköti az összes előző fejezetet: sérüléstől a gyógyulásig, másodpercektől a hónapokig.",
+    "sections": [
+      [
+        "Előkészület és első percek",
+        "A BCR/TCR-repertoár már előre létrejött a centrális szervekben. Sérül a barrier → kórokozó bejut → PRR-ek, komplement, helyi makrofágok/hízósejtek gyorsan reagálnak.",
+        "5–13"
+      ],
+      [
+        "Órák",
+        "IL-1, TNF, IL-6, kemokinek és lipidmediátorok: éraktiváció, gördülés, adhézió, diapedézis, neutrofil toborzás. Akut fázis: máj CRP és más fehérjék termelése; láz, gyulladás, fagocitózis.",
+        "13–20"
+      ],
+      [
+        "Napok",
+        "Éretlen DC antigént vesz fel, megérik és nyirokcsomóba vándorol. MHC, TCR, koreceptor és kostimuláció aktiválja T-sejtet; B-sejt antigént köt és T-sejtsegítséget kap. Klonális expanzió → effektor T-sejtek, plazmasejtek, memóriasejtek. Nyirokcsomó duzzadhat.",
+        "21–29"
+      ],
+      [
+        "Hetek és hónapok",
+        "Effektor sejtek és antitestek eltávolítják a patogént. AICD, gátló kostimuláció, Treg és antitest-feedback csökkentik a választ. Helyi gyulladás megszűnik, memória és antitestek maradnak; ismételt antigén gyorsabb választ indít.",
+        "30–38"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Idő (sematikus, dia alapján)",
+        "Esemény"
+      ],
+      "rows": [
+        [
+          "Másodperc–perc",
+          "Barrierek, komplement"
+        ],
+        [
+          "Perc–óra",
+          "Gyulladás, fagociták"
+        ],
+        [
+          "8–24 óra",
+          "Akut fázis"
+        ],
+        [
+          "1–3 nap",
+          "DC, antigénbemutatás"
+        ],
+        [
+          "1–2 hét",
+          "Effektor válasz"
+        ],
+        [
+          "Hetek–hónapok",
+          "Memória, lecsengés"
+        ]
+      ]
+    },
+    "flow": [
+      "Barrier sérül",
+      "Veleszületett",
+      "DC → nyirokcsomó",
+      "Adaptív",
+      "Elimináció",
+      "Memória"
+    ],
+    "figures": [
+      [
+        12,
+        "Komplement"
+      ],
+      [
+        16,
+        "Sejttoborzás"
+      ],
+      [
+        22,
+        "DC mint híd"
+      ],
+      [
+        27,
+        "B-sejtek szaporodása"
+      ],
+      [
+        33,
+        "T-sejt aktiváció és gátlás"
+      ],
+      [
+        38,
+        "Memória"
+      ]
+    ],
+    "key": "A veleszületett válasz beindítja és a szerzett válasz lezárja a célzott védekezést; a szabályozás visszaállítja az egyensúlyt.",
+    "filename": "12_Összefoglalas_261209.pdf",
+    "page_count": 41
+  }
+]
