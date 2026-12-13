@@ -34,7 +34,7 @@ def run_application():
         st.session_state[key]=id_ in db.learned(kind)
         st.checkbox(label,key=key,on_change=changed)
     STAT={'ok':'Diasor alátámasztja','ind':'Közvetett / pontosítandó','amb':'Bizonytalan / hibás','missing':'Hiányos opciók'}
-    NAV=['🏠 Áttekintés','📚 12 diasor','🧩 Kulcsábrák','📝 Tesztkérdésbank','✍️ Esszék','🎮 Gyakorlójátékok','✅ Esszéhaladás','📈 Eredmények','📖 Alapfogalmak, áttekintés']
+    NAV=['🏠 Kezdőoldal','📖 Alapfogalmak, áttekintés','📚 12 diasor','🧩 Kulcsábrák','📝 Tesztkérdésbank','✍️ Esszék','🎮 Gyakorlójátékok','✅ Esszéhaladás','📈 Eredmények']
     def norm(s):return ''.join(ch for ch in unicodedata.normalize('NFD',str(s).lower()) if unicodedata.category(ch)!='Mn')
     def matches(query,obj):return all(word in norm(json.dumps(obj,ensure_ascii=False)) for word in norm(query).split())
     def hero(title,sub):st.markdown(f'<div class="hero"><div class="eyebrow">IMMUNO • 2026</div><h1>{html.escape(title)}</h1><p>{html.escape(sub)}</p></div>',unsafe_allow_html=True)
@@ -81,7 +81,7 @@ def run_application():
 
     if nav==NAV[0]:
         hero('Immunológia, érthetően','12 fejezet • 100 kérdés • 20 esszé • 3 gyakorlómód')
-        def open_foundations():st.session_state.nav=NAV[8]
+        def open_foundations():st.session_state.nav=NAV[1]
         st.button('📖 Alapfogalmak, áttekintés – kezdd az alapokkal',on_click=open_foundations,use_container_width=True)
         metrics();st.subheader('Tanulási útvonal')
         flow(['Értsd meg','Nézd meg az ábrát','Teszteld magad','Ismételd a hibákat','Tanuld meg az esszéket'])
@@ -95,7 +95,7 @@ def run_application():
                     with st.container(border=True):
                         st.caption(f'{c["id"]:02} • {c["page_count"]} eredeti dia');st.markdown('**'+c['title']+'**');st.write(c['key']);st.caption('✓ Megtanulva' if c['id'] in db.learned('chapters') else 'Még nincs bejelölve')
         st.caption('A fejezetek rövidített, saját szavas összefoglalók, nem az előadások teljes szó szerinti átiratai. Az eredeti szöveg és kiválasztott ábrák külön megtekinthetők.')
-    elif nav==NAV[8]:
+    elif nav==NAV[1]:
         material=load('foundations')
         hero(material['title'],'Az immunológia alapjai, érthetően • eredeti ábrák • tanulási útvonal')
         st.caption(f'Forrás: {material["source"]} • {material["page_count"]} oldal. A teljes tananyag szövege és képei ezen az oldalon olvashatók.')
@@ -125,7 +125,7 @@ def run_application():
                         if st.checkbox('Megoldás megjelenítése',key=f'foundations_solution_{section["id"]}_{i}'):
                             st.success('Helyes válasz: '+block['options'][block['correct']]);st.write(block['explanation'])
                     st.caption('A PDF egy 12 kérdéses önellenőrző tesztből csak ezt az első kérdést tartalmazza.')
-    elif nav==NAV[1]:
+    elif nav==NAV[2]:
         hero('A 12 diasor','Egyszerű magyarázat • kulcsfogalmak • eredeti ábrák')
         cid=st.selectbox('Fejezet',[c['id'] for c in C],format_func=lambda x:f'{x:02}. {cmap[x]["title"]}');c=cmap[cid];st.header(c['title']);st.caption(f'Forrás: {c["filename"]} • {c["page_count"]} oldal');st.write(c['intro']);flow(c['flow']);st.success('Jegyezd meg: '+c['key'])
         for title,body,pg in c['sections']:
@@ -142,14 +142,14 @@ def run_application():
             if hits:
                 pg=st.selectbox('Oldal',[i for i,t in hits],key=f'original_page_{cid}_{query}');st.text(pages[pg-1] or 'Ezen a dián nincs kinyerhető szöveg.');figure(cid,pg)
         learned_checkbox('Ezt a fejezetet megtanultam','chapters',cid,f'chapter_{cid}')
-    elif nav==NAV[2]:
+    elif nav==NAV[3]:
         hero('A legfontosabb ábrák','Mit kell felismerni, lerajzolni és elmagyarázni a vizsgán?')
         figs=[('Primer és szekunder válasz',1,53,'Első antigén: hosszú késés, alacsony csúcs, kezdetben IgM. Második: memória, rövidebb késés, magasabb csúcs. Rajzolj idő–antitest tengelyt és két csúcsot.', ['Első Ag','Primer','Memória','Második Ag','Szekunder']),('Komplement: 3 út',3,17,'A három út eltérő indítású, de mind C3-konvertázhoz vezet. Tanuld meg a C4bC2b és C3bBb különbségét, a C3b opszonint, anafilatoxinokat és MAC-ot.', ['Klasszikus / lektin / alternatív','C3','C5','MAC']),('MHC I és II',4,51,'A legfontosabb összehasonlítás: belső fehérje proteaszómával, TAP és MHC I → CD8; külső fehérje lizoszómával, MHC II → CD4.',[]),('V(D)J rekombináció',5,47,'A DNS szakaszaiból áll össze a receptor. H és TCR β/δ: VDJ; L és TCR α/γ: VJ. RAG1/2, illesztési változatosság, láncpárosítás.', ['V + D + J','RAG','VDJ','Receptor']),('T-sejtek szelekciója',6,23,'Kettős negatív → kettős pozitív → pozitív és negatív szelekció → egyszeresen pozitív. Pozitív = felismeri az MHC-t, negatív = túl erős sajátreakció kiesik.', ['DN','DP','Szelekció','CD4 / CD8']),('Naiv T-sejt aktivációja',6,31,'1. TCR–peptid/MHC + koreceptor, 2. B7–CD28, 3. citokinek. IL-2 → osztódás. Kostimuláció hiányában anergia.', ['Ag felismerés','Kostimuláció','IL-2','Expanzió']),('B-sejt érés',7,7,'Nehéz lánc után könnyű lánc; éretlen IgM, majd érett IgM + IgD. Perifériás aktiváció után plazmasejt/memória.', ['Pro-B','Pre-B','IgM','IgM + IgD','Plazma / memória']),('Izotípusváltás',7,25,'Az antigént kötő VDJ nem változik, a konstans régió cserélődik. Más effektor funkció, azonos specificitás.', ['VDJ–Cμ','CD40 + citokinek','VDJ–Cγ / Cα / Cε']),('Affinitásérés',7,32,'Mutáció a variábilis régióban, majd a jobb kötődésű klónok szelekciója. Ismétlődő folyamat a csíracentrumban.', ['Mutáció','Versengés','Szelekció','Ismétlés']),('Tumor és immunmenekülés',9,24,'Ag és MHC I csökkenése, PD-L1/PD-1, Treg, IDO. A checkpoint-terápia a gátló jelet próbálja feloldani.', []),('Idiotípus-hálózat',10,31,'Ab1 saját variábilis régiója ellen Ab2, az ellen Ab3 keletkezhet. A hálózati modell visszacsatolást szemléltet.', ['Ag','Ab1','Ab2','Ab3']),('Allergia',11,19,'Első találkozás: IgE felkerül a hízósejtre. Újabb találkozás: az allergén keresztköti az IgE-t, degranuláció, hisztamin.', ['Ag','Th2','IgE','Keresztkötés','Hisztamin']),('Egy teljes immunválasz',12,22,'A dendritikus sejt a híd a gyors veleszületett és a célzott adaptív védekezés között. A folyamat végén memóriasejt marad.', ['Barrier','Gyulladás','DC','T és B','Memória'])]
         chosen=st.selectbox('Ábra',[f[0] for f in figs]);title,cid,pg,desc,steps=next(f for f in figs if f[0]==chosen);st.subheader(title);st.write(desc);flow(steps);figure(cid,pg,title)
         if cid==1:kinetics()
         if cid in (3,4,7):table(cmap[cid]['table']['headers'],cmap[cid]['table']['rows'])
         with st.expander('Mit mondanál, ha ezt húzod a vizsgán?'):st.write(cmap[cid]['key']);st.caption('A teljes fejezetben további ábrák is elérhetők.')
-    elif nav==NAV[3]:
+    elif nav==NAV[4]:
         hero('Feleletválasztós kérdésbank','Eredeti opciók, megoldások, források és bizonytalansági jelzések')
         a,b,c=st.columns([2,1,1]);query=a.text_input('Keresés (ékezet nélkül is)');status=b.selectbox('Ellenőrzés',['Mind']+list(STAT.values()));scope=c.selectbox('Haladás',['Mind','Még nem megtanult','Korábban elrontott','Megtanult']);p=db.stats();show=st.checkbox('Megoldások megjelenítése minden találatnál');hits=[q for q in Q if matches(query,q) and (status=='Mind' or STAT[q['status']]==status) and (scope=='Mind' or (scope=='Még nem megtanult' and not p.get(q['id'],{}).get('mastered')) or (scope=='Korábban elrontott' and p.get(q['id'],{}).get('wrong_count',0)>0) or (scope=='Megtanult' and p.get(q['id'],{}).get('mastered')))]
         st.caption(f'{len(hits)} / {len(Q)} találat. A betűjelek mindig az itt látható sorrendre vonatkoznak.')
@@ -162,14 +162,14 @@ def run_application():
                     if st.checkbox('Megoldás',key=f'bank_show_{q["id"]}'):solution(q)
                 if not show:st.caption(q['source'])
         if not hits:st.info('Nincs találat.')
-    elif nav==NAV[4]:
+    elif nav==NAV[5]:
         hero('Esszék','20 eredeti témacím • kétféle válasz • ábrák')
         query=st.text_input('Esszé keresése');mode=st.radio('Megjelenítés',['Vázlat / vizsgaválasz','Egyszerű magyarázat'],horizontal=True);learned=db.learned('essays');hits=[e for e in E if matches(query,e)];st.caption(f'{len(hits)} találat • a címek a Régi esszétémák_.pdf megfogalmazását követik, helyesírási/írásjel-normalizálással. Az eredeti vizsgalap pontos hosszabb szövege nem minden tételnél maradt fenn.')
         for e in hits:
             with st.expander(f'{"✓" if e["id"] in learned else "○"} {e["id"]}. {e["title"]}'):
                 essay_content(e,mode)
                 learned_checkbox('Megtanultam','essays',e['id'],f'essaybank_{e["id"]}')
-    elif nav==NAV[5]:
+    elif nav==NAV[6]:
         hero('Gyakorlójátékok','Azonnali visszajelzés, automatikus hibajegyzék és folytatható tanulás')
         pending=st.session_state.get('pending_answer')
         if pending:
@@ -238,7 +238,7 @@ def run_application():
                     if st.button('Következő kérdés →',type='primary'):next_q();st.rerun()
                 else:
                     if st.button('Kihagyom (nem számít válasznak)'):ss.round_total-=1;next_q();st.rerun()
-    elif nav==NAV[6]:
+    elif nav==NAV[7]:
         hero('Esszéhaladás','Pipáld ki, amit önállóan, segítség nélkül el tudsz mondani.')
         learned=db.learned('essays');st.metric('Megtanult esszék',f'{len(learned)}/20');st.progress(len(learned)/20);only=st.checkbox('Csak a hátralévő esszék')
         for e in E:
