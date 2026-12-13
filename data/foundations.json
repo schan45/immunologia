@@ -1,0 +1,1057 @@
+{
+  "title": "Alapfogalmak, áttekintés",
+  "source": "Immunológia vizsgafelkészítő.pdf",
+  "source_pdf": "foundations/source.pdf",
+  "page_count": 15,
+  "sections": [
+    {
+      "id": 0,
+      "title": "Bevezetés",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            1
+          ],
+          "text": "Az immunológiát szerintem azért nehéz elkezdeni tanulni, mert már az első néhány előadáson rengeteg olyan fogalom jelenik meg, amelynek megértéséhez más immunológiai fogalmakat is ismerni kell. Ilyen az MHC, a CD4, a CD8, a komplementrendszer, a citokinek, az antigénprezentáció.\n\n**Most ne a vizsgakérdések bemagolásával kezdjünk, hanem építsünk fel egy olyan rendszert a fejedben, amelyben minden új fogalomnak lesz helye.**\n\nA korábbi vizsgáidon szereplő témákhoz igazítom a magyarázatot, de első körben az általános immunológiai alapokat vesszük át, nem a 12 diasor teljes részletes anyagát."
+        }
+      ],
+      "source_pages": [
+        1
+      ]
+    },
+    {
+      "id": 1,
+      "title": "1. Az immunrendszer nagy képe",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            1
+          ],
+          "text": "Az immunrendszernek alapvetően négy feladata van:\n\n- Felismerni, hogy mi jelent veszélyt.\n\n- Elpusztítani a kórokozókat és a veszélyes sejteket.\n\n- Megjegyezni a korábban felismert kórokozókat.\n\n- Megkülönböztetni a saját szervezetet a veszélyes idegen anyagoktól.\n\nKépzeld el a szervezetedet egy országként, az immunrendszert pedig az ország védelmi rendszereként."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            1
+          ],
+          "path": "foundations/immune_system.png",
+          "caption": "Az immunrendszer két nagy ága",
+          "search_text": "IMMUNRENDSZER Veleszületett immunitás Szerzett immunitás 🛡 🎯 Azonnali védelem Célzott védelem Általános mintázatok Antigénspecifikus felismerése felismerés Fő szereplők Fő szereplők B-sejtek Makrofágok Granulociták NK-sejtek Komplementrendszer T-sejtek Antitestek Memóriasejtek"
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            1,
+            2
+          ],
+          "headers": [
+            "Tulajdonság",
+            "Veleszületett (innate)",
+            "Szerzett (adaptive)"
+          ],
+          "rows": [
+            [
+              "Másik neve",
+              "Természetes",
+              "Adaptív"
+            ],
+            [
+              "Működés kezdete",
+              "Percek, órák",
+              "Első alkalommal napok"
+            ],
+            [
+              "Felismerés",
+              "Általános mintázatok",
+              "Specifikus antigének"
+            ],
+            [
+              "Klasszikus immunmemória",
+              "Nincs",
+              "Van"
+            ],
+            [
+              "Receptorok génátrendeződése",
+              "Nincs",
+              "Van, a BCR és TCR esetében"
+            ],
+            [
+              "Hasonlat",
+              "Rendőrség",
+              "Speciális egység"
+            ]
+          ]
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            2
+          ],
+          "text": "A két rendszer nem egymástól függetlenül működik. A veleszületett immunrendszer indítja el és irányítja a szerzett immunválasz jelentős részét."
+        }
+      ],
+      "source_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "title": "2. A legfontosabb alapfogalmak",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            2
+          ],
+          "text": "Ezeket mindenképpen értsd meg, mielőtt továbbmész."
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            2
+          ],
+          "text": "**Kórokozó (patogén)**\n\nOlyan biológiai ágens, amely betegséget okozhat.\n\nPéldául baktérium, vírus, gomba vagy parazita.",
+          "path": "foundations/pathogen.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            2
+          ],
+          "text": "**Antigén (Ag)**\n\nOlyan molekula vagy molekularészlet, amelyet az adaptív immunrendszer specifikusan felismerhet.\n\nPéldául egy vírus felszíni fehérjéje. Nem minden antigén veszélyes vagy idegen.",
+          "path": "foundations/antigen.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            2
+          ],
+          "text": "**Antitest (Ab, immunglobulin, Ig)**\n\nA B-sejtekből kialakuló plazmasejtek által termelt fehérje, amely specifikusan kötődik egy antigénhez.\n\nOlyan, mint egy célpontra illeszkedő molekuláris jelölő.",
+          "path": "foundations/antibody_icon.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            2
+          ],
+          "text": "**Receptor**\n\nEgy molekuláris érzékelő, amely felismer és megköt bizonyos molekulákat, és gyakran jelet továbbít a sejtnek.",
+          "path": "foundations/receptor_icon.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            2
+          ],
+          "text": "**Citokin**\n\nAz immunsejtek közötti kommunikációban részt vevő jelzőfehérje.\n\nOlyan, mint egy üzenet: aktiválódj, osztódj, gyere ide vagy állítsd le a reakciót.",
+          "path": "foundations/cytokine.png"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            2
+          ],
+          "text": "### Antigén, epitóp és antitest\n\nEzt a három fogalmat könnyű összekeverni."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            3
+          ],
+          "path": "foundations/antigen_epitope.png",
+          "caption": "Antigén, epitóp és antitest",
+          "search_text": "Antigén Epitóp Antitest Fc-régió Az antitest az antigén egy adott részét ismeri fel."
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            3
+          ],
+          "text": "Az antigén lehet egy nagy fehérje, amelyen több különböző felismerhető rész található. Ezeket a kis részeket nevezzük **epitópoknak**.\n\nEgy antigénhez ezért akár többféle antitest is kötődhet, különböző epitópokon."
+        }
+      ],
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "title": "3. Milyen sejtjei vannak az immunrendszernek?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            3
+          ],
+          "text": "Mielőtt megtanulod a működésüket, ismerd meg a szereplőket.\n\nAz immunsejtek vérképző őssejtekből származnak. A sejtek fejlődését leegyszerűsítve két nagy ágra oszthatjuk."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            4
+          ],
+          "path": "foundations/cell_lineages.png",
+          "caption": "Az immunsejtek fejlődési vonalai",
+          "search_text": "Vérképző őssejt Mieloid sejtvonal Limfoid sejtvonal Monocita → makrofág B-limfocita Neutrofil granulocita T-limfocita Eozinofil granulocita NK-sejt Bazofil granulocita Hízósejt Dendritikus sejtek*"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            4
+          ],
+          "text": "Egyszerűsített sejtvonal-ábra. \\*A dendritikus sejtek fejlődési eredete ennél összetettebb. Az NK-sejt limfoid eredetű, de a veleszületett immunitás része.\n\n### 3.1. A veleszületett immunrendszer sejtjei"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            4
+          ],
+          "text": "**Makrofág – a takarító és járőr**\n\nBekebelezi a kórokozókat, eltakarítja az elhalt sejteket, citokineket termel és antigént mutat be.\n\nA bekebelezés neve: **fagocitózis**.",
+          "path": "foundations/macrophage.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            4
+          ],
+          "text": "**Neutrofil granulocita – a gyorsreagálású egység**\n\nGyorsan megérkezik a fertőzés helyére, különösen fontos a baktériumok és gombák elleni védekezésben.",
+          "path": "foundations/neutrophil.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            4
+          ],
+          "text": "**Dendritikus sejt – a hírszerző**\n\nÖsszegyűjti a kórokozók antigénjeit, és bemutatja azokat a T-sejteknek.\n\nÖsszeköti a veleszületett és a szerzett immunválaszt.",
+          "path": "foundations/dendritic_cell.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            4
+          ],
+          "text": "**NK-sejt – a természetes ölősejt**\n\nVírusfertőzött és daganatos sejteket pusztíthat el. Különösen fontos számára, ha egy sejt felszínén csökken az MHC I mennyisége.",
+          "path": "foundations/nk_cell.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**Hízósejt – a riasztó**\n\nHisztamint és más gyulladásos anyagokat szabadít fel. Fontos szerepe van az allergiában és a paraziták elleni védekezésben.",
+          "path": "foundations/mast_cell.png"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            5
+          ],
+          "text": "### 3.2. A szerzett immunrendszer sejtjei"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**B-sejt – az antitestgyár elődje**\n\nFelismeri az antigént, aktiválódik, majd plazmasejtté vagy memóriasejtté alakulhat.\n\nA plazmasejt nagy mennyiségű antitestet termel.",
+          "path": "foundations/b_cell.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**Helper T-sejt (Th, CD4+) – a parancsnok**\n\nMás immunsejtek működését irányítja, például segíti a B-sejtek és a makrofágok aktivációját.",
+          "path": "foundations/helper_t_cell.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**Citotoxikus T-sejt (Tc, CTL, CD8+) – a célzott kivégző**\n\nFelismeri és elpusztítja a megfelelő antigént bemutató fertőzött vagy daganatos sejteket.",
+          "path": "foundations/cytotoxic_t_cell.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**Regulátor T-sejt (Treg) – a fék**\n\nKorlátozza az immunválaszt, segít fenntartani az immuntoleranciát és megelőzni a saját szervezet megtámadását.",
+          "path": "foundations/regulatory_t_cell.png"
+        }
+      ],
+      "source_pages": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 4,
+      "title": "4. Mi történik, amikor megfertőződsz?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            5
+          ],
+          "text": "Ez az egyik legfontosabb összefüggés az egész immunológiában. Ha ezt megérted, sok későbbi tananyag a helyére kerül.\n\nKépzeld el, hogy megvágod az ujjadat, és baktériumok jutnak a szövetbe."
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**1. Bejut a kórokozó**\n\nA bőr mint fizikai védőréteg megsérül.",
+          "path": "foundations/infection_entry.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**2. Veleszületett felismerés**\n\nA makrofágok érzékelik a baktériumokra jellemző molekuláris mintázatokat.",
+          "path": "foundations/innate_recognition.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**3. Gyulladás**\n\nCitokinek szabadulnak fel, további immunsejtek érkeznek a fertőzés helyére.",
+          "path": "foundations/inflammation.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**4. Antigénbemutatás**\n\nA dendritikus sejt a nyirokcsomóba jut, és aktiválja a megfelelő T-sejteket.",
+          "path": "foundations/antigen_presentation.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            5
+          ],
+          "text": "**5. Szerzett immunválasz**\n\nA specifikus B- és T-sejtek aktiválódnak és elszaporodnak. Antitestek termelődnek.",
+          "path": "foundations/adaptive_response.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            6
+          ],
+          "text": "**6. Immunmemória**\n\nA fertőzés leküzdése után memóriasejtek maradnak vissza.",
+          "path": "foundations/immune_memory.png"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            6
+          ],
+          "text": "Ez a történet leegyszerűsítve összekapcsolja az immunológia számos fejezetét."
+        }
+      ],
+      "source_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 5,
+      "title": "5. Hol történnek ezek a folyamatok?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            6
+          ],
+          "text": "Az immunrendszernek vannak saját szervei is."
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            6
+          ],
+          "text": "**Primer (centrális) immunszervek**\n\nItt fejlődnek és érnek a limfociták.\n\n- Csontvelő: B-sejtek érése.\n\n- Csecsemőmirigy (thymus): T-sejtek érése.\n\n**Szekunder (perifériás) immunszervek**\n\nItt találkoznak az érett limfociták az antigénekkel.\n\n- Lép\n\n- Nyirokcsomók\n\n- Nyálkahártyákhoz társult nyirokszövet (MALT)",
+          "path": "foundations/immune_organs.png"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            6
+          ],
+          "text": "Könnyű megjegyezni:\n\n**Primer = kiképzőközpont. Szekunder = bevetési központ.**\n\nA lép főként a vérből, a nyirokcsomók főként a nyirokból érkező antigének felismerésében fontosak."
+        }
+      ],
+      "source_pages": [
+        6
+      ]
+    },
+    {
+      "id": 6,
+      "title": "6. Hogyan ismeri fel az immunrendszer a kórokozót?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            6
+          ],
+          "text": "Három nagyon fontos receptorcsaládot kell megkülönböztetned."
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            6
+          ],
+          "headers": [
+            "Receptor",
+            "Hol található?",
+            "Mit ismer fel?"
+          ],
+          "rows": [
+            [
+              "PRR, például TLR",
+              "Veleszületett immunrendszer számos sejtjén",
+              "Általános molekuláris mintázatokat"
+            ],
+            [
+              "BCR",
+              "B-sejten",
+              "Natív antigént"
+            ],
+            [
+              "TCR",
+              "T-sejten",
+              "A hagyományos T-sejteknél MHC által bemutatott peptidet"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            7
+          ],
+          "path": "foundations/receptor_families.png",
+          "caption": "PRR, BCR és TCR: eltérő felismerés",
+          "search_text": "Mintázat Antigén Peptid + MHC PRR BCR TCR Veleszületett B-sejt T-sejt"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            7
+          ],
+          "text": "**PRR, PAMP, DAMP és TLR**\n\nEzek a rövidítések elsőre nagyon hasonlónak tűnnek."
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            7
+          ],
+          "headers": [
+            "Rövidítés",
+            "Jelentése",
+            "Példa"
+          ],
+          "rows": [
+            [
+              "PAMP",
+              "Kórokozókra jellemző molekuláris mintázat",
+              "Bakteriális LPS"
+            ],
+            [
+              "DAMP",
+              "Sejtkárosodást jelző molekula",
+              "Sejten kívüli ATP"
+            ],
+            [
+              "PRR",
+              "Mintázatfelismerő receptor",
+              "TLR"
+            ],
+            [
+              "TLR",
+              "Toll-like receptor, a PRR egyik típusa",
+              "TLR4"
+            ]
+          ]
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            7
+          ],
+          "text": "Tehát a PAMP és a DAMP a felismerendő jel, a PRR pedig az érzékelő.\n\n**Fontos vizsgakérdés:** a TLR-ek nem szomatikus génátrendeződéssel alakulnak ki, ellentétben a BCR-rel és a TCR-rel."
+        }
+      ],
+      "source_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": 7,
+      "title": "7. Mi az MHC és az antigénprezentáció?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            7
+          ],
+          "text": "Ez az immunológia egyik legfontosabb, de kezdetben legnehezebb része.\n\nA T-sejt általában nem tud úgy megkötni egy szabad antigént, mint egy B-sejt. Szüksége van arra, hogy egy másik sejt bemutasson neki egy antigénből származó peptidet.\n\nAz **MHC egy molekuláris bemutatótálca**, amelyen a sejt fehérjékből származó kis darabokat helyez ki a felszínére.\n\nKét fő típusa van."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            8
+          ],
+          "path": "foundations/mhc_classes.png",
+          "caption": "MHC I (balra) és MHC II (jobbra)",
+          "search_text": "CD8+ CD4+ Sejten belüli Kívülről felvett fehérjék fehérjék Endogén antigén Exogén antigén"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            8
+          ],
+          "text": "**MHC I:** A sejt belsejéről ad információt a CD8+ T-sejtnek.\n\n**MHC II:** A kívülről felvett anyagokról ad információt a CD4+ T-sejtnek."
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            8
+          ],
+          "headers": [
+            "Tulajdonság",
+            "MHC I",
+            "MHC II"
+          ],
+          "rows": [
+            [
+              "Antigén eredete (tipikusan)",
+              "Endogén, belső",
+              "Exogén, külső"
+            ],
+            [
+              "Melyik T-sejt ismeri fel?",
+              "CD8+",
+              "CD4+"
+            ],
+            [
+              "Előfordulás",
+              "Szinte minden magvas sejten",
+              "Főként professzionális antigénbemutató sejteken"
+            ],
+            [
+              "Fehérjelebontás",
+              "Proteaszóma",
+              "Endoszóma, lizoszóma"
+            ],
+            [
+              "Szerkezet",
+              "Alfa-lánc + β2-mikroglobulin",
+              "Alfa- és béta-lánc"
+            ]
+          ]
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            8
+          ],
+          "text": "A professzionális antigénbemutató sejtek rövidítése **APC** (antigen-presenting cell). A három legfontosabb a dendritikus sejt, a makrofág és a B-sejt.\n\n**Hogyan jegyezd meg?**"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            8
+          ],
+          "text": "**MHC I → CD8**\n\n**MHC II → CD4**\n\nMindkét esetben a számok szorzata 8.\n\n**1 × 8 = 2 × 4 = 8**"
+        }
+      ],
+      "source_pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 8,
+      "title": "8. Hogyan aktiválódik egy T-sejt?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            8
+          ],
+          "text": "Az antigén felismerése önmagában általában nem elegendő egy naiv T-sejt teljes aktivációjához.\n\nOlyan ez, mint egy kétkulcsos biztonsági rendszer."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            9
+          ],
+          "path": "foundations/t_cell_activation.png",
+          "caption": "A T-sejt aktivációjának három jele",
+          "search_text": "APC T-sejt 1. jel MHC TCR 2. jel B7 CD28 3. jel: citokinek Aktiváció és sejtosztódás"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            9
+          ],
+          "text": "Az első jel megmondja, hogy **mit kell felismerni**. A második jel, vagyis a kostimuláció megerősíti, hogy el kell indítani az immunválaszt. A citokinek pedig befolyásolják, milyen irányba fejlődjön a sejt.\n\nAz aktivált T-sejtek osztódásában fontos szerepet játszik az **IL-2**.\n\nEzzel már több korábbi vizsgakérdésre is tudsz válaszolni: T-sejt növekedési faktor, CD28, MHC, TCR és kostimuláció."
+        }
+      ],
+      "source_pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": 9,
+      "title": "9. Mik azok az antitestek?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            9
+          ],
+          "text": "Az antitestek Y alakú fehérjék."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            10
+          ],
+          "path": "foundations/antibody_structure.png",
+          "caption": "Az antitest szerkezete",
+          "search_text": "Antigénkötő hely Variábilis régió Könnyűlánc Nehézlánc Konstans régió Fc-régió 2 nehézlánc + 2 könnyűlánc"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            10
+          ],
+          "text": "A variábilis régió határozza meg, hogy mit ismer fel az antitest. A konstans régió pedig azt, hogy milyen effektorfunkciókat tud kiváltani.\n\nAz antitest például semlegesítheti a kórokozót, megjelölheti a fagociták számára, vagy aktiválhatja a komplementrendszert.\n\n### Az öt immunglobulin-osztály"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            10
+          ],
+          "text": "**IgM – az első válaszoló**\n\nA primer immunválasz elején jelenik meg. Szekretált formája jellemzően pentamer, hatékony komplementaktiváló.",
+          "path": "foundations/igm.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            10
+          ],
+          "text": "**IgG – a fő vérbeli antitest**\n\nA vérben a legnagyobb koncentrációban előforduló immunglobulin. Átjut a placentán, fontos a szekunder immunválaszban.",
+          "path": "foundations/igg.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            10
+          ],
+          "text": "**IgA – a nyálkahártyák őre**\n\nNyálban, könnyben, anyatejben és nyálkahártyák váladékában található. Szekretoros formája jellemzően dimer.",
+          "path": "foundations/iga.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            10
+          ],
+          "text": "**IgE – az allergia és paraziták**\n\nHízósejtekhez és bazofilekhez kötődik. Fontos az allergiás reakciókban és a féregfertőzések elleni védekezésben.",
+          "path": "foundations/ige.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            10
+          ],
+          "text": "**IgD – a B-sejt érzékelője**\n\nFőként az érett naiv B-sejtek felszínén található, az IgM mellett.",
+          "path": "foundations/igd.png"
+        }
+      ],
+      "source_pages": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": 10,
+      "title": "10. Primer és szekunder immunválasz",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            11
+          ],
+          "text": "Miért nem betegszünk meg feltétlenül ugyanolyan súlyosan másodszor ugyanattól a kórokozótól?\n\nMert az első fertőzés után memóriasejtek maradhatnak vissza."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            11
+          ],
+          "path": "foundations/primary_secondary.png",
+          "caption": "Primer és szekunder immunválasz – sematikus ábra",
+          "search_text": "Szekunder válasz Primer válasz Antitestkoncentráció 1. 2. Idő 1. és 2. antigénnel való találkozás IgM IgG Szemléltető grafikon, nem konkrét mérési adatok."
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            11
+          ],
+          "headers": [
+            "Tulajdonság",
+            "Primer",
+            "Szekunder"
+          ],
+          "rows": [
+            [
+              "Találkozás",
+              "Első",
+              "Ismételt"
+            ],
+            [
+              "Latencia (késleltetés)",
+              "Hosszabb",
+              "Rövidebb"
+            ],
+            [
+              "Amplitúdó (válasz nagysága)",
+              "Alacsonyabb",
+              "Magasabb"
+            ],
+            [
+              "Jellemző antitest",
+              "Kezdetben IgM",
+              "Gyakran IgG"
+            ],
+            [
+              "Affinitás",
+              "Általában kisebb",
+              "Általában nagyobb"
+            ]
+          ]
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            11
+          ],
+          "text": "Ezen az elven alapul a védőoltások működése is."
+        }
+      ],
+      "source_pages": [
+        11
+      ]
+    },
+    {
+      "id": 11,
+      "title": "11. Mi az a komplementrendszer?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            11
+          ],
+          "text": "A komplementrendszer nem egy sejttípus, hanem a vérben és szöveti folyadékokban jelen lévő fehérjék rendszere.\n\nA fehérjék egymást aktiválják, mint az egymás után eldőlő dominók. Ezt nevezzük kaszkádnak."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            12
+          ],
+          "path": "foundations/complement.png",
+          "caption": "A komplementrendszer három aktivációs útja és következményei",
+          "search_text": "Klasszikus Lektin Alternatív Antitest–antigén Mikrobiális cukrok Mikrobiális felszín C3-konvertáz C3a C3b Gyulladás Opszonizáció C5-konvertáz → C5a + C5b C5b–C9 → MAC → membránkárosítás"
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            12
+          ],
+          "text": "A három aktivációs útvonalat később részletesen megtanuljuk. Most csak a három fő következményt értsd meg."
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            12
+          ],
+          "text": "**C3b – opszonizáció**\n\nMegjelöli a kórokozót, hogy a fagociták könnyebben felismerjék és bekebelezzék.",
+          "path": "foundations/opsonization.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            12
+          ],
+          "text": "**C3a, C5a – gyulladás**\n\nFokozzák a gyulladásos reakciót. A C5a különösen erős kemotaktikus faktor, vagyis immunsejteket vonz a fertőzés helyére.",
+          "path": "foundations/complement_inflammation.png"
+        },
+        {
+          "type": "illustrated",
+          "source_pages": [
+            12
+          ],
+          "text": "**C5b–C9 – MAC**\n\nMembrántámadó komplex, amely pórust képezhet a célsejt membránjában.",
+          "path": "foundations/membrane_attack_complex.png"
+        }
+      ],
+      "source_pages": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": 12,
+      "title": "12. Hogyan képes az immunrendszer ennyiféle antigént felismerni?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            12
+          ],
+          "text": "Gondolj bele: rengeteg különböző vírus és baktérium létezik, mégis képesek vagyunk rendkívül sokféle antigént felismerni.\n\nEhhez nincs minden egyes antigénhez külön örökölt antitestgénünk. Ehelyett a limfociták különböző génszakaszokat kombinálnak.\n\nEzt nevezzük **V(D)J rekombinációnak**, vagyis génátrendeződésnek."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            13
+          ],
+          "path": "foundations/vdj_recombination.png",
+          "caption": "V(D)J rekombináció: a receptorok sokfélesége",
+          "search_text": "V szakaszok D szakaszok J szakaszok V1 V2 V3 V4 D1 D2 D3 J1 J2 J3 V3 D2 J3 Egy lehetséges kombináció Egyedi antigénfelismerő régió Sokféle kombináció → sokféle receptor A V, D és J szakaszok kombinálásának egyszerűsített ábrája, például az immunglobulin nehézlánc esetében."
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            13
+          ],
+          "text": "Három folyamatot nagyon fontos elkülöníteni, mert rendszeresen előkerülnek a vizsgán."
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            13
+          ],
+          "headers": [
+            "Folyamat",
+            "Mi változik?",
+            "Miért fontos?"
+          ],
+          "rows": [
+            [
+              "V(D)J rekombináció",
+              "Az antigénkötő régió génszakaszainak kombinációja",
+              "Receptorok sokfélesége"
+            ],
+            [
+              "Affinitásérés",
+              "Az antigénkötő régió mutációja és szelekciója",
+              "Erősebb antigénkötés"
+            ],
+            [
+              "Osztályváltás",
+              "Az antitest nehézláncának konstans régiója",
+              "Más effektorfunkció"
+            ]
+          ]
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            13
+          ],
+          "path": "foundations/class_switch.png",
+          "caption": "Osztályváltás: azonos specificitás, eltérő funkció",
+          "search_text": "IgM IgG IgE Az antigénspecifitás megmarad, a funkció megváltozik. Osztályváltás: azonos antigénkötő régió, eltérő konstans régió. Az ábra az antitestek egy-egy alapegységét szemlélteti."
+        }
+      ],
+      "source_pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": 13,
+      "title": "13. Hogyan akadályozzuk meg, hogy az immunrendszer saját magunkat támadja?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            13
+          ],
+          "text": "A véletlenszerű génátrendeződés miatt olyan receptorok is létrejöhetnek, amelyek saját molekuláinkat ismerik fel.\n\nEzért szükség van szelekcióra.\n\nA T-sejtek a thymusban egyfajta vizsgán mennek keresztül."
+        },
+        {
+          "type": "image",
+          "source_pages": [
+            14
+          ],
+          "path": "foundations/t_cell_selection.png",
+          "caption": "Pozitív és negatív T-sejt-szelekció",
+          "search_text": "Éretlen T-sejtek Saját peptid–MHC felismerése T-sejt T-sejt T-sejt Nincs / túl gyenge Megfelelő Túl erős Elpusztul Túlél Többnyire elpusztul Pozitív szelekció Negatív szelekció A megfelelően működő T-sejtek kerülnek a perifériára."
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            14
+          ],
+          "text": "**Pozitív szelekció:** azok a T-sejtek maradnak életben, amelyek megfelelően felismerik a saját MHC-t.\n\n**Negatív szelekció:** a saját peptid–MHC komplexeket túl erősen felismerő T-sejtek jelentős része elpusztul, egy részük regulátor T-sejtté fejlődhet.\n\nAz immuntolerancia zavara hozzájárulhat az autoimmun betegségek kialakulásához."
+        }
+      ],
+      "source_pages": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": 14,
+      "title": "14. Milyen sorrendben tanulj a vizsgára?",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            14
+          ],
+          "text": "Nem feltétlenül a diasorok sorrendjében haladnék, hanem a fogalmak egymásra épülése szerint."
+        },
+        {
+          "type": "table",
+          "source_pages": [
+            14,
+            15
+          ],
+          "headers": [
+            "Tanulási útvonal",
+            "Tartalom",
+            "Becsült idő"
+          ],
+          "rows": [
+            [
+              "1. Alapfogalmak",
+              "Antigén, antitest, receptor, citokin, természetes és szerzett immunitás",
+              "25 perc"
+            ],
+            [
+              "2. Immunsejtek és immunszervek",
+              "Makrofág, dendritikus sejt, NK, B, T, thymus, csontvelő",
+              "30 perc"
+            ],
+            [
+              "3. Antigénfelismerés és prezentáció",
+              "PRR, TLR, BCR, TCR, MHC I és II",
+              "40 perc"
+            ],
+            [
+              "4. T- és B-sejt-aktiváció",
+              "Kostimuláció, CD-markerek, citokinek, klonális expanzió",
+              "40 perc"
+            ],
+            [
+              "5. Antitestek és immunmemória",
+              "Ig-osztályok, primer és szekunder válasz",
+              "30 perc"
+            ],
+            [
+              "6. Receptorok sokfélesége",
+              "Génátrendeződés, affinitásérés, osztályváltás",
+              "40 perc"
+            ],
+            [
+              "7. Komplementrendszer",
+              "Három aktivációs útvonal, C3, C5, MAC",
+              "35 perc"
+            ],
+            [
+              "8. Gyulladás és akut fázis reakció",
+              "Citokinek, kemotaxis, fagocitózis, akut fázis fehérjék",
+              "30 perc"
+            ],
+            [
+              "9. Immuntolerancia",
+              "Pozitív és negatív szelekció, autoimmunitás",
+              "30 perc"
+            ],
+            [
+              "10. Klinikai immunológia",
+              "Allergia, HIV, daganatok, immunhiány",
+              "40 perc"
+            ],
+            [
+              "11. Vizsgagyakorlás",
+              "Feleletválasztós kérdések és esszék",
+              "60 perc"
+            ]
+          ]
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            14
+          ],
+          "text": "Becsült idő az első áttekintéshez: **400 perc**."
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            15
+          ],
+          "text": "Az időbecslés az első áttekintésre vonatkozik, nem a teljes vizsgaanyag biztos elsajátítására."
+        }
+      ],
+      "source_pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": 15,
+      "title": "15. Ellenőrizd, hogy megértetted-e az alapokat!",
+      "blocks": [
+        {
+          "type": "markdown",
+          "source_pages": [
+            15
+          ],
+          "text": "Most még ne nézz bele a jegyzetbe. Próbálj logikusan válaszolni az eddigiek alapján."
+        },
+        {
+          "type": "question",
+          "source_pages": [
+            15
+          ],
+          "question": "Melyik immunrendszer reagál gyorsabban egy korábban ismeretlen kórokozóra?",
+          "options": [
+            "Veleszületett",
+            "Szerzett",
+            "Mindkettő ugyanolyan gyors"
+          ],
+          "correct": 0,
+          "explanation": "A veleszületett immunrendszernek nincs szüksége előzetes antigénspecifikus aktivációra."
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            15
+          ],
+          "text": "**Első körben nem kell minden molekulát, citokint és receptornevet megjegyezned.** Azt próbáld meg elérni, hogy saját szavaiddal el tudd mesélni, mi történik, amikor egy kórokozó bejut a szervezetbe, melyik immunsejt mit csinál, és hogyan indul el a specifikus immunválasz.\n\nUtána érdemes egyesével, sokkal részletesebben átvennünk a témaköröket, ábrákkal és közben rövid ellenőrző kérdésekkel. Az alapfogalmakból tanulókártyákat is készíthetünk.\n\nA következő leckének a **veleszületett immunrendszert, a fagocitózist és a gyulladást** javaslom. Erre már sokkal könnyebb lesz ráépíteni a többi fejezetet."
+        }
+      ],
+      "source_pages": [
+        15
+      ]
+    }
+  ],
+  "source_note": "A PDF-ben látható teljes tananyag. A tanulási útvonal nyomtatott állapotjelzői nem élő haladásadatok; az önellenőrző tesztből a PDF csak az első kérdést tartalmazza."
+}

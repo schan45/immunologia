@@ -34,7 +34,7 @@ def run_application():
         st.session_state[key]=id_ in db.learned(kind)
         st.checkbox(label,key=key,on_change=changed)
     STAT={'ok':'Diasor alátámasztja','ind':'Közvetett / pontosítandó','amb':'Bizonytalan / hibás','missing':'Hiányos opciók'}
-    NAV=['🏠 Áttekintés','📚 12 diasor','🧩 Kulcsábrák','📝 Tesztkérdésbank','✍️ Esszék','🎮 Gyakorlójátékok','✅ Esszéhaladás','📈 Eredmények']
+    NAV=['🏠 Áttekintés','📚 12 diasor','🧩 Kulcsábrák','📝 Tesztkérdésbank','✍️ Esszék','🎮 Gyakorlójátékok','✅ Esszéhaladás','📈 Eredmények','📖 Alapfogalmak, áttekintés']
     def norm(s):return ''.join(ch for ch in unicodedata.normalize('NFD',str(s).lower()) if unicodedata.category(ch)!='Mn')
     def matches(query,obj):return all(word in norm(json.dumps(obj,ensure_ascii=False)) for word in norm(query).split())
     def hero(title,sub):st.markdown(f'<div class="hero"><div class="eyebrow">IMMUNO • 2026</div><h1>{html.escape(title)}</h1><p>{html.escape(sub)}</p></div>',unsafe_allow_html=True)
@@ -81,6 +81,8 @@ def run_application():
 
     if nav==NAV[0]:
         hero('Immunológia, érthetően','12 fejezet • 100 kérdés • 20 esszé • 3 gyakorlómód')
+        def open_foundations():st.session_state.nav=NAV[8]
+        st.button('📖 Alapfogalmak, áttekintés – kezdd az alapokkal',on_click=open_foundations,use_container_width=True)
         metrics();st.subheader('Tanulási útvonal')
         flow(['Értsd meg','Nézd meg az ábrát','Teszteld magad','Ismételd a hibákat','Tanuld meg az esszéket'])
         st.markdown('**Ajánlott kezdés:** 1–3. fejezet, majd MHC → receptorok → T/B-sejtek. Ezután fertőzés, tumor, tolerancia, allergia és a teljes válasz.')
@@ -93,6 +95,36 @@ def run_application():
                     with st.container(border=True):
                         st.caption(f'{c["id"]:02} • {c["page_count"]} eredeti dia');st.markdown('**'+c['title']+'**');st.write(c['key']);st.caption('✓ Megtanulva' if c['id'] in db.learned('chapters') else 'Még nincs bejelölve')
         st.caption('A fejezetek rövidített, saját szavas összefoglalók, nem az előadások teljes szó szerinti átiratai. Az eredeti szöveg és kiválasztott ábrák külön megtekinthetők.')
+    elif nav==NAV[8]:
+        material=load('foundations')
+        hero(material['title'],'Az immunológia alapjai, érthetően • eredeti ábrák • tanulási útvonal')
+        st.caption(f'Forrás: {material["source"]} • {material["page_count"]} oldal. A teljes tananyag szövege és képei ezen az oldalon olvashatók.')
+        st.download_button('Az eredeti PDF letöltése',(DATA/material['source_pdf']).read_bytes(),material['source'],'application/pdf')
+        query=st.text_input('Keresés az alapfogalmak között (ékezet nélkül is)',key='foundations_query')
+        section_map={s['id']:s for s in material['sections']}
+        selected=st.selectbox('Témakör',[-1]+list(section_map),format_func=lambda x:'Teljes áttekintés' if x==-1 else section_map[x]['title'],key='foundations_topic')
+        sections=[s for s in material['sections'] if (selected==-1 or s['id']==selected) and matches(query,s)]
+        st.caption(f'{len(sections)} / {len(material["sections"])} rész látható. Alapértelmezésben minden témakör megjelenik, lapozás nélkül.')
+        if not sections:st.info('Nincs találat. Próbálj más keresőszót vagy válaszd a Teljes áttekintést.')
+        for section in sections:
+            st.header(section['title'])
+            st.caption('Forrás: '+material['source']+' • '+', '.join(map(str,section['source_pages']))+'. PDF-oldal')
+            for i,block in enumerate(section['blocks']):
+                if block['type']=='markdown':st.markdown(block['text'])
+                elif block['type']=='image':st.image(str(DATA/block['path']),caption=block['caption'],use_container_width=True)
+                elif block['type']=='illustrated':
+                    with st.container(border=True):
+                        image_col,text_col=st.columns([2,3])
+                        image_col.image(str(DATA/block['path']),use_container_width=True)
+                        text_col.markdown(block['text'])
+                elif block['type']=='table':table(block['headers'],block['rows'])
+                elif block['type']=='question':
+                    with st.container(border=True):
+                        st.markdown('**'+block['question']+'**')
+                        for j,option in enumerate(block['options']):st.markdown(f'{chr(65+j)}) {option}')
+                        if st.checkbox('Megoldás megjelenítése',key=f'foundations_solution_{section["id"]}_{i}'):
+                            st.success('Helyes válasz: '+block['options'][block['correct']]);st.write(block['explanation'])
+                    st.caption('A PDF egy 12 kérdéses önellenőrző tesztből csak ezt az első kérdést tartalmazza.')
     elif nav==NAV[1]:
         hero('A 12 diasor','Egyszerű magyarázat • kulcsfogalmak • eredeti ábrák')
         cid=st.selectbox('Fejezet',[c['id'] for c in C],format_func=lambda x:f'{x:02}. {cmap[x]["title"]}');c=cmap[cid];st.header(c['title']);st.caption(f'Forrás: {c["filename"]} • {c["page_count"]} oldal');st.write(c['intro']);flow(c['flow']);st.success('Jegyezd meg: '+c['key'])

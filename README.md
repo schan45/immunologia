@@ -6,13 +6,14 @@ Magyar nyelvű Streamlit tanulóalkalmazás, önálló Supabase-regisztrációva
 
 - 12 fejezet: összefoglalók, kulcsfogalmak, táblázatok, sematikus válaszgörbe, kereshető eredeti diaszöveg.
 - 61 eredeti diakép, 13 magyarázott kulcsábra.
+- Külön **📖 Alapfogalmak, áttekintés** oldal a hozzáadott, 15 oldalas Immunológia vizsgafelkészítő PDF tananyagával: bevezetés, 15 témakör, 41 ábra/illusztráció és 7 táblázat. Az összes rész egy oldalon olvasható; keresés és témakörszűrő segíti az eligazodást. Az oldalsávból és a kezdőoldal gombjáról is megnyitható, az eredeti PDF letölthető.
 - 100 kereshető tesztkérdés, eredeti azonosítókkal, forrásokkal és bizonytalansági jelzésekkel. 86 automatikusan pontozható (62 közvetlen, 24 közvetett); a 8 bizonytalan és 6 hiányos tétel csak önértékelős kártyával gyakorolható.
 - 20 esszé mindkét változata (vázlat/vizsgaválasz és egyszerű magyarázat), részletes kiegészítések és kapcsolódó diák.
 - Feleletválasztós kvíz, önértékelős kártyák és igaz/hamis villámkvíz. Jelenleg és korábban elrontott kérdések ismétlése.
 - Esszé- és fejezetjelölés, statisztika, válasznapló, játékmódonként tárolt eredmények, magyar ékezetes CSV-export, saját haladás törlése.
 - A kérdés akkor megtanult, ha a legutóbbi válasz helyes/tudtam; minden korábbi hiba megmarad. A folyamatban lévő kör a böngészős session része, nem folytatható másik eszközön; a mentett haladás és válaszok igen.
 
-A [data/](./data/) tartalma és a [.streamlit/config.toml](./.streamlit/config.toml) arculati beállításai változatlanok. A kérdések és esszék azonosítóit későbbi frissítésnél se számozd át.
+Az eredeti tananyagfájlok és a [.streamlit/config.toml](./.streamlit/config.toml) arculati beállításai változatlanok. Az új áttekintés a [data/foundations.json](./data/foundations.json) fájlból olvasható, az eredeti képek és a forrás-PDF a [data/foundations/](./data/foundations/) mappába kerültek; deploynál ezeket is töltsd fel. A futtatáshoz nem kell PDF-feldolgozó csomag, a tananyagot előre kinyert statikus fájlok tárolják. A PDF-ben szereplő tanulási útvonal nyomtatott állapotjelzői nem élő felhasználói haladásadatok; a tanulási sorrend és az időbecslések táblázatként olvashatók. A PDF egy 12 kérdéses önellenőrző tesztből csak az első kérdést tartalmazza; az új oldal ezt a kérdést mutatja, a meglévő 100 kérdéses bank és a statisztikák változtatása nélkül. A kérdések és esszék azonosítóit későbbi frissítésnél se számozd át.
 
 ## 1. Supabase-projekt és adatbázis
 
@@ -130,7 +131,7 @@ Minden válasz és checkbox-változás mentése automatikus. Sikeres jelzés csa
 
 ## 8. Ellenőrzés és tesztelés
 
-A regisztrációs módosítás helyi ellenőrzésekor **19 automatizált teszt sikeresen lefutott** Python 3.13.2, Streamlit 1.68.0 és supabase-py 2.34.1 mellett. A Python-fájlok fordítása, az importok és a `pip check` is sikeres volt. A változatlan séma korábbi ellenőrzése 33 SQL-utasítást és 4 PL/pgSQL-blokkot vizsgált PostgreSQL-parserrel; ez nem helyettesíti a valódi adatbázison történő futtatást.
+Az alapfogalmak oldal hozzáadása után **20 automatizált teszt sikeresen lefutott** Python 3.13.2, Streamlit 1.68.0 és supabase-py 2.34.1 mellett. Az új oldal tesztje ellenőrzi mind a 16 rész, 41 kép és 7 táblázat megjelenítését, a keresést, a témakörszűrőt és a megoldáskapcsolót. Az eredeti PDF és a csomagolt példány ellenőrzőösszege megegyezik. A Python-fájlok fordítása, az importok és a `pip check` is sikeres volt. A változatlan séma korábbi ellenőrzése 33 SQL-utasítást és 4 PL/pgSQL-blokkot vizsgált PostgreSQL-parserrel; ez nem helyettesíti a valódi adatbázison történő futtatást.
 
 Offline automatizált ellenőrzés (valódi Supabase-kulcs nélkül):
 
@@ -140,7 +141,7 @@ Offline automatizált ellenőrzés (valódi Supabase-kulcs nélkül):
 .venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-A [tests/test_app.py](./tests/test_app.py) a Streamlit AppTesttel ellenőrzi a két kezdőfület, a regisztrációs ellenőrzéseket (7/8 karakteres jelszóhatár, eltérő jelszavak, kötelező mezők), a jelszómezők kiürítését, a szolgáltatói hibák magyar üzeneteit, az automatikus belépést és a munkamenet nélküli regisztráció tiltott tananyagelérését. Vizsgálja az új és korábbi fiók haladásának elkülönítését, a név kizárólag szöveges megjelenítését, továbbá a belépési kaput, hibás és sikeres belépést, mind a nyolc oldalt és mindhárom játékot, checkbox-mentést és újratöltést, helyes/hibás válaszokat, külön sessionöket, kijelentkezést, tokenfrissítést és mentési hibák utáni újraküldést. A [tests/test_storage.py](./tests/test_storage.py) ellenőrzi az SQLite-importot, lapozott válasznaplót, CSV-t és a kulcs-/klienselkülönítést. A [tests/test_supabase_client.py](./tests/test_supabase_client.py) a valódi supabase-py SDK-t helyettesített HTTP-válaszokkal vizsgálja, beleértve a `sign_up` metaadatküldését, az új fiók üres haladását, a regisztrációs tokennel adott mentést és a tokenfrissítés után használt jogosultsági fejlécet. Az offline tesztek **nem bizonyítják a valódi Supabase Authentication vagy RLS működését**.
+A [tests/test_app.py](./tests/test_app.py) a Streamlit AppTesttel ellenőrzi a két kezdőfület, a regisztrációs ellenőrzéseket (7/8 karakteres jelszóhatár, eltérő jelszavak, kötelező mezők), a jelszómezők kiürítését, a szolgáltatói hibák magyar üzeneteit, az automatikus belépést és a munkamenet nélküli regisztráció tiltott tananyagelérését. Vizsgálja az új és korábbi fiók haladásának elkülönítését, a név kizárólag szöveges megjelenítését, továbbá a belépési kaput, hibás és sikeres belépést, mind a kilenc oldalt és mindhárom játékot, checkbox-mentést és újratöltést, helyes/hibás válaszokat, külön sessionöket, kijelentkezést, tokenfrissítést és mentési hibák utáni újraküldést. A [tests/test_storage.py](./tests/test_storage.py) ellenőrzi az SQLite-importot, lapozott válasznaplót, CSV-t és a kulcs-/klienselkülönítést. A [tests/test_supabase_client.py](./tests/test_supabase_client.py) a valódi supabase-py SDK-t helyettesített HTTP-válaszokkal vizsgálja, beleértve a `sign_up` metaadatküldését, az új fiók üres haladását, a regisztrációs tokennel adott mentést és a tokenfrissítés után használt jogosultsági fejlécet. Az offline tesztek **nem bizonyítják a valódi Supabase Authentication vagy RLS működését**.
 
 Valódi integrációs/RLS teszt: a **Regisztráció** fülön hozz létre **két külön tesztfelhasználót**, ellenőrizd az automatikus belépést, a nevet/e-mailt, majd jelentkezz ki. A haladásuk maradjon teljesen üres a szkript indításáig. Korábban a Dashboardon létrehozott üres tesztfiókok is használhatók. Ezután:
 

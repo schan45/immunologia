@@ -315,7 +315,7 @@ class AppTests(unittest.TestCase):
 
     def test_all_pages_and_checkbox_reload(self):
         self.login()
-        for index in range(8):
+        for index in range(9):
             self.nav(index)
         self.nav(6)
         self.app.checkbox(key="check_1").check().run()
@@ -335,6 +335,40 @@ class AppTests(unittest.TestCase):
         self.assertTrue(fresh.checkbox(key="check_1").value)
         self.nav(1, app=fresh)
         self.assertTrue(fresh.checkbox(key="chapter_1").value)
+
+    def test_foundations_full_material_and_filters(self):
+        self.login()
+        button(self.app, "📖 Alapfogalmak, áttekintés – kezdd az alapokkal").click().run()
+        self.assert_clean()
+        self.assertEqual(self.app.session_state["nav"], "📖 Alapfogalmak, áttekintés")
+        material = json.loads((ROOT / "data/foundations.json").read_text(encoding="utf-8"))
+        self.assertEqual([h.value for h in self.app.header], [s["title"] for s in material["sections"]])
+        images = self.app.get("image") or self.app.get("imgs")
+        self.assertEqual(len(images), 41)
+        self.assertEqual(len(self.app.table), 7)
+        self.assertEqual(len(self.app.expander), 0)
+        blocks = [b for s in material["sections"] for b in s["blocks"]]
+        for block in blocks:
+            if "path" in block:
+                self.assertTrue((ROOT / "data" / block["path"]).is_file())
+        self.assertTrue((ROOT / "data" / material["source_pdf"]).read_bytes().startswith(b"%PDF-"))
+        self.assertEqual({p for s in material["sections"] for p in s["source_pages"]}, set(range(1, 16)))
+        key = next(c.key for c in self.app.checkbox if c.key and c.key.startswith("foundations_solution_"))
+        self.app.checkbox(key=key).check().run()
+        self.assert_clean()
+        self.assertTrue(any("Helyes válasz: Veleszületett" in e.value for e in self.app.success))
+        self.app.selectbox(key="foundations_topic").select(7).run()
+        self.assert_clean()
+        self.assertEqual([h.value for h in self.app.header], [material["sections"][7]["title"]])
+        self.app.text_input(key="foundations_query").input("nincsilyenfogalom").run()
+        self.assert_clean()
+        self.assertEqual(len(self.app.header), 0)
+        self.assertTrue(any("Nincs találat" in e.value for e in self.app.info))
+        self.app.selectbox(key="foundations_topic").select(-1)
+        self.app.text_input(key="foundations_query").input("komplementrendszer").run()
+        self.assert_clean()
+        self.assertTrue(any("komplementrendszer" in h.value.lower() for h in self.app.header))
+        self.assertEqual(self.backend.rows, {"attempts": [], "essays": [], "chapters": []})
 
     def test_answers_and_user_isolation(self):
         self.login()
