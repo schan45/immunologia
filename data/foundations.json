@@ -508,6 +508,15 @@
         {
           "type": "image",
           "source_pages": [
+            7
+          ],
+          "path": "foundations/mhc_vs_bcr_recognition.png",
+          "caption": "A T-sejt MHC-hez kötött antigént ismer fel, a B-sejt BCR-receptora közvetlenül kötheti az antigént",
+          "search_text": "APC MHC antigen TCR T-sejt BCR B-sejt antigénfelismerés antigénprezentáció"
+        },
+        {
+          "type": "image",
+          "source_pages": [
             8
           ],
           "path": "foundations/mhc_classes.png",
