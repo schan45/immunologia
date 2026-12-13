@@ -121,11 +121,10 @@ def run_application():
         hero('Feleletválasztós kérdésbank','Eredeti opciók, megoldások, források és bizonytalansági jelzések')
         a,b,c=st.columns([2,1,1]);query=a.text_input('Keresés (ékezet nélkül is)');status=b.selectbox('Ellenőrzés',['Mind']+list(STAT.values()));scope=c.selectbox('Haladás',['Mind','Még nem megtanult','Korábban elrontott','Megtanult']);p=db.stats();show=st.checkbox('Megoldások megjelenítése minden találatnál');hits=[q for q in Q if matches(query,q) and (status=='Mind' or STAT[q['status']]==status) and (scope=='Mind' or (scope=='Még nem megtanult' and not p.get(q['id'],{}).get('mastered')) or (scope=='Korábban elrontott' and p.get(q['id'],{}).get('wrong_count',0)>0) or (scope=='Megtanult' and p.get(q['id'],{}).get('mastered')))]
         st.caption(f'{len(hits)} / {len(Q)} találat. A betűjelek mindig az itt látható sorrendre vonatkoznak.')
-        size=15; pages=max(1,(len(hits)+size-1)//size);page=st.selectbox('Találati oldal',list(range(1,pages+1)),key=f'bank_page_{query}_{status}_{scope}')
-        for q in hits[(page-1)*size:page*size]:
+        for q in hits:
             mark='⚠️' if q['status'] in ('amb','missing') else '✓' if p.get(q['id'],{}).get('mastered') else '·'
-            with st.expander(f'{mark} {q["id"]}. {q["title"]}',expanded=show):
-                st.caption(STAT[q['status']]);question_text(q)
+            with st.container(border=True):
+                st.caption(f'{mark} {STAT[q["status"]]}');question_text(q)
                 if show:solution(q)
                 else:
                     if st.checkbox('Megoldás',key=f'bank_show_{q["id"]}'):solution(q)

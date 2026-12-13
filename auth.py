@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 
 import streamlit as st
 from supabase import Client, ClientOptions, create_client
-from supabase_auth.errors import AuthApiError
+from supabase_auth.errors import AuthApiError, AuthWeakPasswordError
 
 
 class ConfigurationError(Exception):
@@ -56,6 +56,12 @@ def clear_session():
     st.session_state.clear()
 
 
+def _start_session(client, session):
+    clear_session()
+    st.session_state["auth_client"] = client
+    st.session_state["auth_session"] = session
+
+
 def logout():
     client = st.session_state.get("auth_client")
     try:
@@ -92,12 +98,72 @@ def _submit_login():
             "A bejelentkezési szolgáltatás most nem érhető el. Próbáld újra később."
         )
     else:
-        clear_session()
-        st.session_state["auth_client"] = client
-        st.session_state["auth_session"] = result.session
+        _start_session(client, result.session)
     finally:
         # Jelszót nem őrzünk meg, és kivétel/szolgáltatói válasz nem kerül naplóba.
         password = None
+
+
+def _signup_error(exc):
+    code = getattr(exc, "code", None)
+    if code in ("user_already_exists", "email_exists"):
+        return "Ezzel az e-mail-címmel már létezik fiók. Jelentkezz be a Bejelentkezés fülön."
+    if code == "weak_password":
+        return ("A jelszó nem felel meg a biztonsági követelményeknek. "
+                "Adj meg legalább 8 karakteres, erősebb jelszót.")
+    if code in ("email_address_invalid", "validation_failed"):
+        return "Ellenőrizd az e-mail-címet és a megadott adatokat."
+    if code in ("signup_disabled", "email_provider_disabled"):
+        return "A regisztráció jelenleg nem engedélyezett. Keresd az alkalmazás kezelőjét."
+    if code in ("over_request_rate_limit", "over_email_send_rate_limit") or exc.status == 429:
+        return "Túl sok regisztrációs próbálkozás történt. Várj egy kicsit, majd próbáld újra."
+    return "A regisztráció nem sikerült. Ellenőrizd az adatokat, vagy próbáld újra később."
+
+
+def _submit_signup():
+    name = st.session_state.get("signup_name", "").strip()
+    email = st.session_state.get("signup_email", "").strip()
+    # Mindkét jelszómező már a helyi ellenőrzés előtt kiürül, hiba esetén is.
+    password = st.session_state.pop("signup_password", "")
+    confirmation = st.session_state.pop("signup_confirmation", "")
+    st.session_state.pop("signup_error", None)
+    st.session_state.pop("signup_notice", None)
+    try:
+        if not name or not email:
+            st.session_state["signup_error"] = "Add meg a megjelenítendő nevedet és az e-mail-címedet."
+            return
+        if len(password) < 8:
+            st.session_state["signup_error"] = "A jelszó legyen legalább 8 karakter hosszú."
+            return
+        if password != confirmation:
+            st.session_state["signup_error"] = "A két megadott jelszó nem egyezik."
+            return
+        client = new_client(*read_config())
+        result = client.auth.sign_up({
+            "email": email,
+            "password": password,
+            "options": {"data": {"display_name": name}},
+        })
+        if result.user is None:
+            st.session_state["signup_error"] = "A regisztráció nem kapott sikeres visszaigazolást. Próbáld újra később."
+        elif result.session is not None:
+            _start_session(client, result.session)
+        else:
+            # Munkamenet nélküli válasz nem jogosít fel a tananyag elérésére.
+            st.session_state["signup_notice"] = (
+                "A regisztráció után nem érkezett bejelentkezési munkamenet. "
+                "Próbálj bejelentkezni a Bejelentkezés fülön. Ha nem sikerül, "
+                "az alkalmazás kezelője ellenőrizze a Supabase beállításait."
+            )
+    except ConfigurationError as exc:
+        st.session_state["signup_error"] = str(exc)
+    except (AuthApiError, AuthWeakPasswordError) as exc:
+        st.session_state["signup_error"] = _signup_error(exc)
+    except Exception:
+        st.session_state["signup_error"] = "A regisztrációs szolgáltatás most nem érhető el. Próbáld újra később."
+    finally:
+        # Nem tároljuk és nem naplózzuk a jelszót, a megerősítést vagy az API-választ.
+        password = confirmation = None
 
 
 def require_login():
@@ -127,6 +193,10 @@ def require_login():
                     logout()
                 st.stop()
         with st.sidebar:
+            metadata = getattr(session.user, "user_metadata", None) or {}
+            name = metadata.get("display_name")
+            # Csak szöveges megjelenítés; jogosultsághoz továbbra is user.id kell.
+            st.text(name.strip() if isinstance(name, str) and name.strip() else "Tanuló")
             st.caption(f"Bejelentkezve: {session.user.email}")
             if st.button("Kijelentkezés", use_container_width=True):
                 logout()
@@ -138,13 +208,26 @@ def require_login():
         st.error(str(exc))
         st.stop()
     st.markdown('<div class="hero"><div class="eyebrow">IMMUNO • 2026</div>'
-                '<h1>Üdvözöl az Immuno!</h1><p>Jelentkezz be a tanuláshoz.</p></div>',
+                '<h1>Üdvözöl az Immuno!</h1><p>Jelentkezz be, vagy hozz létre saját fiókot a tanuláshoz.</p></div>',
                 unsafe_allow_html=True)
-    with st.form("login_form"):
-        st.text_input("E-mail-cím", key="login_email")
-        st.text_input("Jelszó", type="password", key="login_password")
-        st.form_submit_button("Bejelentkezés", type="primary", on_click=_submit_login)
-    if st.session_state.get("login_error"):
-        st.error(st.session_state["login_error"])
-    st.caption("A fiókodat az alkalmazás kezelője hozza létre. Nyilvános regisztráció nincs.")
+    login_tab, signup_tab = st.tabs(["Bejelentkezés", "Regisztráció"])
+    with login_tab:
+        with st.form("login_form"):
+            st.text_input("E-mail-cím", key="login_email")
+            st.text_input("Jelszó", type="password", key="login_password")
+            st.form_submit_button("Bejelentkezés", type="primary", on_click=_submit_login)
+        if st.session_state.get("login_error"):
+            st.error(st.session_state["login_error"])
+    with signup_tab:
+        with st.form("signup_form"):
+            st.text_input("Megjelenítendő név", key="signup_name", max_chars=100)
+            st.text_input("E-mail-cím", key="signup_email")
+            st.text_input("Jelszó", type="password", key="signup_password", help="Legalább 8 karakter.")
+            st.text_input("Jelszó megerősítése", type="password", key="signup_confirmation")
+            st.form_submit_button("Regisztráció", type="primary", on_click=_submit_signup)
+        if st.session_state.get("signup_error"):
+            st.error(st.session_state["signup_error"])
+        if st.session_state.get("signup_notice"):
+            st.info(st.session_state["signup_notice"])
+        st.caption("Saját fiókoddal üres tanulási haladásról indulsz. A mentés a fiókodhoz tartozik.")
     st.stop()

@@ -5,9 +5,10 @@ import unittest
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
+from uuid import uuid4
 
 from streamlit.testing.v1 import AppTest
-from supabase_auth.errors import AuthApiError
+from supabase_auth.errors import AuthApiError, AuthWeakPasswordError
 
 ROOT = Path(__file__).resolve().parents[1]
 QUESTIONS = {q["id"]: q for q in json.loads((ROOT / "data/questions.json").read_text(encoding="utf-8"))}
@@ -21,6 +22,10 @@ class Backend:
         self.clients = []
         self.fail_write = False
         self.fail_after_commit = False
+        self.accounts = {"a@example.com": (USER_A, {}), "b@example.com": (USER_B, {})}
+        self.signup_error = None
+        self.signup_session = True
+        self.signup_calls = 0
 
     def new_client(self, *args):
         client = FakeClient(self)
@@ -37,13 +42,28 @@ class FakeClient:
         self.refresh_error = None
 
     def sign_in_with_password(self, credentials):
-        if credentials["password"] != "test-password":
+        if credentials["password"] != "test-password" or credentials["email"] not in self.backend.accounts:
             raise AuthApiError("Invalid credentials", 400, "invalid_credentials")
-        self.user = SimpleNamespace(id=USER_A if credentials["email"] == "a@example.com" else USER_B,
-                                    email=credentials["email"])
+        return self._signed_in(credentials["email"])
+
+    def _signed_in(self, email):
+        uid, metadata = self.backend.accounts[email]
+        self.user = SimpleNamespace(id=uid, email=email, user_metadata=metadata)
         self.session = SimpleNamespace(user=self.user, expires_at=time.time() + 3600,
                                        refresh_token="fake-refresh", access_token="fake-access")
         return SimpleNamespace(user=self.user, session=self.session)
+
+    def sign_up(self, credentials):
+        self.backend.signup_calls += 1
+        if self.backend.signup_error:
+            raise self.backend.signup_error
+        if credentials["email"] in self.backend.accounts:
+            raise AuthApiError("User already registered", 422, "user_already_exists")
+        self.backend.accounts[credentials["email"]] = (str(uuid4()), credentials["options"]["data"].copy())
+        result = self._signed_in(credentials["email"])
+        if not self.backend.signup_session:
+            result.session = None
+        return result
 
     def refresh_session(self, token):
         self.refreshes += 1
@@ -171,6 +191,17 @@ class AppTests(unittest.TestCase):
         radio.set_value(radio.options[index]).run()
         self.assert_clean(app)
 
+    def signup(self, name="Teszt Tanuló", email="uj@example.com", password="test-password",
+               confirmation="test-password", app=None):
+        app = app or self.app
+        app.text_input(key="signup_name").input(name)
+        app.text_input(key="signup_email").input(email)
+        app.text_input(key="signup_password").input(password)
+        app.text_input(key="signup_confirmation").input(confirmation)
+        button(app, "Regisztráció").click().run()
+        self.assert_clean(app)
+        return app
+
     def game(self):
         self.nav(5)
         self.app.selectbox[0].select("Minden elérhető kérdés").run()
@@ -200,6 +231,87 @@ class AppTests(unittest.TestCase):
         self.assertNotIn("current", state)
         self.login(email="b@example.com")
         self.assertNotIn("game_cfg", self.app.session_state)
+
+    def test_signup_validation_and_password_cleanup(self):
+        self.assertEqual([tab.label for tab in self.app.tabs], ["Bejelentkezés", "Regisztráció"])
+        for kwargs, message in (({"name": "   "}, "nevedet"),
+                                ({"email": ""}, "e-mail-címedet"),
+                                ({"password": "1234567", "confirmation": "1234567"}, "8 karakter"),
+                                ({"confirmation": "different-password"}, "nem egyezik")):
+            with self.subTest(kwargs=list(kwargs)):
+                self.signup(**kwargs)
+                self.assertTrue(any(message in e.value for e in self.app.error))
+                self.assertEqual(len(self.backend.clients), 0)
+                self.assertNotIn("auth_session", self.app.session_state)
+                for key in ("signup_password", "signup_confirmation"):
+                    self.assertFalse(self.app.text_input(key=key).value)
+        self.signup(password="12345678", confirmation="12345678")
+        self.assertIn("auth_session", self.app.session_state)
+
+    def test_signup_auto_login_name_and_separate_empty_progress(self):
+        self.login()
+        self.nav(6)
+        self.app.checkbox(key="check_1").check().run()
+        button(self.app, "Kijelentkezés").click().run()
+        self.signup(name="  Új Tanuló  ")
+        self.assertTrue(any(t.value == "Új Tanuló" for t in self.app.text))
+        self.assertTrue(any("uj@example.com" in c.value for c in self.app.caption))
+        uid, metadata = self.backend.accounts["uj@example.com"]
+        self.assertEqual(metadata, {"display_name": "Új Tanuló"})
+        self.assertNotEqual(uid, USER_A)
+        self.assertNotIn("signup_password", self.app.session_state)
+        self.assertNotIn("signup_confirmation", self.app.session_state)
+        self.nav(6)
+        self.assertFalse(self.app.checkbox(key="check_1").value)
+        self.app.checkbox(key="check_2").check().run()
+        self.assertEqual({r["user_id"] for r in self.backend.rows["essays"]}, {USER_A, uid})
+        button(self.app, "Kijelentkezés").click().run()
+        self.assertNotIn("auth_client", self.app.session_state)
+        self.login(email="uj@example.com")
+        self.nav(6)
+        self.assertTrue(self.app.checkbox(key="check_2").value)
+        self.assertFalse(self.app.checkbox(key="check_1").value)
+        button(self.app, "Kijelentkezés").click().run()
+        self.login()
+        self.nav(6)
+        self.assertTrue(self.app.checkbox(key="check_1").value)
+        self.assertFalse(self.app.checkbox(key="check_2").value)
+
+    def test_signup_errors_and_no_session_do_not_unlock_content(self):
+        for error, text in ((AuthApiError("Already registered", 422, "user_already_exists"), "már létezik"),
+                            (AuthApiError("Weak", 422, "weak_password"), "erősebb"),
+                            (AuthWeakPasswordError("Weak", 422, ["length"]), "erősebb"),
+                            (AuthApiError("Invalid email", 422, "email_address_invalid"), "e-mail-címet"),
+                            (AuthApiError("Disabled", 403, "signup_disabled"), "nem engedélyezett"),
+                            (AuthApiError("Rate limit", 429, "over_request_rate_limit"), "Túl sok"),
+                            (OSError("sensitive-provider-error"), "nem érhető el")):
+            with self.subTest(error=type(error).__name__, message=text):
+                self.backend.signup_error = error
+                self.signup()
+                self.assertTrue(any(text in e.value for e in self.app.error))
+                self.assertFalse(any("sensitive-provider-error" in e.value for e in self.app.error))
+                self.assertNotIn("auth_session", self.app.session_state)
+                self.assertEqual(len(self.app.radio), 0)
+                self.assertFalse(self.app.text_input(key="signup_password").value)
+                self.assertFalse(self.app.text_input(key="signup_confirmation").value)
+        self.backend.signup_error = None
+        self.backend.signup_session = False
+        self.signup()
+        self.assertTrue(self.app.info)
+        self.assertFalse(self.app.error)
+        self.assertNotIn("auth_session", self.app.session_state)
+        self.assertEqual(len(self.app.radio), 0)
+        self.login(email="uj@example.com")
+        self.assertTrue(self.app.radio)
+
+    def test_display_name_cannot_control_user_id_or_render_html(self):
+        self.signup(name="<b>" + USER_A + "</b>")
+        uid, _ = self.backend.accounts["uj@example.com"]
+        self.assertTrue(any(t.value == "<b>" + USER_A + "</b>" for t in self.app.text))
+        self.nav(6)
+        self.app.checkbox(key="check_1").check().run()
+        self.assertEqual(self.backend.rows["essays"][0]["user_id"], uid)
+        self.assertNotEqual(uid, USER_A)
 
     def test_all_pages_and_checkbox_reload(self):
         self.login()

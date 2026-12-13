@@ -1,6 +1,6 @@
 # Immuno – immunológiai tanulóstúdió
 
-Magyar nyelvű Streamlit tanulóalkalmazás, Supabase e-mail/jelszó bejelentkezéssel és fiókonként elkülönített felhőmentéssel. Helyileg és Streamlit Community Cloudon is fut. A tananyaghoz bejelentkezés szükséges.
+Magyar nyelvű Streamlit tanulóalkalmazás, önálló Supabase-regisztrációval, e-mail/jelszó bejelentkezéssel és fiókonként elkülönített felhőmentéssel. Helyileg és Streamlit Community Cloudon is fut. A tananyaghoz bejelentkezés szükséges.
 
 ## Megőrzött tananyag és működés
 
@@ -40,11 +40,17 @@ Az SQL Editort a projektgazda jogosultságával futtatod; ez **nem alkalmas önm
 ## 2. Authentication beállítása
 
 1. **Authentication → Sign In / Providers → Email**: az e-mail/jelszó bejelentkezés legyen engedélyezve. A Dashboard pontos menüneve verziónként változhat.
-2. **Authentication → Settings / User Signups → Allow new users to sign up**: kapcsold **ki** a nyilvános regisztrációt.
-3. **Authentication → Users → Add user → Create user**: hozz létre minden felhasználót kézzel, e-mail-címmel és erős jelszóval. Jelöld be az **Auto Confirm User** lehetőséget, hogy ne kelljen megerősítő e-mail. Meghívó helyett közvetlen fióklétrehozást használj.
+2. **Authentication → Settings / User Signups → Allow new users to sign up**: legyen **bekapcsolva** az önálló regisztráció.
+3. Az Email szolgáltató beállításainál a **Confirm email** legyen **kikapcsolva**, hogy a regisztráció azonnal munkamenetet adhasson. A felhasználók a kezdőképernyő **Regisztráció** fülén adják meg a megjelenítendő nevet, e-mail-címet és kétszer a legalább 8 karakteres jelszót. A korábban manuálisan létrehozott fiókok továbbra is használhatók.
 4. Jegyezd fel a saját fiókod UUID-ját, ha régi SQLite-haladást szeretnél importálni.
 
-Az alkalmazás kizárólag `sign_in_with_password`-öt használ. Nincs regisztrációs, OAuth-, jelszó-visszaállítási vagy e-mailküldési felület. Ehhez a belépési módhoz nincs szükség OAuth callbackre, redirect allowlistre vagy egyedi SMTP-re. A normál tokenlejárati beállítás maradhat: az app a lejárat előtt 60 másodperccel, illetve a következő interakciónál frissíti a tokent. Érvénytelen refresh tokennél újbóli bejelentkezést kér; átmeneti hálózati hibánál megállítja a védett műveletet.
+A **Bejelentkezés** fül a `sign_in_with_password`, a **Regisztráció** fül a `sign_up` metódust használja. A megjelenítendő név az `options.data.display_name` mezőn keresztül az `auth.users` beépített `user_metadata` adatai közé kerül; nincs külön profiltábla. A jelszó és megerősítése minden beküldés után törlődik az űrlap állapotából, helyi ellenőrzési vagy szolgáltatói hiba esetén is. A név csak egyszerű szövegként jelenik meg az oldalsávban az e-mail-cím és a Kijelentkezés gomb mellett. Korábbi, név nélküli fióknál a megjelenített név „Tanuló”; a korábbi adatok változatlanok.
+
+A Supabase által visszaadott munkamenettel a regisztráló azonnal belép. Ha nem érkezik munkamenet (például az e-mail-megerősítés későbbi visszakapcsolásakor), az alkalmazás tájékoztatást ad, és bejelentkezésig nem enged hozzáférést a tananyaghoz. A [Supabase dokumentációja](https://supabase.com/docs/reference/python/auth-signup) ismerteti a munkamenet és a felhasználói metaadatok kezelését.
+
+**Ehhez a regisztrációs módosításhoz nem kell további SQL, új tábla, trigger, RLS-policy vagy API-kulcs.** A korábban telepített séma marad érvényes. Minden új fióknak saját `auth.users.id` UUID-ja van; a tanulási adatok csak az első mentéskor keletkeznek, így kezdetben üres a haladás. Sem az e-mail-cím, sem a módosítható megjelenítendő név nem jogosultsági azonosító: továbbra is `auth.uid() = user_id` az ellenőrzés alapja. Ha az Allow new users to sign up már be van kapcsolva, a Confirm email pedig ki, nincs további kötelező Supabase-beállítás. A legalább 8 karakteres minimumot a felület ellenőrzi; igény szerint az Email szolgáltató jelszóminimuma is 8-ra állítható a Dashboardon.
+
+Nincs OAuth- vagy jelszó-visszaállítási felület; ehhez a beállításhoz nem kell OAuth callback, redirect allowlist vagy egyedi SMTP. A normál tokenlejárati beállítás maradhat: az app a lejárat előtt 60 másodperccel, illetve a következő interakciónál frissíti a tokent. Érvénytelen refresh tokennél újbóli bejelentkezést kér; átmeneti hálózati hibánál megállítja a védett műveletet.
 
 ## 3. Kulcsok és helyi konfiguráció
 
@@ -88,7 +94,7 @@ Windows alatt az [INDITAS_WINDOWS.bat](./INDITAS_WINDOWS.bat) is használható a
 3. Válaszd ki a repositoryt, a kívánt branch-et és a belépési fájlt: **`app.py`**.
 4. **Advanced settings**: válassz **Python 3.13**-at (vagy 3.12-t), a **Secrets** mezőbe másold be a fenti két TOML-beállítást a valódi Project URL-lel és publishable kulccsal. A kulcsokat a Cloud Secrets kezeli, nem GitHub.
 5. Kattints a **Deploy** gombra. A függőségek a [requirements.txt](./requirements.txt) alapján települnek. Nem kell Docker, külön adatbázisszerver, `packages.txt` vagy fizetős szolgáltatás.
-6. Nyisd meg az app URL-jét: először kizárólag a magyar belépési oldal jelenjen meg. Próbáld ki a manuálisan létrehozott fiókot, majd a lentiek szerint a mentést és elkülönítést.
+6. Nyisd meg az app URL-jét: először a magyar **Bejelentkezés** és **Regisztráció** fülek jelenjenek meg, tananyag nélkül. Regisztrálj egy új tesztfiókot, ellenőrizd az automatikus belépést és az üres haladást, majd a lentiek szerint a mentést és elkülönítést. A korábbi fiókokkal is próbáld ki a bejelentkezést.
 
 Későbbi GitHub-frissítéskor a Cloud újraindítja az alkalmazást; a haladás Supabase-ben marad. Sémaváltozást külön kell a Supabase SQL Editorban futtatni. Az alkalmazás sem sémalétrehozást, sem SQLite-importot nem indít automatikusan.
 
@@ -116,7 +122,7 @@ Az importáló csak olvasásra nyitja meg az SQLite-fájlt. Ellenőrzi a válasz
 
 ## 7. Munkamenet és mentési hibák
 
-Minden böngészős session külön Supabase-klienst és memóriabeli auth-tárolót kap a `st.session_state`-ben. Nincs globális/cache-elt autentikált kliens. Csak a statikus tananyag JSON betöltése cache-elt. A jelszó a belépési kérés után törlődik a widgetállapotból; az alkalmazás nem tárolja adatbázisban/fájlban és nem naplózza.
+Minden böngészős session külön Supabase-klienst és memóriabeli auth-tárolót kap a `st.session_state`-ben, regisztráció után is. Nincs globális/cache-elt autentikált kliens. Csak a statikus tananyag JSON betöltése cache-elt. A belépési jelszó, valamint a regisztrációs jelszó és megerősítése a beküldés után törlődik a widgetállapotból; az alkalmazás nem tárolja őket külön adatbázisban/fájlban és nem naplózza.
 
 Minden válasz és checkbox-változás mentése automatikus. Sikeres jelzés csak visszaigazolt írás után jelenik meg. Hálózati hiba esetén a függő válasz/módosítás az aktuális sessionben megmarad, és újrapróbálható. A válasz egyedi UUID-ja megakadályozza, hogy elveszett hálózati visszaigazolás miatt kétszer számítson. A függő változás böngészőfrissítéskor vagy kijelentkezéskor elveszhet, ha még nem jutott el a szerverig; offline mentési sor nincs.
 
@@ -124,7 +130,7 @@ Minden válasz és checkbox-változás mentése automatikus. Sikeres jelzés csa
 
 ## 8. Ellenőrzés és tesztelés
 
-A módosítás helyi ellenőrzésekor **14 automatizált teszt sikeresen lefutott** Python 3.13.2, Streamlit 1.68.0 és supabase-py 2.34.1 mellett. A Python-fájlok fordítása, az importok és a `pip check` is sikeres volt. A séma 33 SQL-utasítása és 4 PL/pgSQL-blokkja PostgreSQL-parserrel szintaktikailag ellenőrzött; ez nem helyettesíti a valódi adatbázison történő futtatást.
+A regisztrációs módosítás helyi ellenőrzésekor **19 automatizált teszt sikeresen lefutott** Python 3.13.2, Streamlit 1.68.0 és supabase-py 2.34.1 mellett. A Python-fájlok fordítása, az importok és a `pip check` is sikeres volt. A változatlan séma korábbi ellenőrzése 33 SQL-utasítást és 4 PL/pgSQL-blokkot vizsgált PostgreSQL-parserrel; ez nem helyettesíti a valódi adatbázison történő futtatást.
 
 Offline automatizált ellenőrzés (valódi Supabase-kulcs nélkül):
 
@@ -134,9 +140,9 @@ Offline automatizált ellenőrzés (valódi Supabase-kulcs nélkül):
 .venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-A [tests/test_app.py](./tests/test_app.py) a Streamlit AppTesttel ellenőrzi a belépési kaput, hibás és sikeres belépést, mind a nyolc oldalt és mindhárom játékot, checkbox-mentést és újratöltést, helyes/hibás válaszokat, külön sessionöket, kijelentkezést, tokenfrissítést és mentési hibák utáni újraküldést. A [tests/test_storage.py](./tests/test_storage.py) ellenőrzi az SQLite-importot, lapozott válasznaplót, CSV-t és a kulcs-/klienselkülönítést. A [tests/test_supabase_client.py](./tests/test_supabase_client.py) a valódi supabase-py SDK-t helyettesített HTTP-válaszokkal vizsgálja, beleértve a tokenfrissítés után használt jogosultsági fejlécet. Az offline tesztek **nem bizonyítják a valódi Supabase Authentication vagy RLS működését**.
+A [tests/test_app.py](./tests/test_app.py) a Streamlit AppTesttel ellenőrzi a két kezdőfület, a regisztrációs ellenőrzéseket (7/8 karakteres jelszóhatár, eltérő jelszavak, kötelező mezők), a jelszómezők kiürítését, a szolgáltatói hibák magyar üzeneteit, az automatikus belépést és a munkamenet nélküli regisztráció tiltott tananyagelérését. Vizsgálja az új és korábbi fiók haladásának elkülönítését, a név kizárólag szöveges megjelenítését, továbbá a belépési kaput, hibás és sikeres belépést, mind a nyolc oldalt és mindhárom játékot, checkbox-mentést és újratöltést, helyes/hibás válaszokat, külön sessionöket, kijelentkezést, tokenfrissítést és mentési hibák utáni újraküldést. A [tests/test_storage.py](./tests/test_storage.py) ellenőrzi az SQLite-importot, lapozott válasznaplót, CSV-t és a kulcs-/klienselkülönítést. A [tests/test_supabase_client.py](./tests/test_supabase_client.py) a valódi supabase-py SDK-t helyettesített HTTP-válaszokkal vizsgálja, beleértve a `sign_up` metaadatküldését, az új fiók üres haladását, a regisztrációs tokennel adott mentést és a tokenfrissítés után használt jogosultsági fejlécet. Az offline tesztek **nem bizonyítják a valódi Supabase Authentication vagy RLS működését**.
 
-Valódi integrációs/RLS teszt: hozz létre **két külön, üres tesztfelhasználót** a Dashboardon, majd:
+Valódi integrációs/RLS teszt: a **Regisztráció** fülön hozz létre **két külön tesztfelhasználót**, ellenőrizd az automatikus belépést, a nevet/e-mailt, majd jelentkezz ki. A haladásuk maradjon teljesen üres a szkript indításáig. Korábban a Dashboardon létrehozott üres tesztfiókok is használhatók. Ezután:
 
 ```powershell
 .venv\Scripts\python.exe -m tests.live_supabase_check
@@ -148,8 +154,11 @@ A [tesztszkript](./tests/live_supabase_check.py) bekéri mindkét fiók e-mailj�
 
 | Ellenőrzés | Lépések és elvárt eredmény |
 | --- | --- |
-| Belépési kapu | Kijelentkezve közvetlenül nyisd meg az app URL-jét. Csak belépési mezők, sem tananyag, sem navigáció ne jelenjen meg. |
-| Hibás/sikeres belépés | Rossz jelszó: érthető magyar hiba, nincs tartalom. Jó jelszó: teljes alkalmazás, oldalsávban e-mail és Kijelentkezés. |
+| Belépési kapu | Kijelentkezve közvetlenül nyisd meg az app URL-jét. Csak Bejelentkezés/Regisztráció fülek, sem tananyag, sem navigáció ne jelenjen meg. |
+| Regisztráció ellenőrzése | Üres név/e-mail, 7 karakteres jelszó vagy eltérő jelszavak: magyar hiba, nincs fióklétrehozási kérés; mindkét jelszómező kiürül. Már létező e-mail és hálózati hiba esetén is érthető üzenet, nincs hozzáférés. |
+| Új fiók | Új e-mail, név és egyező legalább 8 karakteres jelszavak: automatikus belépés és üres haladás. A Dashboard felhasználói metaadataiban `display_name`, az oldalsávban név és e-mail jelenjen meg; külön profiltábla nem keletkezik. |
+| Munkamenet nélküli regisztráció | Tesztprojektben Confirm email bekapcsolásakor a regisztráció ne nyissa meg a tananyagot munkamenet nélkül. A normál használathoz állítsd vissza kikapcsoltra. |
+| Hibás/sikeres belépés | Rossz jelszó: érthető magyar hiba, nincs tartalom. Jó jelszó: teljes alkalmazás, oldalsávban név, e-mail és Kijelentkezés. Korábbi név nélküli fiókban „Tanuló” és a korábbi haladás jelenjen meg. |
 | Három játék | Mindhárom módban adj helyes/tudtam és hibás/nem tudtam választ. Az Eredmények oldalon legyen mode, eredmény és időpont; CSV-ben ugyanazok az adatok. |
 | Kérdésstatisztika | Egy hibás kérdés legyen jelenleg és korábban elrontott. Helyes ismétlés után legyen megtanult, jelenleg hibás listából tűnjön el, korábban hibás listában maradjon. |
 | Bizonytalan tételek | A 14 bizonytalan/hiányos kérdés automatikus kvízben ne jelenjen meg; kártyaként igen. A források és jelzések legyenek változatlanok. |
@@ -159,7 +168,7 @@ A [tesztszkript](./tests/live_supabase_check.py) bekéri mindkét fiók e-mailj�
 | Tokenfrissítés | Fejlesztői tesztprojektben rövidítsd a JWT élettartamot, várd ki, majd kattints. A mentés tokenfrissítéssel sikerüljön. Visszavont refresh session után új bejelentkezést kérjen. |
 | Kapcsolathiba | Tesztkörnyezetben a Streamlit-szerver Supabase-kapcsolatát szakítsd meg. Ne legyen sikeres mentési jelzés; helyreállítás és újrapróbálás után pontosan egy válasz szerepeljen. A telefon internetének megszakítása önmagában a Streamlit-szerver kapcsolatát nem teszteli. |
 | Közvetlen RLS | Futtasd a fenti kétfiókos szkriptet: idegen SELECT üres, idegen INSERT/tulajdonos-átírás tiltott, idegen UPDATE/DELETE nem módosít sort. Anonim olvasás tiltott. |
-| Mobil | 360–430 px szélességen telefonon/fejlesztői eszközzel: belépés, oldalsáv nyitása, mindhárom játék, pipák, ábrák és CSV. Ne legyen használhatatlanul keskeny gomb vagy levágott bejelentkezési mező. |
+| Mobil | 360–430 px szélességen telefonon/fejlesztői eszközzel: mindkét kezdőfül, regisztráció, belépés, oldalsáv nyitása, mindhárom játék, pipák, ábrák és CSV. Ne legyen használhatatlanul keskeny gomb vagy levágott űrlapmező. |
 | Community Cloud | Friss deploy, hiányzó secrets esetén magyar konfigurációs hiba, helyes secrets esetén belépés/mentés. Reboot után a haladás maradjon meg. |
 | Kézi import | Helyi másolaton dry-run, utána üres tesztfiókba import. Második azonos import ne duplázzon, rossz UUID és nem üres másik fiók legyen elutasítva. |
 
