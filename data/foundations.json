@@ -503,7 +503,7 @@
           "source_pages": [
             7
           ],
-          "text": "Ez az immunológia egyik legfontosabb, de kezdetben legnehezebb része.\n\nA T-sejt általában nem tud úgy megkötni egy szabad antigént, mint egy B-sejt. Szüksége van arra, hogy egy másik sejt bemutasson neki egy antigénből származó peptidet.\n\nAz **MHC egy molekuláris bemutatótálca**, amelyen a sejt fehérjékből származó kis darabokat helyez ki a felszínére.\n\nKét fő típusa van."
+          "text": "Ez az immunológia egyik legfontosabb, de kezdetben legnehezebb része.\n\nA T-sejt általában nem tud úgy megkötni egy szabad antigént, mint egy B-sejt: a T-limfociták a szabad kórokozók vagy egész fehérjék helyett az MHC-molekulához kapcsolt peptideket ismerik fel.\n\nAz **MHC** (fő hisztokompatibilitási komplex; *Major Histocompatibility Complex*) sejtfelszíni glikoprotein-molekulák rendszere. Emberben **HLA-rendszernek** (*Human Leukocyte Antigen*) nevezzük. Az MHC-molekulák a sejtek fehérjéiből származó kis darabokat, peptideket mutatnak be a T-sejteknek; ez az **antigénprezentáció**. Így az immunrendszer információt kap arról, mi történik a sejtben, illetve milyen bekebelezett anyaggal találkozott.\n\nKét fő típusa van."
         },
         {
           "type": "image",
@@ -558,6 +558,13 @@
               "Alfa- és béta-lánc"
             ]
           ]
+        },
+        {
+          "type": "markdown",
+          "source_pages": [
+            8
+          ],
+          "text": "**Mi történik a bemutatás után?** Az MHC I–peptid komplexet a **CD8+ citotoxikus T-sejt** ismeri fel. Ha a sejt fertőzött vagy kóros, az aktivált CD8+ T-sejt elpusztíthatja. Az MHC II–peptid komplexet a **CD4+ segítő T-sejt** ismeri fel; aktiválódva citokinekkel hangolja össze az immunválaszt, például segíti a B-sejteket az ellenanyag-termelésben és a makrofágokat a kórokozók elpusztításában.\n\n**Az antigénprezentáció lépései röviden:**\n\n1. **Feldolgozás:** a fehérjék peptidekre bomlanak. Az MHC I útvonalán jellemzően a sejten belüli fehérjéket a proteaszóma, az MHC II útvonalán a bekebelezett anyagokat az endoszómák és lizoszómák bontják le.\n2. **Kapcsolódás:** a peptid az MHC-molekula peptidkötő árkába kerül.\n3. **Bemutatás:** az MHC–peptid komplex a sejt felszínére jut, ahol a megfelelő T-sejt T-sejt-receptora (TCR) felismerheti. Ez adja az antigénspecifikus felismerés első jelét; egy naiv T-sejt teljes aktivációjához további jelek is szükségesek."
         },
         {
           "type": "markdown",
